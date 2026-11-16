@@ -1,0 +1,18 @@
+# Raw datasets are kept locally or in Google Drive.
+/student_dataset.npz
+/student_dataset/
+/instructor_dataset.npz
+/instructor_dataset/
+
+# Notebook and Python runtime files.
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment files.
+.env
+.env.*
+!.env.example
+.DS_Store
