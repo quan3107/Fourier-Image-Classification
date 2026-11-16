@@ -12,6 +12,7 @@ __pycache__/
 venv/
 
 # Local environment files.
+/AGENTS.md
 .env
 .env.*
 !.env.example
