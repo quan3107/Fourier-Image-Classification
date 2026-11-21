@@ -1,0 +1,138 @@
+{
+  "algorithm": "Seeded group ranks + unshuffled StratifiedGroupKFold: 20 blocks, fixed 14/3/3 assignment",
+  "allocation_sha256": "39eab7c61266ea73ee8a083a08aec2037df01f53d55b8063eb02dd802488208b",
+  "class_counts": {
+    "All images": {
+      "a": 3334,
+      "b": 3366,
+      "c": 3446,
+      "d": 3309,
+      "e": 3066,
+      "f": 3331,
+      "g": 3492,
+      "h": 3293,
+      "k": 3363
+    },
+    "Test": {
+      "a": 500,
+      "b": 504,
+      "c": 519,
+      "d": 495,
+      "e": 461,
+      "f": 499,
+      "g": 525,
+      "h": 493,
+      "k": 504
+    },
+    "Train": {
+      "a": 2335,
+      "b": 2358,
+      "c": 2411,
+      "d": 2318,
+      "e": 2145,
+      "f": 2332,
+      "g": 2442,
+      "h": 2306,
+      "k": 2353
+    },
+    "Validation": {
+      "a": 499,
+      "b": 504,
+      "c": 516,
+      "d": 496,
+      "e": 460,
+      "f": 500,
+      "g": 525,
+      "h": 494,
+      "k": 506
+    }
+  },
+  "class_order": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "k"
+  ],
+  "counts": {
+    "test": 4500,
+    "train": 21000,
+    "validation": 4500
+  },
+  "data_identity": {
+    "canonical_encoding": "C-order little-endian float32, positive zero; ASCII labels",
+    "images_sha256": "0638834887420fd1214b4e93c1728b3af15dcdbb343a550bd64446545746eb5a",
+    "labels_sha256": "30cfbb8ad28a1785734ea1bc1bcd35cdedd27c973e26c24d2af921155b5ff23d"
+  },
+  "duplicate_audit": {
+    "Classes": 9,
+    "Extra duplicate rows": 0,
+    "Groups with conflicting labels": 0,
+    "Groups with exact duplicates": 0,
+    "Images": 30000,
+    "Largest exact group": 1,
+    "Rows in duplicate groups": 0,
+    "Unique pixel groups": 30000
+  },
+  "group_ids_sha256": "42782f537c7565daa2f611db2fbbbb07d94a91b0fff870aa9438c41df38a05a7",
+  "near_duplicate_search": {
+    "confirmed_copies": 0,
+    "descriptor": "8x8 block means; Euclidean 1-NN",
+    "final_groups": 29994,
+    "largest_final_group": 3,
+    "precautionary_pairs": 6,
+    "reviewed_pairs": 6,
+    "shortlisted_pairs": 128
+  },
+  "protocol": "grouped-70-15-15-v1",
+  "review_decisions": [
+    {
+      "decision": "keep_together_uncertain",
+      "reason": "Similar bright streak; fine background texture differs.",
+      "row_a": 647,
+      "row_b": 4669
+    },
+    {
+      "decision": "keep_together_uncertain",
+      "reason": "Similar horizontal texture and bright region; local intensities differ.",
+      "row_a": 21720,
+      "row_b": 26454
+    },
+    {
+      "decision": "keep_together_uncertain",
+      "reason": "Similar diagonal streak and texture; local detail differs.",
+      "row_a": 21672,
+      "row_b": 26342
+    },
+    {
+      "decision": "keep_together_uncertain",
+      "reason": "Similar diagonal streak; background and intensities differ.",
+      "row_a": 647,
+      "row_b": 20501
+    },
+    {
+      "decision": "keep_together_uncertain",
+      "reason": "Similar central streak and crosshatch; local detail differs.",
+      "row_a": 5667,
+      "row_b": 9114
+    },
+    {
+      "decision": "keep_together_uncertain",
+      "reason": "Similar diagonal streak; fine texture differs.",
+      "row_a": 20034,
+      "row_b": 21672
+    }
+  ],
+  "seed": 42,
+  "split_sha256": "5200681499405d03568dbc5f04a74f54c4d632ecf98bd9f30c4ed0f6bd6a6333",
+  "versions": {
+    "matplotlib": "3.10.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1"
+  }
+}
