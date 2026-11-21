@@ -1,0 +1,7 @@
+row_a,row_b,decision,reason
+647,4669,keep_together_uncertain,Similar bright streak; fine background texture differs.
+21720,26454,keep_together_uncertain,Similar horizontal texture and bright region; local intensities differ.
+21672,26342,keep_together_uncertain,Similar diagonal streak and texture; local detail differs.
+647,20501,keep_together_uncertain,Similar diagonal streak; background and intensities differ.
+5667,9114,keep_together_uncertain,Similar central streak and crosshatch; local detail differs.
+20034,21672,keep_together_uncertain,Similar diagonal streak; fine texture differs.
