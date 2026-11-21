@@ -1,0 +1,149 @@
+{
+  "split_sha256": "5200681499405d03568dbc5f04a74f54c4d632ecf98bd9f30c4ed0f6bd6a6333",
+  "training_count": 21000,
+  "class_counts": {
+    "a": 2335,
+    "b": 2358,
+    "c": 2411,
+    "d": 2318,
+    "e": 2145,
+    "f": 2332,
+    "g": 2442,
+    "h": 2306,
+    "k": 2353
+  },
+  "pixel_summary": {
+    "Minimum": 0.0,
+    "1st percentile": 0.023180583491921425,
+    "Median": 0.2303764894604683,
+    "Mean": 0.2718025636316312,
+    "Standard deviation": 0.17094093786076706,
+    "99th percentile": 0.8103063398599673,
+    "Maximum": 1.0
+  },
+  "quality_checks": {
+    "Non-finite pixels": 0,
+    "Pixels outside [0, 1]": 0,
+    "Constant images": 0
+  },
+  "image_statistics": {
+    "brightness": {
+      "count": 21000.0,
+      "mean": 0.27180256363163147,
+      "std": 0.021346727643211737,
+      "min": 0.20099502559492066,
+      "25%": 0.2574996677297534,
+      "50%": 0.2706255880812023,
+      "75%": 0.28466032449478007,
+      "max": 0.3684141649482626
+    },
+    "contrast": {
+      "count": 21000.0,
+      "mean": 0.16936340613110554,
+      "std": 0.009010198909300557,
+      "min": 0.1260916843294441,
+      "25%": 0.16330385151600976,
+      "50%": 0.16956279414263908,
+      "75%": 0.17559460215419637,
+      "max": 0.20848728257924376
+    },
+    "range": {
+      "count": 21000.0,
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0
+    }
+  },
+  "example_seed": 42,
+  "example_row_ids": {
+    "a": [
+      2520,
+      23091
+    ],
+    "b": [
+      13051,
+      12882
+    ],
+    "c": [
+      21109,
+      2569
+    ],
+    "d": [
+      2823,
+      15555
+    ],
+    "e": [
+      22121,
+      22693
+    ],
+    "f": [
+      15484,
+      23773
+    ],
+    "g": [
+      25585,
+      13718
+    ],
+    "h": [
+      11358,
+      5458
+    ],
+    "k": [
+      19502,
+      23512
+    ]
+  },
+  "extreme_row_ids": {
+    "Lowest mean": [
+      18479,
+      27381,
+      23094
+    ],
+    "Highest mean": [
+      13212,
+      28197,
+      9694
+    ],
+    "Lowest contrast": [
+      12636,
+      15233,
+      25498
+    ]
+  },
+  "training_pixels_sha256": "87067955d1c548e8b698aa96463aaa892a92578750fbc5be87172aa28bb39db5",
+  "training_labels_sha256": "e635cba0b8502e6dd42d91db56e78a0f678c466d4c51ba60f663dd0462342294",
+  "versions": {
+    "python": "3.12.15",
+    "numpy": "2.5.2",
+    "pandas": "3.1.0",
+    "matplotlib": "3.11.2",
+    "scikit_learn": "1.9.1"
+  },
+  "structural_invariants": {
+    "unique_centre_peak_at_16_16": 21000,
+    "centre_pixel_std": 0.0,
+    "fft_centrosymmetry_max_abs_diff": 2.3763090053910505e-15,
+    "unique_nonredundant_pixels": 514,
+    "positive_radial_decay_count": 21000,
+    "min_radial_drop": 0.2822444438934326,
+    "pca64_explained_variance": 0.546208918094635,
+    "pca64_max_rmse": 0.10336720198392868
+  },
+  "discriminative_and_probe": {
+    "max_pixel_eta2": 0.332950319290766,
+    "max_pixel_eta2_coord": [
+      15,
+      16
+    ],
+    "lda_5fold_oof_acc_full": 0.670904761904762,
+    "lda_5fold_oof_acc_r12": 0.6787142857142857,
+    "lda_5fold_oof_acc_r4": 0.6153333333333333,
+    "lda_5fold_oof_acc_16x16_pooled": 0.6035238095238096,
+    "high_conf_linear_disagreements": 804,
+    "median_downsampling_variance_lost_pct": 16.984496385591907
+  }
+}
