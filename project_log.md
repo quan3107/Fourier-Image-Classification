@@ -52,6 +52,20 @@ Use this log to record architectural and modelling decisions, their rationale, a
 - **Evidence:** [Sections 4.2.3 and 5 of the exploration notebook](project1_explorations.ipynb), [Training EDA summary](artifacts/training_eda/summary.json), [Spectral discriminative profile](artifacts/training_eda/spectral_discriminative_profile.png), [Direction & transform check](artifacts/training_eda/class_direction_distributions.png), and [Linear separability probe](artifacts/training_eda/class_separability_probe.png).
 - **Assistance to disclose:** AI-assisted training EDA probes (centrosymmetry, ANOVA $\eta^2$, class-mean transform check, PCA residual check, training-only 5-fold LDA), visualization refinement, wording pass, and notebook updates.
 
+## 2026-11-23 · Section 6 baseline CNN (`M0_baseline`) trained on Colab L4
+
+- **Decision:** Established `M0_baseline` (`24 → 48 → 96`, 3-stage stride-1 `32×32 → 16×16 → 8×8` CNN, GAP head, `79,329` trainable / `480` non-trainable parameters) trained on raw `[0, 1]` inputs with `AdamW` (`wd=1e-4`), `CosineDecay(alpha=0.01)` for `60` epochs, batch size `128`, unweighted `SparseCategoricalCrossentropy(from_logits=True)`, and no geometric augmentations. Locked `BASELINE_LR = 2e-3` from a 3-rate screening sweep (`1e-3`, `2e-3`, `3e-3`) on the frozen split.
+- **Hardware & environment:** Google Colab NVIDIA L4 (`23,034 MiB`), Python `3.13.16`, TensorFlow `2.21.0`, Keras `3.13.2` (TF backend), CUDA `12.5.1`, cuDNN `9`, `float32`, deterministic ops enabled.
+- **Verified validation results (`n = 4,500`, `test_idx` untouched):**
+  - Majority class (`g`): `11.67%`
+  - LDA (`514` unique centrosymmetric pixels): `67.11%` (matching `67.09%` training OOF)
+  - `M0_lr1e3`: `83.42%` (best ep `58`, `val_loss 0.7870`, `tr_acc 99.12%`, `f 76.4%`, `k 80.8%`, `125.8 s`)
+  - `M0_lr2e3`: **`83.67%`** (best ep `57`, `val_loss 0.9868`, `min_val_loss 0.7189` at ep `24`, `tr_acc 99.86%`, `f 79.6%`, `k 78.9%`, `120.1 s`)
+  - `M0_lr3e3`: `83.58%` (best ep `54`, `val_loss 1.0537`, `tr_acc 99.85%`, `f 78.6%`, `k 79.1%`, `120.3 s`)
+- **Diagnostic takeaway:** Strong `+16.56 pp` gain over linear LDA, confirming convolutional filters resolve nonlinear phase-shifting fringes, but a `16.19 pp` train-to-validation gap and rising late-epoch cross-entropy (`0.7189 → 0.9868`) indicate heavy overconfident memorization, while `k` (`78.9%`) and `f` (`79.6%`) remain the hardest classes. Strictly GPU benchmarking on Colab L4 locked in for Sections 7–9.
+- **Evidence:** [Section 6 of the exploration notebook](project1_explorations.ipynb), [baseline learning curves](artifacts/experiments/baseline/baseline_learning_curves.png), [M0_lr2e3 record](artifacts/experiments/baseline/M0_lr2e3.json).
+- **Assistance to disclose:** AI-assisted baseline architecture design, Colab CLI orchestration, delegated training monitoring (`gpt-6.2-sol`), prose refinement, and output synchronization.
+
 ## Template for future entries
 
 For each dated decision, record:
