@@ -108,6 +108,28 @@ Use this log to record architectural and modelling decisions, their rationale, a
 - **Evidence:** [Section 7.3 of the exploration notebook](project1_explorations.ipynb), [Stage 1c figure](artifacts/experiments/stage1_wd/stage1_wd_curves.png), [M1c_wd1e3 record](artifacts/experiments/stage1_wd/M1c_wd1e3.json).
 - **Assistance to disclose:** AI-assisted weight-decay ablation design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), and notebook/log updates.
 
+## 2026-11-23 · Stage 2a (`M1b → M2a`): Centrosymmetry-aware CoordConv promoted (`M2a_coord5`)
+
+- **Decision:** Prepended deterministic `FreqCoords2D` coordinate channels centred at `(16, 16)` to `M1b_mixup02` (`ε = 0.10`, Mixup `α = 0.2`, `wd = 1e-4`, `lr = 2e-3`, `60` epochs, seed `42`, Colab NVIDIA L4), comparing `(u, v, r)` (`M2a_coord3`, `79,977` params) and `180°`-periodic `(u, v, r, cos 2θ, sin 2θ)` (`M2a_coord5`, `80,409` params). **Promoted `M2a_coord5` (`85.69%`)** into Stage 2b.
+- **Verified validation results (`n = 4,500`, `test_idx` untouched):**
+  - `M1b_mixup02` (no coords, `79,329` params): `85.47%` peak (ep `25`), `84.98%` ep `50–60` mean, `0.4923` hard val loss, `f 79.0% / k 81.4%`
+  - `M2a_coord3` (`u, v, r`, `79,977` params): `85.53%` peak (`+0.07 pp`, ep `50`), `85.27%` ep `50–60` mean (`+0.29 pp`), `0.5248` hard val loss, `f 77.6% / k 82.4%`, `145.9 s`
+  - **`M2a_coord5` (`u, v, r, cos 2θ, sin 2θ`, `80,409` params)**: **`85.69%`** peak (**`+0.22 pp`** vs `M1b`, **`+2.02 pp`** vs `M0`, ep `55`), **`85.49%`** ep `50–60` mean (**`+0.51 pp`**), `0.5337` hard val loss, `f 81.6% (+2.6 pp) / k 81.0%`, `141.0 s`
+- **Diagnostic takeaway:** Adding `180°`-periodic angular channels lifted the converged validation plateau by `+0.51 pp` and boosted orientation-defined classes (`f +2.6 pp`, `e +2.2 pp`, `c +1.9 pp`) for only `+1,080` weights, yet Global Average Pooling still collapses the `8×8` feature map uniformly. Next step (Stage 2b) tests compact spatial-preserving heads against GAP.
+- **Evidence:** [Section 7.4 of the exploration notebook](project1_explorations.ipynb), [Stage 2a figure](artifacts/experiments/stage2_coord/stage2_coord_curves.png), [M2a_coord5 record](artifacts/experiments/stage2_coord/M2a_coord5.json).
+- **Assistance to disclose:** AI-assisted `FreqCoords2D` layer design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), and notebook/log updates.
+
+## 2026-11-23 · Stage 2b (`M2a → M2b`): Spatial-preserving heads vs. GAP (GAP retained; Stage 2 closed)
+
+- **Decision:** Replaced `GlobalAveragePooling2D` on `M2a_coord5` (`80,409` params, `85.69%`) with learned `8×8` depthwise spatial pooling (`M2b_dw_pool`, `86,745` params) and a `4×4×24` flattened grid head (`M2b_grid4_head`, `85,353` params) under identical Mixup (`α = 0.2`), label smoothing (`ε = 0.10`), `wd = 1e-4`, `60` epochs, seed `42`, Colab NVIDIA L4. **Retained GAP (`M2a_coord5`, `85.69%`)** as Stage 2 champion and closed Stage 2 position-awareness experiments.
+- **Verified validation results (`n = 4,500`, `test_idx` untouched):**
+  - **`M2a_coord5` (GAP, retained)**: **`85.69%`** peak (`85.49%` ep `50–60` mean), `80,409` params, `0.5337` hard val loss, `f 81.6% / k 81.0%`, `141.0 s`
+  - `M2b_dw_pool` (`8×8` depthwise): `85.11%` peak (`−0.58 pp`; `84.74%` plateau), `86,745` params, `0.5227` hard val loss, `f 80.6% / k 78.5%`, `163.2 s`
+  - `M2b_grid4_head` (`4×4×24` grid): `85.58%` peak (`−0.11 pp`; `85.38%` plateau), `85,353` params, `0.5092` hard val loss, `f 80.0% / k 79.1%`, `162.5 s`
+- **Diagnostic takeaway:** Once `(u, v, r, cos 2θ, sin 2θ)` are injected at the input, convolutional filters already condition on frequency position, so GAP preserves shift tolerance across phase-varying fringes while rigid spatial heads hurt `f` and `k` and add ~5k–6k parameters + ~22 s training overhead. Ready for Stage 3 (`M2a_coord5 → M3`): modernizing the convolutional backbone (residual connections, Squeeze-and-Excitation channel attention, deeper multi-scale receptive field).
+- **Evidence:** [Section 7.5 of the exploration notebook](project1_explorations.ipynb), [Stage 2b figure](artifacts/experiments/stage2_head/stage2_head_curves.png), [M2b_grid4_head record](artifacts/experiments/stage2_head/M2b_grid4_head.json).
+- **Assistance to disclose:** AI-assisted spatial-head design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), and notebook/log updates.
+
 ## Template for future entries
 
 For each dated decision, record:
