@@ -66,6 +66,48 @@ Use this log to record architectural and modelling decisions, their rationale, a
 - **Evidence:** [Section 6 of the exploration notebook](project1_explorations.ipynb), [baseline learning curves](artifacts/experiments/baseline/baseline_learning_curves.png), [M0_lr2e3 record](artifacts/experiments/baseline/M0_lr2e3.json).
 - **Assistance to disclose:** AI-assisted baseline architecture design, Colab CLI orchestration, delegated training monitoring (`gpt-6.2-sol`), prose refinement, and output synchronization.
 
+## 2026-11-23 · Evaluation framework and progressive refinement protocol
+
+- **Decisions:**
+  - **Strictly GPU benchmarking on Google Colab NVIDIA L4:** All training runs and standardized inference-latency benchmarks (`N = 1` single-image latency and `N = 1,024` batched throughput at internal batch size `128`, `10` warm-up calls + `3 × 50` interleaved timed calls on end-to-end `predict_fn`) execute on a single Colab NVIDIA L4 GPU (`30.3 TFLOPS` FP32 at `~1.9 CU/hr`, selected over T4, A100, and G4 after comparing compute, bandwidth, and launch overhead for an `86 MB` `32×32` `float32` CNN).
+  - **Uncertainty separation:** Screen sequential candidates with fixed seed `42` on the `4,500`-image validation split (`test_idx` strictly locked until Section 11 freeze), then repeat `M0_baseline` and the top `1–2` finalists across `3` fixed training seeds (`42, 17, 29`) alongside a `2,000`-resample paired group bootstrap on validation to separate training variance from finite-sample uncertainty.
+  - **Sequential progression (`M0 → M1 → M2 → M3 → M4`):** Replace shotgun parallel screening with bottleneck-driven staged refinement, promoting each verified winner before designing the next stage: Stage 1 addresses `M0`'s `16.2 pp` overfitting gap (`label smoothing`, `weight decay + SpatialDropout2D`, geometry-safe `Mixup`), Stage 2 tests Fourier position awareness (`CoordConv`, compact spatial pooling, early-pool control), Stage 3 refines compact backbone capacity, and Stage 4 optimizes efficiency via `180°` half-plane symmetry and pruning.
+- **Evidence:** [Section 6 learning curves](artifacts/experiments/baseline/baseline_learning_curves.png) and [evaluation/rubric alignment](rubrics.md).
+- **Assistance to disclose:** AI-assisted evaluation-protocol design, GPU hardware specification comparison, and progressive ablation planning.
+
+## 2026-11-23 · Stage 1a (`M0 → M1a`): Label smoothing promoted (`ε = 0.10`)
+
+- **Decision:** Tested `ε = 0.05` (`M1a_ls005`) and `ε = 0.10` (`M1a_ls010`) on `M0_lr2e3` (`79,329` trainable params, `lr = 2e-3`, `60` epochs, seed `42`, Colab NVIDIA L4) and **promoted `M1a_ls010` (`ε = 0.10`)** as the new reference model.
+- **Verified validation results (`n = 4,500`, `test_idx` untouched):**
+  - `M0_lr2e3` (`ε = 0.00`): `83.67%` val acc, `0.9868` hard val loss, `99.86%` train acc (`16.19 pp` gap), `f 79.6% / k 78.9%`
+  - `M1a_ls005` (`ε = 0.05`): `83.78%` val acc (`+0.11 pp`), `0.6231` hard val loss, `99.85%` train acc (`16.07 pp` gap), `f 77.6% / k 78.7%`, `128.1 s`
+  - **`M1a_ls010` (`ε = 0.10`)**: **`84.47%`** val acc (**`+0.80 pp`**), **`0.6134`** hard val loss (**`−37.8%`**), `99.71%` train acc (`15.24 pp` gap), `f 78.0% / k 79.6%`, `b 82.7% → 86.5%`, `120.4 s`
+- **Diagnostic takeaway:** Label smoothing decisively solved late-epoch logit overconfidence at zero parameter or latency cost, improving 7/9 classes, yet training accuracy remains `99.71%` (`15.24 pp` gap). Next step (Stage 1b) targets input/feature memorization directly (geometry-safe Mixup and/or stronger weight decay + `SpatialDropout2D`) on top of `M1a_ls010`.
+- **Evidence:** [Section 7.1 of the exploration notebook](project1_explorations.ipynb), [Stage 1a figure](artifacts/experiments/stage1_ls/stage1_ls_curves.png), [M1a_ls010 record](artifacts/experiments/stage1_ls/M1a_ls010.json).
+- **Assistance to disclose:** AI-assisted Stage 1a design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), figure polish, and notebook synchronization.
+
+## 2026-11-23 · Stage 1b (`M1a → M1b`): Geometry-safe Mixup promoted (`α = 0.2`)
+
+- **Decision:** Tested deterministic batch-level Mixup (`α = 0.2` and `α = 0.4`, preserving `(16, 16) ≡ 1.0`, exact `180°` FFT centrosymmetry, and class orientations) on top of `M1a_ls010` (`ε = 0.10`, `79,329` trainable params, `lr = 2e-3`, `60` epochs, seed `42`, Colab NVIDIA L4) and **promoted `M1b_mixup02` (`α = 0.2`)** as the Stage 1 champion.
+- **Verified validation results (`n = 4,500`, `test_idx` untouched):**
+  - `M1a_ls010` (`α = 0.0`, reference): `84.47%` val acc (ep `50–60` mean `84.22%`), `0.6134` hard val loss, `15.24 pp` gap (`99.71%` train acc), `f 78.0% / k 79.6%`
+  - **`M1b_mixup02` (`α = 0.2`)**: **`85.47%`** val acc (**`+1.00 pp`** vs `M1a`, **`+1.80 pp`** vs `M0`; ep `50–60` mean `84.98%`), **`0.4923`** hard val loss (**`−50.1%`** vs `M0`), **`5.27 pp`** clean gap (`90.74%` clean train acc at ep `25`), `f 79.0% / k 81.4%`, `150.9 s`
+  - `M1b_mixup04` (`α = 0.4`): `85.20%` val acc (`+0.73 pp`; ep `50–60` mean `84.99%`), `0.5403` hard val loss, `10.69 pp` clean gap (`95.89%` clean train acc at ep `54`), `f 80.4% / k 80.4%`, `146.8 s`
+- **Diagnostic takeaway:** Combining label smoothing (`ε = 0.10`) with geometry-safe Mixup (`α = 0.2`) resolved Stage 1's overfitting bottleneck (`16.2 pp → 5.3 pp` gap, `0.9868 → 0.4923` hard val loss, `+1.80 pp` accuracy) at zero parameter or inference latency cost, while stabilizing early convergence. Ready to proceed to Stage 2 (`M1b → M2`): Fourier position awareness (CoordConv `(u, v, r)` and compact spatial-preserving head vs. plain GAP).
+- **Evidence:** [Section 7.2 of the exploration notebook](project1_explorations.ipynb), [Stage 1b figure](artifacts/experiments/stage1_mixup/stage1_mixup_curves.png), [M1b_mixup02 record](artifacts/experiments/stage1_mixup/M1b_mixup02.json).
+- **Assistance to disclose:** AI-assisted Mixup dataset design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), figure polish, and notebook synchronization.
+
+## 2026-11-23 · Stage 1c (`M1b → M1c`): AdamW weight decay ablation (null gain; Stage 1 closed)
+
+- **Decision:** Tested stronger decoupled `AdamW` weight decay (`1e-3` in `M1c_wd1e3` and `3e-3` in `M1c_wd3e3`) on top of `M1b_mixup02` (`wd = 1e-4`, `α = 0.2`, `ε = 0.10`, `79,329` trainable params, `60` epochs, seed `42`, Colab NVIDIA L4). **Kept `M1b_mixup02` (`wd = 1e-4`, `85.47%`) as the Stage 1 champion** and closed Stage 1 regularization tuning.
+- **Verified validation results (`n = 4,500`, `test_idx` untouched):**
+  - **`M1b_mixup02` (`wd = 1e-4`, retained)**: **`85.47%`** val acc (ep `25`; ep `50–60` mean `84.98%`), **`0.4923`** hard val loss, **`5.27 pp`** clean gap, smoothed val loss drift `+0.0303`, `f 79.0% / k 81.4%`
+  - `M1c_wd1e3` (`wd = 1e-3`): `85.42%` val acc (`−0.04 pp`, ep `58`; ep `50–60` mean `85.26%`), `0.5493` hard val loss, `12.24 pp` clean gap, smoothed val loss drift `−0.0192`, `f 80.0% / k 80.8%`, `147.8 s`
+  - `M1c_wd3e3` (`wd = 3e-3`): `85.42%` val acc (`−0.04 pp`, ep `43`; ep `50–60` mean `85.19%`), `0.5615` hard val loss, `9.55 pp` clean gap, smoothed val loss drift `−0.0007`, `f 82.8% / k 76.5%`, `142.7 s`
+- **Diagnostic takeaway:** Stronger weight decay eliminated the epoch `25 → 60` validation-loss drift and nudged the late plateau slightly (`+0.28 pp`), yet all three weight decays stalled at `85.42%–85.47%` with worse calibration and wider clean gaps at late checkpoints (`0.549–0.562` vs `0.4923`). This confirms the `~85.5%` plateau is an architectural ceiling of the plain GAP backbone, motivating Stage 2 (Fourier position awareness: CoordConv `(u, v, r)` and compact spatial-preserving pooling).
+- **Evidence:** [Section 7.3 of the exploration notebook](project1_explorations.ipynb), [Stage 1c figure](artifacts/experiments/stage1_wd/stage1_wd_curves.png), [M1c_wd1e3 record](artifacts/experiments/stage1_wd/M1c_wd1e3.json).
+- **Assistance to disclose:** AI-assisted weight-decay ablation design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), and notebook/log updates.
+
 ## Template for future entries
 
 For each dated decision, record:
