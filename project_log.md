@@ -130,6 +130,29 @@ Use this log to record architectural and modelling decisions, their rationale, a
 - **Evidence:** [Section 7.5 of the exploration notebook](project1_explorations.ipynb), [Stage 2b figure](artifacts/experiments/stage2_head/stage2_head_curves.png), [M2b_grid4_head record](artifacts/experiments/stage2_head/M2b_grid4_head.json).
 - **Assistance to disclose:** AI-assisted spatial-head design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), and notebook/log updates.
 
+## 2026-11-23 · Mid-course validation error diagnostic (`M2a_coord5` vs. `M0_lr2e3`) & adversarial review
+
+- **Decision:** Before scaling to deeper backbones, ran an independent adversarial review (`gemini-4-neon`, `xhigh`) of Stages 1–2 and executed a validation-only error diagnostic on `M2a_coord5` (`85.69%`) versus `M0_lr2e3` (`83.67%`) across the frozen validation split (`n = 4,500`, `test_idx` untouched).
+- **Verified validation results (`n = 4,500`):**
+  - **Paired McNemar test:** `3,642` both correct, `521` both wrong, `214` newly fixed by `M2a_coord5`, `123` newly missed (`+2.02 pp`, exact two-sided `p = 8.17e-7`).
+  - **Error confidence profile (`644` errors, `14.31%`):** Median confidence `0.8855` on correct predictions vs `0.3299` (`75th` pct `0.4541`) on errors; only `16` errors (`2.48%` of errors, `0.36%` of val) exceed `P_max > 0.85` and `10` (`1.55%`) exceed `0.90` (`0` high-confidence errors in classes `a, d, g, h`).
+  - **Confusion structure:** Class `f` (`precision 0.747`, `recall 0.816`, `F1 0.780`) acts as a sink class (7 of top 10 directed confusions predict `f`); **`f ↔ k`** alone accounts for `69` errors (`10.7%` of all mistakes: `35` `f→k`, `34` `k→f`), followed by `f ↔ g` (`31`), `c ↔ f` (`29`), `h ↔ k` (`23`), and `a ↔ f` (`22`). All seven other classes achieve `F1 = 0.860–0.884`.
+- **Diagnostic takeaway:** Confirms wide-open discriminative representation headroom (not a label-noise ceiling, ruling out noise-robust loss / OOF sample downweighting) and directly motivates Stage 3 domain & backbone leaps targeting `f ↔ k` separation: log-magnitude decompression (`exp(β·S) − 1`), exact-real 2D autocorrelation/IFFT branch, and a 4-stage residual backbone (`RF ≥ 32×32`).
+- **Evidence:** [Section 7.6 of the exploration notebook](project1_explorations.ipynb), [Diagnostic figure](artifacts/experiments/stage2_diag/m2a_error_diagnostic.png), [Diagnostic JSON](artifacts/experiments/stage2_diag/m2a_error_diagnostic.json).
+- **Assistance to disclose:** AI-assisted adversarial review (`gemini-4-neon`), diagnostic script design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), and notebook/log updates.
+
+## 2026-11-23 · Training-harness reset (Recipe v2) & Colab NVIDIA L4 GPU latency baseline
+
+- **Decision:** Tested a reset training harness (**Recipe v2**: `5`-epoch linear warmup, `BN(momentum=0.90)`, `AdamW(weight_decay=1e-2, exclude_from_weight_decay=["bias","bn","gamma","beta"], use_ema=True, ema_momentum=0.99)`, `80` epochs with `10`-epoch clean Mixup cooldown, converged epoch-80 EMA + BN-stat refresh evaluation) on fixed `M2a_coord5` (`80,409` trainable params) at `ε = 0.00` and `ε = 0.05`, and established the standardized Colab NVIDIA L4 GPU latency benchmark (`N = 1` and `N = 1,024` at `batch_size = 128`, 10 warm-up + 3×50 synchronized calls). **Retained `M2a_coord5` (`85.69%`) as best checkpoint so far** and locked calibrated **Recipe v2.1** (`ε = 0.10`, `wd = 3e-3`, `5`-epoch warmup, `5`-epoch clean cooldown, `BN = 0.90`, EMA + BN refresh) for Stage 3.
+- **Verified validation & L4 GPU timing results (`n = 4,500`, `test_idx` untouched):**
+  - `M0_lr2e3` (v1, `79,329` params): `83.67%` (ep `57`), `0.9868` hard val loss, L4 `N = 1`: `1.49 ms` (IQR `0.05 ms`), `N = 1,024`: `13.42 ms` (IQR `0.50 ms`, `76,318 imgs/s`)
+  - **`M2a_coord5` (v1, `ε = 0.10`, `80,409` params, retained)**: **`85.69%`** (ep `55`; ep `50–60` mean `85.49%`), **`0.5337`** hard val loss, `11.02 pp` clean gap, `f 81.6% / k 81.0%`, L4 `N = 1`: **`1.47 ms`** (IQR `0.05 ms`), `N = 1,024`: **`13.36 ms`** (IQR `0.32 ms`, **`76,637 imgs/s`**)
+  - `M2v2_ls000` (v2, `ε = 0.00`, `80,409` params): `84.27%` ep-80 EMA (`−1.42 pp`), `0.5484` hard val loss, `15.00 pp` clean gap (`99.26%` clean train), `f 77.6% / k 77.1%`, L4 `N = 1`: `1.44 ms`, `N = 1,024`: `15.82 ms` (`64,741 imgs/s`), `196.9 s`
+  - `M2v2_ls005` (v2, `ε = 0.05`, `80,409` params): `85.11%` ep-80 EMA (`−0.58 pp`), `0.5454` hard val loss, `14.18 pp` clean gap (`99.30%` clean train), `f 79.6% / k 79.6%`, L4 `N = 1`: `1.47 ms`, `N = 1,024`: `13.83 ms` (`74,070 imgs/s`), `191.8 s`
+- **Diagnostic takeaway:** (1) Label smoothing `ε = 0.10` is genuinely complementary to Mixup and AdamW (`ε: 0.00 → 0.05 → 0.10` lifts accuracy `84.27% → 85.11% → 85.69%`); (2) disabling Mixup at epoch 71 gives an immediate BN calibration gain (`val_loss 0.7500 → 0.7329`, `+0.28 pp`), but 10 clean epochs re-memorize `X_tr` to `99.3%` — a `5`-epoch cooldown captures the calibration win without re-memorization; (3) `FreqCoords2D` adds zero L4 GPU latency overhead, leaving huge compute headroom for Stage 3.
+- **Evidence:** [Section 7.7 of the exploration notebook](project1_explorations.ipynb), [Recipe v2 figure](artifacts/experiments/stage2_recipe_v2/stage2_recipe_v2_curves.png), [M2v2_ls005 record](artifacts/experiments/stage2_recipe_v2/M2v2_ls005.json), [M0 GPU timing](artifacts/experiments/stage2_recipe_v2/m0_gpu_timing.json).
+- **Assistance to disclose:** AI-assisted Recipe v2 harness and GPU benchmark design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), and notebook/log updates.
+
 ## Template for future entries
 
 For each dated decision, record:
