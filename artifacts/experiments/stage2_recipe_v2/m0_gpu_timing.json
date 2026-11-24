@@ -1,0 +1,12 @@
+{
+  "device": "NVIDIA L4, 23034 MiB, 580.82.07",
+  "batch_size": 128,
+  "warmup": 10,
+  "repeats": 3,
+  "iters": 50,
+  "n1_median_ms": 1.4897,
+  "n1_iqr_ms": 0.0476,
+  "n1024_median_ms": 13.417,
+  "n1024_iqr_ms": 0.499,
+  "throughput_imgs_per_sec": 76318.3
+}
