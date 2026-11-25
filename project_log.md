@@ -191,6 +191,17 @@ Use this log to record architectural and modelling decisions, their rationale, a
 - **Evidence:** [Section 7.10 of the exploration notebook](project1_explorations.ipynb), [Stage 3b comparison figure](artifacts/experiments/stage3b_lag/stage3b_lag_comparison.png), [Stage 3b summary JSON](artifacts/experiments/stage3b_lag/stage3b_lag_summary.json).
 - **Assistance to disclose:** AI-assisted `SpatialLag17` / `PowerCrop17` design (`gpt-6.2-astra` plan), Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), figure polish, and notebook/log updates.
 
+## 2026-11-25 · Stage 3c (Step 3): Residual `3×3` depthwise `32×32` RF isolation (`M3c_res_dw32`, seed `42`, rejected)
+
+- **Decision:** Executed Step 3 of the Astra 6.2 plan on seed `42` under `60`-epoch Recipe v1 on Colab NVIDIA L4, inserting a single residual `3×3` `DepthwiseConv2D + BN` block at `8×8×96` (`M3c_res_dw32`, `81,465` trainable params = `+1,056` weights) to expand pre-GAP receptive field from `24×24` to `32×32` at fixed filter widths (`24, 48, 96`). **Rejected `M3c_res_dw32` and retained `M2a_coord5` (`80,409` params)** as the compact baseline.
+- **Verified seed-`42` validation & back-to-back E2E L4 GPU timing results (`n = 4,500`, `test_idx` untouched):**
+  - **`M2a_coord5` (`80,409` params, RF `24×24`, retained):** final raw `85.47%`, final-5 mean `85.50%`, best raw `85.69%` (ep `55`), hard loss `0.5337`, clean train `96.71%`, E2E L4 `N = 1`: `1.51 ms (0.12)`, `N = 1,024`: `15.53 ms (0.47)` (`65,934 imgs/s`).
+  - `M3c_res_dw32` (`81,465` params, RF `32×32`): final raw `85.13%` (`−0.33 pp`), final-5 mean `85.21%`, best raw `85.36%` (ep `52`), hard loss `0.5400`, clean train `95.75%`, E2E L4 `N = 1`: `1.63 ms (0.10)` (`+7.6%`), `N = 1,024`: `16.20 ms (0.37)` (`+4.3%`, `63,220 imgs/s`), `153.7 s`.
+  - **Paired vs. `M2a_coord5` (best checkpoints):** `106` fixed / `121` broken (`−15` net; exact two-sided McNemar `p = 0.353`; `2,000`-resample paired group bootstrap `−0.33 pp [−1.00, +0.36]`; `h +10, d +3` offset by `b −9, c −7, k −6`, `f 0`). Both `.keras` checkpoints passed exact reload prediction verification.
+- **Diagnostic takeaway:** Completing all three steps of the Astra 6.2 plan confirms that every low-parameter variation around the `24-48-96` (`~80k`-parameter) 5-layer plain CNN plateaus tightly at `85.0%–85.7%` (receptive field alone at fixed width does not break the ceiling). Next step: controlled capacity & residual backbone scaling probe on seed `42` to measure the dataset's true accuracy ceiling and map the Accuracy–Params–Latency Pareto frontier.
+- **Evidence:** [Section 7.11 of the exploration notebook](project1_explorations.ipynb), [Stage 3c figure](artifacts/experiments/stage3c_rf32/stage3c_rf32_curves.png), [Stage 3c summary JSON](artifacts/experiments/stage3c_rf32/stage3c_rf32_summary.json).
+- **Assistance to disclose:** AI-assisted `M3c_res_dw32` design (`gpt-6.2-astra` plan), Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), and notebook/log updates.
+
 ## Template for future entries
 
 For each dated decision, record:
