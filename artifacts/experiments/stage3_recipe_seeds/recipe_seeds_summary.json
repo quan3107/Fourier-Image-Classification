@@ -1,0 +1,49 @@
+{
+  "seeds": [
+    42,
+    17,
+    29
+  ],
+  "v1_final_raw_mean_sd": [
+    85.148,
+    0.477
+  ],
+  "v21_final_raw_mean_sd": [
+    85.193,
+    0.13
+  ],
+  "delta_v21_minus_v1_final_raw_pp": 0.044,
+  "per_seed_delta_final_raw_pp": [
+    -0.222,
+    -0.089,
+    0.444
+  ],
+  "v1_final5_mean_sd": [
+    85.181,
+    0.471
+  ],
+  "v21_final5_mean_sd": [
+    85.24,
+    0.156
+  ],
+  "delta_v21_minus_v1_final5_pp": 0.059,
+  "per_seed_delta_final5_pp": [
+    -0.213,
+    -0.036,
+    0.427
+  ],
+  "v1_best_raw_mean_sd": [
+    85.348,
+    0.497
+  ],
+  "v21_best_raw_mean_sd": [
+    85.393,
+    0.068
+  ],
+  "v21_ema_refreshed_mean_sd": [
+    85.267,
+    0.118
+  ],
+  "v1_mean_train_sec": 147.84,
+  "v21_mean_train_sec": 206.49
+}
