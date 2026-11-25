@@ -1,0 +1,38 @@
+[
+  {
+    "device": "NVIDIA L4, 23034 MiB, 580.82.07",
+    "batch_size": 128,
+    "end_to_end_decode": true,
+    "n1_median_ms": 1.495,
+    "n1_iqr_ms": 0.0602,
+    "n1024_median_ms": 15.518,
+    "n1024_iqr_ms": 0.597,
+    "throughput_imgs_per_sec": 65987.4,
+    "model": "M0_lr2e3 (v1)",
+    "trainable_params": 79329
+  },
+  {
+    "device": "NVIDIA L4, 23034 MiB, 580.82.07",
+    "batch_size": 128,
+    "end_to_end_decode": true,
+    "n1_median_ms": 1.5185,
+    "n1_iqr_ms": 0.068,
+    "n1024_median_ms": 15.892,
+    "n1024_iqr_ms": 0.356,
+    "throughput_imgs_per_sec": 64434.3,
+    "model": "M2a_coord5 (v1)",
+    "trainable_params": 80409
+  },
+  {
+    "device": "NVIDIA L4, 23034 MiB, 580.82.07",
+    "batch_size": 128,
+    "end_to_end_decode": true,
+    "n1_median_ms": 1.6563,
+    "n1_iqr_ms": 0.1814,
+    "n1024_median_ms": 16.746,
+    "n1024_iqr_ms": 0.64,
+    "throughput_imgs_per_sec": 61149.5,
+    "model": "M3a_decomp2 (v2.1)",
+    "trainable_params": 80843
+  }
+]
