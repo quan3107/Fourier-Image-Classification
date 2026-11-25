@@ -164,6 +164,21 @@ Use this log to record architectural and modelling decisions, their rationale, a
 - **Evidence:** [Section 7.8 of the exploration notebook](project1_explorations.ipynb), [Stage 3a figure](artifacts/experiments/stage3a_decomp/stage3a_decomp_curves.png), [M3a_decomp2 record](artifacts/experiments/stage3a_decomp/M3a_decomp2.json).
 - **Assistance to disclose:** AI-assisted `LogDecompress2D` design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), critical analysis audit (`gpt-6.2-astra`), figure polish, and notebook/log updates.
 
+## 2026-11-25 · Multi-seed recipe reference check (Step 1: Recipe v1 vs. v2.1 across seeds `42, 17, 29`)
+
+- **Decision:** Executed Step 1 of the Astra 6.2 plan on fixed `M2a_coord5` (`80,409` trainable params) across seeds `42, 17, 29` on Colab NVIDIA L4 (reusing seed `42` and training seeds `17, 29`), comparing Recipe v1 (`60` ep, `wd=1e-4`, Mixup `0.2`, LS `0.10`) against Recipe v2.1 (`80` ep, `wd=3e-3` excluding bias/BN, `5`-ep warmup, `5`-ep cooldown, `BN=0.90`, EMA + BN refresh) with **final raw epoch accuracy** as the common primary metric. **Kept Recipe v1 (`60` ep) as the architecture-screening baseline** under our pre-registered decision rule (`+0.04 pp` mean final raw gain, `1/3` seeds improved, `+39.7%` longer training time), while noting v2.1's `~3.7×` tighter seed-to-seed SD (`0.13` vs `0.48 pp`). Also established the back-to-back true end-to-end `predict_fn` L4 GPU timing baseline.
+- **Verified 3-seed validation results (`n = 4,500`, `test_idx` untouched):**
+  - **Recipe v1 (`60` ep, mean `147.84 s`):** final raw `85.15% ± 0.48 pp` (`85.47%`, `85.38%`, `84.60%`); final-5 mean `85.18% ± 0.47 pp`; best raw `85.35% ± 0.50 pp` (`85.69%`, `85.58%`, `84.78%`).
+  - **Recipe v2.1 (`80` ep, mean `206.49 s`):** final raw `85.19% ± 0.13 pp` (`85.24%`, `85.29%`, `85.04%`); final-5 mean `85.24% ± 0.16 pp`; best raw `85.39% ± 0.07 pp`; saved EMA refreshed `85.27% ± 0.12 pp` (`85.31%`, `85.36%`, `85.13%`).
+  - **Paired deltas (`v2.1 − v1`, final raw):** `−0.22 pp` (seed `42`), `−0.09 pp` (seed `17`), `+0.44 pp` (seed `29`); mean `+0.04 pp`.
+- **Verified back-to-back true end-to-end `predict_fn` L4 GPU latency (same session, all batch transfers + `argmax` + string decode):**
+  - `M0_lr2e3` (`79,329` params): `N = 1`: `1.50 ms (0.06)`, `N = 1,024`: `15.52 ms (0.60)` (`65,987 imgs/s`)
+  - `M2a_coord5` (`80,409` params): `N = 1`: `1.52 ms (0.07)`, `N = 1,024`: `15.89 ms (0.36)` (`64,434 imgs/s`)
+  - `M3a_decomp2` (`80,843` params): `N = 1`: `1.66 ms (0.18)`, `N = 1,024`: `16.75 ms (0.64)` (`61,150 imgs/s`)
+- **Diagnostic takeaway:** Confirms seed-42 single-seed differences below `~0.5 pp` are within seed noise, validates v1 as the fast screening reference, and provides an unbiased end-to-end L4 latency baseline showing `FreqCoords2D` costs only `+2.4%` batched latency while `LogDecompress2D` costs `+5.4%`. Ready for Step 2: compact `~4.8k`-parameter `17×17` `irfft2d(ifftshift(D₆(S)²))` spatial-lag branch vs. equal-parameter `17×17` spectral-power-crop control under Recipe v1.
+- **Evidence:** [Section 7.9 of the exploration notebook](project1_explorations.ipynb), [3-seed comparison figure](artifacts/experiments/stage3_recipe_seeds/recipe_v1_vs_v21_seeds.png), [3-seed summary JSON](artifacts/experiments/stage3_recipe_seeds/recipe_seeds_summary.json), [Back-to-back E2E L4 timing](artifacts/experiments/stage3_recipe_seeds/e2e_l4_timing_back_to_back.json).
+- **Assistance to disclose:** AI-assisted multi-seed experiment & E2E timing design (`gpt-6.2-astra` plan), Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), and notebook/log updates.
+
 ## Template for future entries
 
 For each dated decision, record:
