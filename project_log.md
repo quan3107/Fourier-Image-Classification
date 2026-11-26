@@ -252,6 +252,22 @@ Use this log to record architectural and modelling decisions, their rationale, a
 - **Evidence:** [Section 7.15 of the exploration notebook](project1_explorations.ipynb), [Stage 5a figure](artifacts/experiments/stage5a_compact_aug/stage5a_compact_aug_curves.png), [Stage 5a summary JSON](artifacts/experiments/stage5a_compact_aug/stage5a_compact_aug_summary.json).
 - **Assistance to disclose:** AI-assisted bimodal streak audit & two-round hypothesis convergence (`gpt-6.2-astra`), Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), figure polish, and notebook/log updates.
 
+## 2026-11-26 · Stage 5b: Dropping strong-streak training spectra completely (`M2a_coord5_intaug_dropstreak`, new overall single-model record `86.38%` at `80k` params)
+
+- **Decision:** Tested the simpler streak-exclusion hypothesis directly against Stage 5a Arm 2 (`unifstreak`) on Colab NVIDIA L4 (seed `42`): trained `M2a_coord5_intaug_dropstreak` (`80,409` trainable parameters) strictly on the `18,920` training spectra with `sc < 0.85` for `67` epochs (`9,916` optimizer steps, matching Arm 2's `60`-epoch step budget on `21,000` spectra) under the exact same `IntensityMixupDataset` (`Mixup 0.2`) and Recipe v1 optimizer. **Achieved our highest single-model validation accuracy across the entire study (`86.38%` overall / `94.30%` ordinary), surpassing the `35×` larger `2.82M`-parameter `M4c_highres_intaug` (`86.29%` / `94.25%`) at `1.55 ms` on L4.**
+- **Verified seed-`42` validation & back-to-back E2E L4 GPU timing results (`n = 4,500`, `test_idx` untouched):**
+  - **`M2a_coord5_intaug_dropstreak` (Arm 3, `80,409` params, NEW SINGLE-MODEL RECORD):**
+    - **Best (ep `64`):** **`86.38%`** overall (`613` errors) / **`94.30%`** ordinary (`231` errors, beating `2.82M M4c`'s `233` errors!) / `14.35%` streak (`382` errors) / `76.27%` transition `[0.70, 0.80)` (`90/118`, zero collateral drop).
+    - **Final (ep `67`):** **`86.18%`** overall (`622` errors, tying `M4c` final) / **`94.18%`** ordinary (`236` errors, beating `M4c` final's `238` errors).
+    - **Paired comparisons:** `+31` net vs clean `M2a` best (`+0.69 pp [+0.02, +1.40]`, `p = 0.062`; `+25` ordinary, `+0.62 pp [0.00, +1.21]`, `p = 0.057`); `+31` net ordinary vs Arm 1 final (`+0.77 pp [+0.15, +1.41]`, `p = 0.019`); `+13` net overall / `+10` ordinary vs Arm 2 (`unifstreak`) at both final and best (`+0.29 pp [−0.33, +0.91]`, `p = 0.417`).
+    - **Training breakdown & time:** `99.96%` (`18,913/18,920`) on retained spectra, `11.25%` (`234/2,080`) on excluded streaks, `152.41 s` on L4.
+    - **Calibration trade-off:** Cross-fitted calibrated NLL is `0.5091` overall (`0.2335` ordinary, `3.0135` streak) versus Arm 2 `unifstreak`'s `0.4058` overall (`0.2050` ordinary, `2.2314` streak), because excluding streaks leaves the model unexposed to out-of-distribution validation streaks.
+    - **Reload & L4 timing:** Exact reload passed (`0/4,500` mismatches); back-to-back L4 timing `1.55 ms (0.04)` (`N = 1`) and `17.27 ms (0.54)` (`N = 1,024`, `59,309 imgs/s`) vs `unifstreak` `1.56 / 17.15 ms`.
+  - **Ensembles:** `Compact-2` (`unifstreak + dropstreak`, `161k` total params) reached **`86.78%`** overall / **`94.77%`** ordinary (`212` errors); `Compact-4` (four `80k` models, `322k` params) reached **`86.93%`** overall (`588` errors) / **`95.02%`** ordinary (`202` errors); `ProbAvg-8` reached **`86.89%`** overall / **`95.07%`** ordinary (`200` errors).
+- **Diagnostic takeaway:** Completely removing the `2,080` unsolvable strong-streak spectra from training cleaned up both Mixup pairs and BatchNormalization statistics, pushing our `80,409`-parameter coordinate CNN past every single-model architecture we have tested — including our `2.82M`-parameter ResNet-SE (`35×` weights, `6×` slower batches). Both streak-mitigation policies (`dropstreak` for peak accuracy and `unifstreak` for peak calibration) warrant a compact multi-seed comparison (`seeds 42, 17, 29`) before deciding whether to add knowledge distillation from `ProbAvg-8` (`95.07%` ordinary).
+- **Evidence:** [Section 7.16 of the exploration notebook](project1_explorations.ipynb), [Stage 5b figure](artifacts/experiments/stage5b_dropstreak/stage5b_dropstreak_curves.png), [Stage 5b summary JSON](artifacts/experiments/stage5b_dropstreak/stage5b_dropstreak_summary.json).
+- **Assistance to disclose:** User-proposed streak-exclusion ablation, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), visual verification, and notebook/log updates.
+
 ## Template for future entries
 
 For each dated decision, record:
