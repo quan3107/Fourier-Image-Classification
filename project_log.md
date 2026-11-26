@@ -279,6 +279,19 @@ Use this log to record architectural and modelling decisions, their rationale, a
 - **Evidence:** [Section 7.17 of the exploration notebook](project1_explorations.ipynb), [Stage 5c figure](artifacts/experiments/stage5c_kd/stage5c_kd_curves.png), [Stage 5c summary JSON](artifacts/experiments/stage5c_kd/stage5c_kd_summary.json).
 - **Assistance to disclose:** AI-assisted online KD implementation (`OnlineDistiller`), Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), visual verification, and notebook/log updates.
 
+## 2026-11-26 · Stage 6a: Clean-data width scaling (`W32 142k`, `W48 316k`, `W64 560k` under `dropstreak`, new single-model record `86.73%` / `94.89%` ordinary)
+
+- **Decision:** Executed a controlled single-variable width sweep on our `5`-layer `FreqCoords2D` CNN strictly on the `18,920` clean ordinary training spectra (`sc < 0.85`, `67` epochs, `IntensityMixupDataset(alpha=0.2)`, `Dropout(0.20)`, `AdamW(wd=1e-4)`, seed `42`) on Colab NVIDIA L4, comparing `W24 (80k)` against `W32 (142k)`, `W48 (316k)`, and `W64 (560k)`. **Unlocked a clean monotonic scaling curve (`231 -> 222 -> 214 -> 207` ordinary errors), setting a new all-time single-model record with `M6c_w64_dropstreak` (`86.73%` overall / `94.89%` ordinary, statistically significant over both `80k W24` and `2.82M M4c` at `p <= 0.032`).**
+- **Verified seed-`42` validation & same-session NVIDIA L4 E2E timing results (`n = 4,500`, `test_idx` untouched):**
+  - `M2a_w24_dropstreak` (`80,409` params, ref): best `86.38%` (`613` err) / `94.30%` ord (`231` err), final `86.18%` / `94.18%`, ord cal NLL `0.2335`, E2E L4 `1.51 ms` (`N=1`) / `15.68 ms` (`N=1,024`, `65,323 imgs/s`).
+  - `M6a_w32_dropstreak` (`141,769` params, `177.3 s`): best (ep `60`) `86.18%` (`622` err) / **`94.52%` ord (`222` err)**, final `85.89%` / `94.28%`, ord cal NLL `0.2324`, E2E L4 `1.65 ms` / `17.09 ms` (`59,930 imgs/s`).
+  - `M6b_w48_dropstreak` (`316,329` params, `221.0 s`): best (ep `54`) **`86.71%` (`598` err)** / **`94.72%` ord (`214` err; `k=90.8%`)**, final `86.47%` / `94.62%`, ord cal NLL `0.2132`, E2E L4 `1.61 ms` / `23.46 ms` (`43,647 imgs/s`).
+  - **`M6c_w64_dropstreak` (`560,009` params, `281.8 s`, NEW SINGLE-MODEL RECORD):** best (ep `65`) **`86.73%` (`597` err)** / **`94.89%` ord (`207` err)**, final (ep `67`) **`86.69%` (`599` err)** / **`94.89%` ord (`207` err)**, ord cal NLL **`0.2087`** (all `0.4815`), paired ordinary vs `W24` best **`+24` (`p = 0.032`, 95% CI `[+0.10, +1.11]`)** and final **`+29` (`p = 0.009`, CI `[+0.20, +1.23]`)**, paired ordinary vs `2.82M M4c` **`+26` (`p = 0.030`, CI `[+0.10, +1.21]`)**, paired vs clean `M2a` **`+49` ord (`p = 0.00010`) / `+47` all (`p = 0.0039`)**, E2E L4 **`1.62 ms` / `29.77 ms` (`34,399 imgs/s`, `3.3×` faster than `M4c`)**.
+  - **Ensembles & reload:** `Width-4 (W24+W32+W48+W64)` broke `87%` overall and `<200` ordinary errors (**`87.07%`**, `582` err; **`95.26%` ord**, `192` err; ord cal NLL `0.1835`). Exact reload passed (`0 / 4,500` mismatches) for all four widths.
+- **Diagnostic takeaway:** Clean-data width scaling proved why earlier `2.82M` scaling stalled: before dropping the `2,080` noisy streaks, extra parameters were spent memorizing streak labels; once streaks are removed, scaling width from `24 -> 32 -> 48 -> 64` produces steady, statistically significant gains on normal spectra while cutting calibrated ordinary NLL (`0.2335 -> 0.2087`) and staying `5×` smaller and `3.3×` faster than `M4c`.
+- **Evidence:** [Section 7.18 of the exploration notebook](project1_explorations.ipynb), [Stage 6a figure](artifacts/experiments/stage6a_width/stage6a_width_scaling.png), [Stage 6a summary JSON](artifacts/experiments/stage6a_width/stage6a_width_summary.json).
+- **Assistance to disclose:** AI-assisted clean-data width sweep design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), figure polish, and notebook/log updates.
+
 ## Template for future entries
 
 For each dated decision, record:
