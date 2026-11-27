@@ -1891,8 +1891,8 @@ const PARETO = [
   { name: "M4a ResNet (2.84M)", params: 2843337, ms1: 4.43, ms1024: 53.31, acc: 85.69, ord: 93.83, nll: null, cat: "big", note: "35× larger CNN trained with streaks; zero overall gain over 80k M2a." },
   { name: "M4b HighRes (2.82M)", params: 2823161, ms1: 3.57, ms1024: 97.40, acc: 85.78, ord: 93.81, nll: 0.583, cat: "big", note: "6× slower batches, fixing only 5 normal errors over M2a." },
   { name: "M4c +Aug (2.82M)", params: 2823161, ms1: 3.57, ms1024: 97.40, acc: 86.29, ord: 94.25, nll: 0.544, cat: "bigwin", note: "Former single-model record before streaks were removed; 9× bigger than W48+Ctr." },
-  { name: "W48 + Phys Ang (319k)", params: 318953, ms1: 1.78, ms1024: 23.98, acc: 86.82, ord: 94.99, nll: 0.494, cat: "scale", note: "+2.6k frozen angular projection + Dense(32) hit 94.99% normal (203 err) and 86.82% overall." },
-  { name: "W48 + Center (319k BEST)", params: 318953, ms1: 1.67, ms1024: 23.80, acc: 86.91, ord: 94.99, nll: 0.486, cat: "star", note: "W48 + inner-disk readout (318,953 weights): 94.99% normal (203 err, 0.204 ord NLL) and 86.91% best overall, beating 560k W64 at 43% fewer weights." }
+  { name: "W48 + Phys Ang (319k)", params: 318953, ms1: 1.78, ms1024: 23.98, acc: 86.82, ord: 94.99, nll: 0.494, cat: "scale", note: "Ep-67 final preds: 94.99% normal (203 err) and 86.82% overall; saved best ep-66 .keras is 94.89% normal (207 err) / 86.80% overall." },
+  { name: "W48 + Center (319k BEST)", params: 318953, ms1: 1.67, ms1024: 23.80, acc: 86.84, ord: 94.99, nll: 0.486, cat: "star", note: "Ep-67 final preds: 94.99% normal (203 err, 0.204 ord NLL) and 86.84% overall; saved best ep-50 .keras is 94.97% normal (204 err) / 86.91% overall." }
 ];
 
 const SVG_NS = "http://www.w3.org/2000/svg";
