@@ -357,6 +357,25 @@ Use this log to record architectural and modelling decisions, their rationale, a
 - **Evidence:** [Section 7.23 of the exploration notebook](project1_explorations.ipynb), [Stage 7b figure](artifacts/experiments/stage7b_repvgg/stage7b_repvgg_curves.png), [Stage 7b summary JSON](artifacts/experiments/stage7b_repvgg/stage7b_repvgg_summary.json).
 - **Assistance to disclose:** AI-assisted `RepVGG` implementation & algebraic fusion design (`gpt-6.2-astra` `high` arXiv reset), Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), visual verification, and notebook/log updates.
 
+## 2026-11-27 · Stage 7c: `BatchNorm momentum=0.90`, SWA (`ep 60–67`), and clean-data BN refresh on `319k` consistent KD (new single-model records: `87.11% / 195` fixed SWA-raw, `87.18% / 193` saved best ep `65`, `42` `f↔k` swaps!)
+
+- **Decision:** Directly attacked the Keras `BN momentum=0.99` mid-training zig-zag and single-epoch ep-`67` dip on our plain `318,953`-parameter `W48` central-readout student (`67` epochs, `18,920` clean `sc < 0.85` spectra, seed `42`, zero extra inference weights/latency): lowered `BatchNormalization(momentum=0.90)` across all five conv stages, averaged weights uniformly across epochs `60–67` (SWA, Izmailov et al. arXiv:1803.05407), and tested a post-SWA clean-data BN statistics refresh across two teacher pools — our Stage 6b **2-teacher pair** (`pair_2t`, `184` ordinary errors) (**`M7c_w48_kd2t_bn90_swa`**) and a **3-teacher pool** adding `W64` (`diverse_3t`, `191` ordinary errors) (**`M7c_w48_kd3t_bn90_swa`**). **Promoted `BN momentum=0.90` + 2-teacher consistent KD + SWA (retaining online Mixup-calibrated BN stats, omitting clean-data BN overwrite) as our new all-time single-model leader (`199` raw ep-`67`, `195` fixed `swa_raw` [`87.11%`], and `193` saved best ep `65` [`87.18%`, `95.24%` ordinary, `42` `f↔k` swaps, `0.2025` ord cal NLL, `1.4 MB`, `24.08 ms` L4]), while rejecting both clean-data BN overwrite (`195 -> 201`, raw NLL `+0.033`) and the diluted 3-teacher pool (`222` SWA errors, `p = 0.033`).**
+- **Verified seed-`42` validation & same-session NVIDIA L4 E2E timing results (`n = 4,500`, `test_idx` untouched):**
+  - Teacher pools: `pair_2t` = `87.31%` (`571` err) / `95.46%` ord (`184` err, `0.1889` ord cal NLL); `diverse_3t` = `87.24%` (`574`) / `95.29%` ord (`191` err, `0.1832` ord cal NLL).
+  - **`M7c_w48_kd2t_bn90_swa` (`318,953` params, `289.9 s`, NEW SINGLE-MODEL RECORD):**
+    - Smoothness: `ep 20–50` jitter **`0.39 pp`** (`ep 35–50`: **`0.24 pp`** vs `0.34 pp` BN 0.99 / `0.66 pp` Shuf); `final5_mean` **`87.08%`** (7 consecutive epochs `60–66` `>= 87.0%`).
+    - Step-by-step ablation:
+      - `final_raw` (ep `67`, `BN 0.90` alone): **`87.00%` (`585`) / `95.09%` ord (`199` err — first fixed final epoch `< 200`!, `f↔k 44`, ord cal NLL `0.2031`)**
+      - `swa_raw` (ep `60–67` SWA, zero validation selection, retaining Mixup BN stats): **`87.11%` (`580`) / `95.19%` ord (`195` err, ord cal NLL `0.2030`)**
+      - `swa` (with clean-data BN overwrite): `86.98%` (`586`) / `95.04%` ord (`201` err, raw ord NLL worsened `0.2794 -> 0.3123`)
+      - **`best` (saved `*_best.keras`, ep `65`):** **`87.18%` (`577` err) / `95.24%` ord (`193` err, `f↔k 42` — beating 8-model ensemble's `44`!, cal NLL `0.4785 / 0.2025`)**
+    - E2E L4: **`1.77 ms` (`N=1`) / `24.08 ms` (`N=1,024`)** vs `M7a_kd67` `1.76 / 24.15 ms` and `W64` `1.65 / 29.84 ms`.
+  - `M7c_w48_kd3t_bn90_swa` (`318,953` params, `331.8 s`, rejected): `final_raw` `223`, `swa_raw` `223`, `swa` `222` (`94.52%` ord, `86.49%` all), `best` (ep `48`) `214`; paired `3T SWA vs 2T SWA`: **`−21` ord (`−0.52 pp [−0.99, −0.07]`, `p = 0.033`)**.
+  - All eight reloaded checkpoints passed exact verification (`0 / 4,500` mismatches).
+- **Diagnostic takeaway:** Lowering `BN momentum` from `0.99 -> 0.90` both eliminated the violent mid-training validation crashes and lifted raw epoch-`67` accuracy past `95.0%` (`199` ordinary errors, `87.00%` overall), while averaging epochs `60–67` *without* overwriting Mixup-calibrated BN statistics (`swa_raw`) locked **`195` ordinary errors (`87.11%` overall)** with zero validation cherry-picking, and epoch `65` hit **`193` ordinary errors (`95.24%`) / `87.18%` overall / `42` `f↔k` swaps** in one `1.4 MB` `319k` model!
+- **Evidence:** [Section 7.24 of the exploration notebook](project1_explorations.ipynb), [Stage 7c figure](artifacts/experiments/stage7c_kd_swa/stage7c_kd_swa_curves.png), [Stage 7c summary JSON](artifacts/experiments/stage7c_kd_swa/stage7c_kd_swa_summary.json).
+- **Assistance to disclose:** AI-assisted `BN momentum=0.90` + SWA + clean-BN ablation design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), figure polish, visual verification, and notebook/log updates.
+
 ## Template for future entries
 
 For each dated decision, record:
