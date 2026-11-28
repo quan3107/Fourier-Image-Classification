@@ -441,6 +441,20 @@ Use this log to record architectural and modelling decisions, their rationale, a
 - **Evidence:** [Section 7.28 of the exploration notebook](project1_explorations.ipynb), [Stage 7g figure](artifacts/experiments/stage7g_taper/stage7g_taper_curves.png), [Stage 7g summary JSON](artifacts/experiments/stage7g_taper/stage7g_taper_summary.json).
 - **Assistance to disclose:** AI-assisted arXiv literature reset & convex Mixup sample-weight taper design (`gpt-6.2-astra` `high`, Zhang & Sabuncu 2018 arXiv:1805.07836), Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), figure polish, visual verification, and notebook/log updates.
 
+## 2026-11-28 · Stage 7h (Arm B): `W40` (`223k`) efficiency ablation under our `BlurPool s1` + linear-taper recipe (rejected at pre-registered `seed 42` screen; `W48` confirmed as Pareto knee)
+
+- **Decision:** Executed Arm B from our `gpt-6.2-astra` (`high`) consultation on Colab NVIDIA L4 (`seed 42`, `67` epochs on `18,920` clean `sc < 0.85` spectra, exact Stage 7g `BlurPool s1`, `BN momentum = 0.90`, `[0.80, 0.85)` linear loss taper, `SWA-raw` epochs `60–67`): narrowed backbone widths from `W48` (`48-96-192`, `318,953` trainable params) to **`W40`** (`40-80-160`, **`223,033` trainable params = `-30.07%`**, `+360` frozen BlurPool weights) under pre-registered `seed 42` screening rules (`SWA-raw` ordinary errors `<= 192` and overall accuracy `>= 87.11%`). **Rejected `W40` at the `seed 42` screen (`195` `SWA-raw` ordinary errors and `87.02%` overall), skipping confirmation seeds `17` and `29` and locking `W48` (`318,953` trainable params) as the efficiency knee of our architecture.**
+- **Verified seed-`42` validation & same-session NVIDIA L4 E2E timing results (`n = 4,500`, `test_idx` untouched):**
+  - `M7h_w40_blurpool_s1_taper_s42` (`223,033` trainable params, `208.8 s`):
+    - **`SWA-raw` (primary):** `87.02%` (`584` err, `−0.29 pp` vs `W48`'s `87.31%`) / `95.19%` ord (`195` err, `−11` vs `W48`'s `184`, `f↔k 54` vs `46`, `c↔e 17` vs `12`, ord cal NLL `0.1970` vs `0.1855`, all cal NLL `0.4740` vs `0.4560`, trans `95/118`, cliff `7/42`).
+    - `final` (ep `67`): `87.00%` (`585`) / `95.12%` ord (`198` err vs `W48`'s `183`, ord cal NLL `0.1980`).
+    - `best` (ep `39` early spike): `87.18%` (`577`) / `95.49%` ord (`183` err, degraded ord cal NLL `0.2244`).
+  - Paired `W40 minus W48` (`seed 42`): `SWA-raw` ordinary `−11` (`−0.271 pp [−0.715, +0.148]`, `p = 0.278`), overall `−13` (`−0.289 pp`, `p = 0.335`).
+  - Same-session NVIDIA L4 latency & reload: `W40` achieved `1.75 ms` (`N=1`) / **`23.41 ms` (`N=1,024`, `+12.24%` batch speedup vs `W48` `1.72 / 26.67 ms`)**; all three checked checkpoints passed exact reload verification (`0 / 4,500` mismatches).
+- **Diagnostic takeaway:** Although `W40` achieved a genuine `30.1%` parameter cut and `12.2%` batch speedup on L4, shrinking channel width degraded fixed-checkpoint ordinary errors by `11` (`SWA-raw`) to `15` (`final`), increased `f↔k` (`46 -> 54`) and `c↔e` (`12 -> 17`) swaps, and cost `+0.0115` ordinary calibrated NLL. Stopping cleanly at the pre-registered `seed 42` screen confirms `W48` (`318,953` trainable params) + `BlurPool s1` + `[0.80, 0.85)` linear loss taper as our final architecture for Stage 8/Final Freeze.
+- **Evidence:** [Section 7.29 of the exploration notebook](project1_explorations.ipynb), [Stage 7h figure](artifacts/experiments/stage7h_w40/stage7h_w40_curves.png), [Stage 7h summary JSON](artifacts/experiments/stage7h_w40/stage7h_w40_summary.json).
+- **Assistance to disclose:** AI-assisted `W40` efficiency screen & pre-registered stop rule (`gpt-6.2-astra` `high`), Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), figure polish, visual verification, and notebook/log updates.
+
 ## Template for future entries
 
 For each dated decision, record:
