@@ -1,0 +1,42 @@
+{
+  "manifest": "baad48c912822896d0ca2d8c4dc49c41087f2de8ed2e313ecfd5d89eb2c3f2ce",
+  "rows": 4500,
+  "screens": {
+    "fast_factor_guided_s42": {
+      "seconds": 8.121606544000315,
+      "n": 4500,
+      "screen_reload_mismatches": 1,
+      "training_dataset_blocked": true,
+      "device": "NVIDIA L4",
+      "keras": "3.13.2",
+      "tensorflow": "2.21.0"
+    },
+    "regional_exact_guided_s42": {
+      "seconds": 7.09701279500041,
+      "n": 4500,
+      "screen_reload_mismatches": 0,
+      "training_dataset_blocked": true,
+      "device": "NVIDIA L4",
+      "keras": "3.13.2",
+      "tensorflow": "2.21.0"
+    },
+    "unrolled_guided_s42": {
+      "seconds": 10.560611774999416,
+      "n": 4500,
+      "screen_reload_mismatches": 0,
+      "training_dataset_blocked": true,
+      "device": "NVIDIA L4",
+      "keras": "3.13.2",
+      "tensorflow": "2.21.0"
+    },
+    "unrolled_physical_guided_s42": {
+      "seconds": 10.663931275999857,
+      "n": 4500,
+      "screen_reload_mismatches": 0,
+      "training_dataset_blocked": true,
+      "device": "NVIDIA L4",
+      "keras": "3.13.2",
+      "tensorflow": "2.21.0"
+    }
+  }
+}

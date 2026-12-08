@@ -1,0 +1,92 @@
+{
+  "training_only": true,
+  "optimizer_steps": 0,
+  "sample_seed": 10417,
+  "n": 512,
+  "reference": {
+    "teacher_correct": 504,
+    "median_similarity": 0.9999999403953552
+  },
+  "blind_initialization": {
+    "teacher_correct": 139,
+    "median_similarity": 0.6896122097969055
+  },
+  "directions": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      -2
+    ],
+    [
+      2,
+      -1
+    ]
+  ],
+  "results": {
+    "blind": {
+      "tomography": {
+        "teacher_correct": 94,
+        "median_similarity": 0.6680946350097656
+      },
+      "2": {
+        "teacher_correct": 203,
+        "median_similarity": 0.7282016277313232
+      },
+      "8": {
+        "teacher_correct": 334,
+        "median_similarity": 0.8491222858428955
+      }
+    },
+    "reference_alignment": {
+      "tomography": {
+        "teacher_correct": 307,
+        "median_similarity": 0.8489575386047363
+      },
+      "2": {
+        "teacher_correct": 445,
+        "median_similarity": 0.919425368309021
+      },
+      "8": {
+        "teacher_correct": 462,
+        "median_similarity": 0.9552053213119507
+      }
+    },
+    "true_line_sums": {
+      "tomography": {
+        "teacher_correct": 472,
+        "median_similarity": 0.9526969194412231
+      },
+      "2": {
+        "teacher_correct": 488,
+        "median_similarity": 0.9761354923248291
+      },
+      "8": {
+        "teacher_correct": 470,
+        "median_similarity": 0.9617547392845154
+      }
+    }
+  }
+}

@@ -1,0 +1,505 @@
+{
+  "checked_utc": "2026-11-30T15:24:41.993384+00:00",
+  "assignment_responses": [
+    {
+      "local_time": "2026-11-30 19:15:47,112",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:16:28,547",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:17:20,008",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:18:31,473",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:19:44,287",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:21:01,268",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:22:33,159",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:24:20,438",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:26:22,370",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:28:38,559",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:31:10,450",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:33:41,693",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:36:15,251",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:38:47,385",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:41:18,817",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:45:55,207",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:47:12,180",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:48:44,027",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:50:30,885",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:52:33,175",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:54:50,296",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:57:22,169",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 19:59:54,075",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:02:25,937",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:08:00,375",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:09:17,273",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:10:49,205",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:12:36,587",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:14:38,529",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:16:55,528",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:19:27,515",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:21:59,649",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:24:31,783",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:27:03,807",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:29:35,646",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:32:07,524",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:34:39,349",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:37:11,699",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:39:43,622",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:48:01,666",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:49:18,911",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:50:51,153",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:52:38,070",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:54:40,019",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:56:57,127",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 20:59:29,058",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:02:01,432",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:04:33,739",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:07:05,571",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:09:37,635",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:12:09,872",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:14:41,684",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:17:13,544",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:19:45,430",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:21:55,602",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:23:12,736",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:24:45,131",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:26:32,016",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:28:34,150",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:30:51,056",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:33:22,946",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:35:49,812",
+      "accelerator": "A100",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:37:20,516",
+      "accelerator": "A100",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:38:37,725",
+      "accelerator": "A100",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:40:06,930",
+      "accelerator": "A100",
+      "high_ram": true,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:41:23,880",
+      "accelerator": "A100",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:42:56,208",
+      "accelerator": "A100",
+      "high_ram": true,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:44:43,140",
+      "accelerator": "A100",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:46:45,444",
+      "accelerator": "A100",
+      "high_ram": true,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:49:02,375",
+      "accelerator": "A100",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:51:34,608",
+      "accelerator": "A100",
+      "high_ram": true,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:54:06,535",
+      "accelerator": "A100",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:56:38,794",
+      "accelerator": "A100",
+      "high_ram": true,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 21:59:10,736",
+      "accelerator": "A100",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 22:01:42,719",
+      "accelerator": "A100",
+      "high_ram": true,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 22:04:14,685",
+      "accelerator": "A100",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 22:06:47,298",
+      "accelerator": "A100",
+      "high_ram": true,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 22:09:19,365",
+      "accelerator": "A100",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 22:11:51,312",
+      "accelerator": "A100",
+      "high_ram": true,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 22:17:24,957",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 22:20:06,512",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 22:21:23,399",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 503
+    },
+    {
+      "local_time": "2026-11-30 22:22:30,042",
+      "accelerator": "L4",
+      "high_ram": false,
+      "http": 200
+    }
+  ],
+  "inventory": "[p1-l4-88all3] gpu-l4-s-ass1a1-2i6d82dinj5i7 | Hardware: L4 | Shape: Standard | Variant: GPU",
+  "usage": "Current balance: 1436.88 compute units\nUsage rate: 2.33/hr\nActive assignments: 1"
+}

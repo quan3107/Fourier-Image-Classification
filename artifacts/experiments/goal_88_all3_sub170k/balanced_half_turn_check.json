@@ -1,0 +1,10 @@
+{
+  "n": 33,
+  "membership": "train",
+  "routed": 29,
+  "reference_mean_pixel_error": 0.005078899208456278,
+  "trainable_parameters": 165826,
+  "optimizer_updates": 0,
+  "fresh_reload_mismatches": 0,
+  "maximum_translation_half_turn_logit_error": 7.152557373046875e-07
+}

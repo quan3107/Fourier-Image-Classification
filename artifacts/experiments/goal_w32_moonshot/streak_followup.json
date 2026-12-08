@@ -1,0 +1,421 @@
+{
+  "n": 446,
+  "recorded_predictors": 83,
+  "models": {
+    "probe_geometry_linear": {
+      "correct": 44,
+      "raw_p": 0.8385080745962702,
+      "adjusted_p": 1.0
+    },
+    "probe_geometry_ridge": {
+      "correct": 44,
+      "raw_p": 0.8465576721163942,
+      "adjusted_p": 1.0
+    },
+    "probe_geometry_knn": {
+      "correct": 44,
+      "raw_p": 0.8430078496075196,
+      "adjusted_p": 1.0
+    },
+    "probe_geometry_rbf": {
+      "correct": 35,
+      "raw_p": 0.9950002499875006,
+      "adjusted_p": 1.0
+    },
+    "probe_geometry_mlp": {
+      "correct": 55,
+      "raw_p": 0.2781360931953402,
+      "adjusted_p": 1.0
+    },
+    "probe_raw_linear": {
+      "correct": 47,
+      "raw_p": 0.671666416679166,
+      "adjusted_p": 1.0
+    },
+    "probe_raw_ridge": {
+      "correct": 43,
+      "raw_p": 0.8713064346782661,
+      "adjusted_p": 1.0
+    },
+    "probe_raw_knn": {
+      "correct": 45,
+      "raw_p": 0.8039598020098995,
+      "adjusted_p": 1.0
+    },
+    "probe_raw_rbf": {
+      "correct": 50,
+      "raw_p": 0.49242537873106346,
+      "adjusted_p": 1.0
+    },
+    "probe_raw_mlp": {
+      "correct": 45,
+      "raw_p": 0.6922653867306635,
+      "adjusted_p": 1.0
+    },
+    "probe_log_linear": {
+      "correct": 55,
+      "raw_p": 0.23868806559672015,
+      "adjusted_p": 1.0
+    },
+    "probe_log_ridge": {
+      "correct": 54,
+      "raw_p": 0.288235588220589,
+      "adjusted_p": 1.0
+    },
+    "probe_log_knn": {
+      "correct": 49,
+      "raw_p": 0.6574171291435428,
+      "adjusted_p": 1.0
+    },
+    "probe_log_rbf": {
+      "correct": 42,
+      "raw_p": 0.8965551722413879,
+      "adjusted_p": 1.0
+    },
+    "probe_log_mlp": {
+      "correct": 48,
+      "raw_p": 0.5076746162691865,
+      "adjusted_p": 1.0
+    },
+    "probe_rank_linear": {
+      "correct": 52,
+      "raw_p": 0.37403129843507826,
+      "adjusted_p": 1.0
+    },
+    "probe_rank_ridge": {
+      "correct": 47,
+      "raw_p": 0.6744662766861657,
+      "adjusted_p": 1.0
+    },
+    "probe_rank_knn": {
+      "correct": 52,
+      "raw_p": 0.40942952852357384,
+      "adjusted_p": 1.0
+    },
+    "probe_rank_rbf": {
+      "correct": 41,
+      "raw_p": 0.9106544672766361,
+      "adjusted_p": 1.0
+    },
+    "probe_rank_mlp": {
+      "correct": 54,
+      "raw_p": 0.26898655067246635,
+      "adjusted_p": 1.0
+    },
+    "probe_off_ridge_linear": {
+      "correct": 49,
+      "raw_p": 0.5741712914354282,
+      "adjusted_p": 1.0
+    },
+    "probe_off_ridge_ridge": {
+      "correct": 52,
+      "raw_p": 0.40187990600469975,
+      "adjusted_p": 1.0
+    },
+    "probe_off_ridge_knn": {
+      "correct": 45,
+      "raw_p": 0.8427578621068946,
+      "adjusted_p": 1.0
+    },
+    "probe_off_ridge_rbf": {
+      "correct": 47,
+      "raw_p": 0.6831658417079146,
+      "adjusted_p": 1.0
+    },
+    "probe_off_ridge_mlp": {
+      "correct": 47,
+      "raw_p": 0.6749662516874156,
+      "adjusted_p": 1.0
+    },
+    "probe_inpaint_linear": {
+      "correct": 49,
+      "raw_p": 0.5715714214289286,
+      "adjusted_p": 1.0
+    },
+    "probe_inpaint_ridge": {
+      "correct": 54,
+      "raw_p": 0.27958602069896504,
+      "adjusted_p": 1.0
+    },
+    "probe_inpaint_knn": {
+      "correct": 44,
+      "raw_p": 0.895705214739263,
+      "adjusted_p": 1.0
+    },
+    "probe_inpaint_rbf": {
+      "correct": 37,
+      "raw_p": 0.9799010049497525,
+      "adjusted_p": 1.0
+    },
+    "probe_inpaint_mlp": {
+      "correct": 48,
+      "raw_p": 0.5368231588420579,
+      "adjusted_p": 1.0
+    },
+    "probe_dc_ring_linear": {
+      "correct": 56,
+      "raw_p": 0.19559022048897556,
+      "adjusted_p": 1.0
+    },
+    "probe_dc_ring_ridge": {
+      "correct": 53,
+      "raw_p": 0.35003249837508127,
+      "adjusted_p": 1.0
+    },
+    "probe_dc_ring_knn": {
+      "correct": 54,
+      "raw_p": 0.2823358832058397,
+      "adjusted_p": 1.0
+    },
+    "probe_dc_ring_rbf": {
+      "correct": 48,
+      "raw_p": 0.6166191690415479,
+      "adjusted_p": 1.0
+    },
+    "probe_dc_ring_mlp": {
+      "correct": 50,
+      "raw_p": 0.5254737263136843,
+      "adjusted_p": 1.0
+    },
+    "probe_raw_cnn": {
+      "correct": 52,
+      "raw_p": 0.3987800609969501,
+      "adjusted_p": 1.0
+    },
+    "probe_inpaint_cnn": {
+      "correct": 51,
+      "raw_p": 0.38543072846357684,
+      "adjusted_p": 1.0
+    },
+    "affine_power": {
+      "correct": 48,
+      "raw_p": 0.4978751062446878,
+      "adjusted_p": 1.0
+    },
+    "atlas_both": {
+      "correct": 44,
+      "raw_p": 0.9666016699165042,
+      "adjusted_p": 1.0
+    },
+    "atlas_source": {
+      "correct": 55,
+      "raw_p": 0.7990100494975251,
+      "adjusted_p": 1.0
+    },
+    "attention_consensus": {
+      "correct": 69,
+      "raw_p": 0.006449677516124194,
+      "adjusted_p": 0.1688915554222289
+    },
+    "attention_end_to_end": {
+      "correct": 54,
+      "raw_p": 0.696365181740913,
+      "adjusted_p": 1.0
+    },
+    "attention_refined": {
+      "correct": 64,
+      "raw_p": 0.07214639268036598,
+      "adjusted_p": 0.7808609569521524
+    },
+    "attention": {
+      "correct": 65,
+      "raw_p": 0.044347782610869455,
+      "adjusted_p": 0.6477176141192941
+    },
+    "attention_xla": {
+      "correct": 65,
+      "raw_p": 0.044347782610869455,
+      "adjusted_p": 0.6477176141192941
+    },
+    "bottleneck_hard": {
+      "correct": 58,
+      "raw_p": 0.11909404529773511,
+      "adjusted_p": 0.99990000499975
+    },
+    "complete_transport": {
+      "correct": 54,
+      "raw_p": 0.8773061346932653,
+      "adjusted_p": 1.0
+    },
+    "coords_repaired": {
+      "correct": 53,
+      "raw_p": 0.36668166591670415,
+      "adjusted_p": 1.0
+    },
+    "cylinder_source": {
+      "correct": 57,
+      "raw_p": 0.5874206289685515,
+      "adjusted_p": 0.999950002499875
+    },
+    "fovea_source": {
+      "correct": 61,
+      "raw_p": 0.03529823508824559,
+      "adjusted_p": 0.9847507624618769
+    },
+    "full_power": {
+      "correct": 44,
+      "raw_p": 0.9030548472576371,
+      "adjusted_p": 1.0
+    },
+    "fusion_polar_feature": {
+      "correct": 57,
+      "raw_p": 0.2064396780160992,
+      "adjusted_p": 0.999950002499875
+    },
+    "half_source": {
+      "correct": 48,
+      "raw_p": 0.6220188990550473,
+      "adjusted_p": 1.0
+    },
+    "native_live": {
+      "correct": 60,
+      "raw_p": 0.3062346882655867,
+      "adjusted_p": 0.9966501674916254
+    },
+    "native_power": {
+      "correct": 60,
+      "raw_p": 0.31393430328483574,
+      "adjusted_p": 0.9966501674916254
+    },
+    "native_repair": {
+      "correct": 60,
+      "raw_p": 0.3089845507724614,
+      "adjusted_p": 0.9966501674916254
+    },
+    "polar_complete": {
+      "correct": 55,
+      "raw_p": 0.8130593470326484,
+      "adjusted_p": 1.0
+    },
+    "polar_consistent": {
+      "correct": 68,
+      "raw_p": 0.0012499375031248437,
+      "adjusted_p": 0.2519874006299685
+    },
+    "polar_cycles": {
+      "correct": 58,
+      "raw_p": 0.6731663416829159,
+      "adjusted_p": 0.99990000499975
+    },
+    "polar_ink": {
+      "correct": 60,
+      "raw_p": 0.32278386080695964,
+      "adjusted_p": 0.9966501674916254
+    },
+    "polar_inverse": {
+      "correct": 62,
+      "raw_p": 0.08529573521323934,
+      "adjusted_p": 0.9510524473776312
+    },
+    "polar_lag": {
+      "correct": 60,
+      "raw_p": 0.3246337683115844,
+      "adjusted_p": 0.9966501674916254
+    },
+    "polar_live": {
+      "correct": 50,
+      "raw_p": 0.021898905054747262,
+      "adjusted_p": 1.0
+    },
+    "polar_neighbors": {
+      "correct": 56,
+      "raw_p": 0.7477626118694065,
+      "adjusted_p": 1.0
+    },
+    "polar_power": {
+      "correct": 60,
+      "raw_p": 0.303884805759712,
+      "adjusted_p": 0.9966501674916254
+    },
+    "polar_sam_checked": {
+      "correct": 61,
+      "raw_p": 0.1976901154942253,
+      "adjusted_p": 0.9847507624618769
+    },
+    "polar_sam": {
+      "correct": 54,
+      "raw_p": 1.0,
+      "adjusted_p": 1.0
+    },
+    "polar_shallow": {
+      "correct": 63,
+      "raw_p": 0.06989650517474126,
+      "adjusted_p": 0.887505624718764
+    },
+    "polar_wedges": {
+      "correct": 60,
+      "raw_p": 0.3269836508174591,
+      "adjusted_p": 0.9966501674916254
+    },
+    "stacked_double": {
+      "correct": 51,
+      "raw_p": 0.15809209539523023,
+      "adjusted_p": 1.0
+    },
+    "twins_live": {
+      "correct": 59,
+      "raw_p": 0.35553222338883056,
+      "adjusted_p": 0.99950002499875
+    },
+    "companion": {
+      "correct": 54,
+      "raw_p": 0.728013599320034,
+      "adjusted_p": 1.0
+    },
+    "pairs": {
+      "correct": 65,
+      "raw_p": 0.044347782610869455,
+      "adjusted_p": 0.6477176141192941
+    },
+    "refinement": {
+      "correct": 64,
+      "raw_p": 0.07214639268036598,
+      "adjusted_p": 0.7808609569521524
+    },
+    "fusion_screen_scores_native": {
+      "correct": 47,
+      "raw_p": 0.6787660616969151,
+      "adjusted_p": 1.0
+    },
+    "fusion_screen_scores_native_feature": {
+      "correct": 56,
+      "raw_p": 0.3819309034548273,
+      "adjusted_p": 1.0
+    },
+    "fusion_screen_scores_polar": {
+      "correct": 52,
+      "raw_p": 0.41392930353482327,
+      "adjusted_p": 1.0
+    },
+    "fusion_screen_scores_polar_feature": {
+      "correct": 57,
+      "raw_p": 0.2064396780160992,
+      "adjusted_p": 0.999950002499875
+    },
+    "bottleneck_soft": {
+      "correct": 50,
+      "raw_p": 0.5474226288685565,
+      "adjusted_p": 1.0
+    },
+    "pair_width40_hidden32": {
+      "correct": 59,
+      "raw_p": 0.41942902854857256,
+      "adjusted_p": 0.99950002499875
+    },
+    "pair_width44_hidden32": {
+      "correct": 61,
+      "raw_p": 0.20508974551272435,
+      "adjusted_p": 0.9847507624618769
+    },
+    "pair_width44_hidden40": {
+      "correct": 62,
+      "raw_p": 0.1263936803159842,
+      "adjusted_p": 0.9510524473776312
+    },
+    "pair_width48_hidden24": {
+      "correct": 59,
+      "raw_p": 0.4502274886255687,
+      "adjusted_p": 0.99950002499875
+    }
+  }
+}

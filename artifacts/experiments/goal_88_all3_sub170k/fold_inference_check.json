@@ -1,0 +1,48 @@
+{
+  "training_rows": 128,
+  "optimizer_updates": 0,
+  "models": {
+    "fast_factor": {
+      "params": 141641,
+      "max_logit_change": 8.106231689453125e-06,
+      "label_changes": 0,
+      "reload_label_changes": 0,
+      "checkpoint": true
+    },
+    "unrolled": {
+      "params": 130809,
+      "max_logit_change": 7.867813110351562e-06,
+      "label_changes": 0,
+      "reload_label_changes": 0,
+      "checkpoint": true
+    },
+    "dual": {
+      "params": 94489,
+      "max_logit_change": 1.210719347000122e-08,
+      "label_changes": 0,
+      "reload_label_changes": 0,
+      "checkpoint": false
+    },
+    "feedback8": {
+      "params": 123099,
+      "max_logit_change": 2.250075340270996e-06,
+      "label_changes": 0,
+      "reload_label_changes": 0,
+      "checkpoint": false
+    },
+    "source_parity": {
+      "params": 149010,
+      "max_logit_change": 8.940696716308594e-08,
+      "label_changes": 0,
+      "reload_label_changes": 0,
+      "checkpoint": false
+    },
+    "polar_compressed": {
+      "params": 155537,
+      "max_logit_change": 2.240994945168495e-09,
+      "label_changes": 0,
+      "reload_label_changes": 0,
+      "checkpoint": false
+    }
+  }
+}

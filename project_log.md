@@ -523,6 +523,38 @@ Use this log to record architectural and modelling decisions, their rationale, a
 - **Evidence:** [Section 7.34 of the exploration notebook](project1_explorations.ipynb), [Stage 7m figure](artifacts/experiments/stage7m_blearn/stage7m_blearn_curves.png), [Stage 7m summary JSON](artifacts/experiments/stage7m_blearn/stage7m_blearn_summary.json).
 - **Assistance to disclose:** AI-assisted SVD pair-error diagnosis, learnable Taylor-basis ablation design, Colab L4 execution, delegated monitoring (`gpt-6.2-sol`), visual verification, and notebook/log updates.
 
+## 2026-11-30 · Post-training compression (`Prune48 + LDA`) and Circular Log-Polar Breakthrough (`W32` family, `156k–166k` params, `87.67%–87.74%` 3-seed val)
+
+- **Decision:** Tested post-training greedy channel pruning (`192 -> 48`) with exact Conv+BN folding and a 25% shrunk-covariance LDA head (`Prune48 + LDA`, `192,617` params; Ledoit & Wolf 2004), then replaced the `32×32` Cartesian input with a `20×32` half-turn circular log-polar cylinder (`SpectralViews`, `±12` wrapped angular halo) paired with `1e-7`-verified 8-bit Fienup HIO/ER training source recovery (`18,806/18,920 = 99.40%` ordinary training spectra recovered as handwritten digits `{0, 2, 3, 4, 5, 6, 7, 8, 9}`), online spatial stroke deformations, power-space Mixup, and soft uniform `1/9` streak targets (`sc >= 0.85`).
+- **Verified 3-seed validation results (`seeds 42, 17, 29`, `n = 4,500`, `test_idx` untouched):**
+  - `Prune48 + LDA` (`192,617` params): `87.12%` val (`4.35 pp` gap, `0.4207` cal NLL, L4 `1.46 / 25.25 ms`).
+  - `W32 polar_power` (`165,673` params, `110` ep / batch `192`, SWA `104–110`): **`87.67%`** val (`+0.63 pp` vs. `W48`, `2.87 pp` gap, `0.3358` cal NLL, L4 `1.41 / 17.61 ms`).
+  - `W32 regional_morph_guided` (`156,169` params, `channel_projection 96->32` + 8 learned spatial regions + raw `9×9` DC bypass, `125` ep + `85` ep Cartesian teacher): **`87.74%`** val (`96.01%` ord, `2.74 pp` gap, `0.3324` cal NLL, L4 `1.53 / 18.39 ms`); removing the teacher yielded an accuracy tie (`-2 / 13,500`).
+  - Rejected `W32 attention_refined` (`189.2k`, gap `3.46 pp`), GCE loss (Zhang & Sabuncu 2018), and unrolled 1/2/8-step spatial decoders (`86.96%–87.47%`, `23.7–92.9 ms`). Teacher headroom probes (`polar_teacher` `88.13%`, `source_teacher` `88.44%`, gated routing `88.54%`) directly motivated conditional in-graph phase retrieval.
+- **Evidence:** [project1_explorations.ipynb](project1_explorations.ipynb) (Section 7.3–7.4), `artifacts/experiments/goal_88_all3_sub170k/`.
+- **Assistance to disclose:** AI-assisted phase-retrieval forensics, log-polar cylinder design, Colab L4 execution, and epoch/budget fairness review (`gpt-6.2-astra` `high`).
+
+## 2026-12-01 · Exhaustive Streak Forensics & Synthetic Positive Control (137 CV models, `1.59e-15` reconstruction proof)
+
+- **Decision:** Investigated whether the `~10%` strong streaks (`sc >= 0.85`, `2,080` train / `446` val) contain any subtle class signal above uniform `1/9` guessing (`11.11%`, `ln(9) = 2.19722` nats), using strict group-preserving 5-fold CV on `train_idx` before pre-registered validation evaluation.
+- **Verified findings:**
+  - Reconstructed **all `2,080 / 2,080` training streaks and `446 / 446` validation streaks** to `<= 1.59e-15` per-pixel spectral error; every label contains the same family of handwritten `1` strokes (class-balance chi-square `p = 0.229`; index-order `p = 0.234`); `99.75%` (`14,100/14,136`) of dim pixels (`1–30/255`) are stroke-edge anti-aliasing within `2 px` of the bright core.
+  - Synthetic faint-digit positive control (`2–30/255` peak digits buried behind bright bars) scored **`26.2%–37.1%`** (`36.6%` at `2–10/255`), whereas identical readers collapsed to **`10.24%–11.97%`** on real streaks.
+  - Across `137` CV configurations (MLPs, polar/Radon CNNs, rank 1–8 SVD residuals, off-axis autocorrelation, GBDT, RBF-SVM, kernel ridge, NCA, LMNN, SupCon, 36 teacher-transfer probes), zero pre-registered rules beat uniform chance or NLL `2.1972` on validation (`rank-2` dropped to `47/442 = 10.63%`, `p = 1.000`; `rank-5` scored `61/442 = 13.80%`, adjusted `p = 0.423`, NLL `2.2016`). Confirmed soft uniform `1/9` supervision on `sc >= 0.85` as Bayes-optimal.
+- **Evidence:** [project1_explorations.ipynb](project1_explorations.ipynb) (Section 5.3, Figure 3), `artifacts/experiments/goal_streak_signal/`, `artifacts/experiments/goal_streak_pattern_max/`.
+- **Assistance to disclose:** AI-assisted forensic sweep and positive-control verification (`gpt-6.2-astra` `high`/`max`) on Colab CPU.
+
+## 2026-12-01 · Winning Architecture: Cropped Hartley Student (`168,630` trainable params, `88.18%` 3-seed L4 val, faster than `W48` at `N=1` and `N=1,024`)
+
+- **Decision:** Combined the trimmed folded `regional_exact` polar CNN (`156,169` params, `±10` wrapped halo, `85` coarse epochs, last-5 SWA, zero teacher) with a zero-parameter gate (`sc < 0.85` and `p1 - p2 < 0.50`, routing `~4.6%–5.3%` hard inputs in 8-image XLA blocks), a 2-step blind `(a, b)` scale estimator + 40-step separable real-valued Discrete Hartley Transform HIO/ER solver (`C = H @ S @ H`; Bracewell 1983), and a `12,461`-parameter C2-equivariant `HalfTurnConv` spatial expert (`widths = 8, 10, 12, 14, 14`, `65` epochs; Cohen & Welling 2016), fusing logits `0.5 * (z_spec + z_spat)` inside one standalone Keras model (`6` custom serializable layers).
+- **Verified 3-seed Colab NVIDIA L4 results (`seeds 42, 17, 29`, `n = 4,500` val, `test_idx` untouched):**
+  - Validation accuracy: **`88.02% / 88.29% / 88.22%`** (`3,961 / 3,973 / 3,970`), **mean `88.18%`**, `96.46%` ordinary, **`2.06 pp`** gap, **`0.3236`** calibrated NLL (`0.1170` ord).
+  - Reload & cross-path parity: **`0 / 4,500`** mismatches on every seed across separate fresh kernels (`Cell 1 -> 3` vs. isolated `Cell 2 -> 3`).
+  - Interleaved L4 latency: **`1.450–1.530 ms`** (`N=1` unrouted; `2.306 ms` routed) and **`23.320–24.337 ms`** (`N=1,024`), faster than `W48` (`1.691–1.743 ms` / `25.519–25.804 ms`) at `-47.1%` fewer parameters. Same-weight ablation (`1,024`, `26` routed): native GPU FFT `29.163 ms` -> Hartley matmul `23.138 ms` (`-6.02 ms`) -> trimmed `±10` halo `22.509 ms` (`-0.63 ms`) vs. `W48` `25.255 ms`.
+- **Evidence:** [project1_explorations.ipynb](project1_explorations.ipynb) (Sections 7.5, 8, 9), `artifacts/experiments/goal_88_all3_sub170k/regional_conditional_support_xla_comparison.md`.
+- **Assistance to disclose:** AI-assisted Hartley XLA engineering, `HalfTurnConv` design, and 3-seed L4 verification (`gpt-6.2-astra` `high`).
+
+
 ## Template for future entries
 
 For each dated decision, record:

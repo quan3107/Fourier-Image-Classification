@@ -1,0 +1,13 @@
+{
+  "params": 156169,
+  "synthetic_losses": [
+    2.2063100337982178,
+    3.62495493888855
+  ],
+  "optimizer_steps": 0,
+  "mix_between_same_group": true,
+  "streaks_preserved": true,
+  "symmetry_error": 0.0,
+  "reload_n": 19,
+  "reload_mismatches": 0
+}

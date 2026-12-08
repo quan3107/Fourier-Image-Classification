@@ -1,0 +1,43 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796137176.724534   30388 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796137176.791920   30388 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796137179.136857   30388 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1796137181.970044   30388 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1796137181.971681   30388 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1796137183.782342   30388 cuda_dnn.cc:461] Loaded cuDNN version 92800
+I0000 00:00:1796137185.715890   30388 service.cc:153] XLA service 0x3f591f40 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+I0000 00:00:1796137185.715926   30388 service.cc:161]   StreamExecutor [0]: NVIDIA L4, Compute Capability 8.9 (Driver: 13.0.0; Runtime: 12.9.0; Toolkit: 12.5.0; DNN: 9.28.0)
+I0000 00:00:1796137185.737373   30388 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+I0000 00:00:1796137186.110879   30388 dot_merger.cc:481] Merging Dots in computation: cond_while_body_2141_const_0_rearrange_0__.42.clone
+I0000 00:00:1796137186.202532   30388 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1796137191.670006   30388 device_compiler.h:208] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+I0000 00:00:1796137192.821527   30388 dot_merger.cc:481] Merging Dots in computation: cond_while_hartley_recovery_1_while_body_3806_const_0__.31.clone
+I0000 00:00:1796137192.821625   30388 dot_merger.cc:481] Merging Dots in computation: cond_while_body_3434_const_0_rearrange_0__.42.clone
+I0000 00:00:1796137192.882889   30388 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1796137192.980363   30388 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1796137197.374217   30388 dot_merger.cc:481] Merging Dots in computation: cond_while_hartley_recovery_1_1_while_body_5158_const_0__.31.clone
+I0000 00:00:1796137197.374333   30388 dot_merger.cc:481] Merging Dots in computation: cond_while_body_4786_const_0_rearrange_0__.42.clone
+I0000 00:00:1796137201.712435   30388 dot_merger.cc:481] Merging Dots in computation: cond_while_body_6138_const_0_rearrange_0__.42.clone
+I0000 00:00:1796137205.655091   30388 dot_merger.cc:481] Merging Dots in computation: cond_while_hartley_recovery_2_1_while_body_7814_const_0__.32.clone
+I0000 00:00:1796137205.655193   30388 dot_merger.cc:481] Merging Dots in computation: cond_while_body_7442_const_0_rearrange_0__.43.clone
+I0000 00:00:1796137210.096371   30450 dot_merger.cc:481] Merging Dots in computation: cond_while_body_8805_const_0_rearrange_0__.42.clone
+I0000 00:00:1796137210.228135   30450 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1796137214.790485   30451 dot_merger.cc:481] Merging Dots in computation: cond_while_hartley_recovery_1_while_body_10585_const_0__.31.clone
+I0000 00:00:1796137214.790585   30451 dot_merger.cc:481] Merging Dots in computation: cond_while_body_10213_const_0_rearrange_0__.42.clone
+I0000 00:00:1796137218.776347   30452 dot_merger.cc:481] Merging Dots in computation: cond_while_hartley_recovery_1_1_while_body_12056_const_0__.31.clone
+I0000 00:00:1796137218.776445   30452 dot_merger.cc:481] Merging Dots in computation: cond_while_body_11684_const_0_rearrange_0__.42.clone
+I0000 00:00:1796137222.972418   30450 dot_merger.cc:481] Merging Dots in computation: cond_while_body_13155_const_0_rearrange_0__.42.clone
+I0000 00:00:1796137226.760630   30449 dot_merger.cc:481] Merging Dots in computation: cond_while_hartley_recovery_2_1_while_body_14946_const_0__.32.clone
+I0000 00:00:1796137226.760737   30449 dot_merger.cc:481] Merging Dots in computation: cond_while_body_14574_const_0_rearrange_0__.43.clone
+WARNING:tensorflow:5 out of the last 5 calls to <function benchmark_interleaved_models.<locals>.make_fn.<locals>._f at 0x7cf1ec15d8a0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 6 calls to <function benchmark_interleaved_models.<locals>.make_fn.<locals>._f at 0x7cf1ec15e020> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+I0000 00:00:1796137230.370689   30450 dot_merger.cc:481] Merging Dots in computation: cond_while_body_8805_const_0_rearrange_0__.42.clone
+I0000 00:00:1796137233.989415   30449 dot_merger.cc:481] Merging Dots in computation: cond_while_hartley_recovery_1_while_body_10585_const_0__.31.clone
+I0000 00:00:1796137233.989529   30449 dot_merger.cc:481] Merging Dots in computation: cond_while_body_10213_const_0_rearrange_0__.42.clone
+I0000 00:00:1796137237.737549   30449 dot_merger.cc:481] Merging Dots in computation: cond_while_hartley_recovery_1_1_while_body_12056_const_0__.31.clone
+I0000 00:00:1796137237.737652   30449 dot_merger.cc:481] Merging Dots in computation: cond_while_body_11684_const_0_rearrange_0__.42.clone
+I0000 00:00:1796137241.434645   30449 dot_merger.cc:481] Merging Dots in computation: cond_while_body_13155_const_0_rearrange_0__.42.clone
+I0000 00:00:1796137245.041062   30451 dot_merger.cc:481] Merging Dots in computation: cond_while_hartley_recovery_2_1_while_body_14946_const_0__.32.clone
+I0000 00:00:1796137245.041164   30451 dot_merger.cc:481] Merging Dots in computation: cond_while_body_14574_const_0_rearrange_0__.43.clone

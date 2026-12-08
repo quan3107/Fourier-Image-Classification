@@ -1,0 +1,146 @@
+{
+  "polar_power": {
+    "recipe": "polar_power",
+    "seeds": [
+      42,
+      17,
+      29
+    ],
+    "rule": "equal mean of class probabilities",
+    "total_trainable": 497019,
+    "correct": 3958,
+    "accuracy_percent": 87.95555555555555,
+    "ordinary_errors": 157,
+    "streak_correct": 61,
+    "ordinary_all_wrong": 120,
+    "ordinary_disagreement": 144
+  },
+  "polar_inverse": {
+    "recipe": "polar_inverse",
+    "seeds": [
+      42,
+      17,
+      29
+    ],
+    "rule": "equal mean of class probabilities",
+    "total_trainable": 497019,
+    "correct": 3967,
+    "accuracy_percent": 88.15555555555555,
+    "ordinary_errors": 152,
+    "streak_correct": 65,
+    "ordinary_all_wrong": 117,
+    "ordinary_disagreement": 150
+  },
+  "attention_refined": {
+    "recipe": "attention_refined",
+    "seeds": [
+      42,
+      17,
+      29
+    ],
+    "rule": "equal mean of class probabilities",
+    "total_trainable": 567483,
+    "correct": 3965,
+    "accuracy_percent": 88.1111111111111,
+    "ordinary_errors": 152,
+    "streak_correct": 63,
+    "ordinary_all_wrong": 113,
+    "ordinary_disagreement": 143
+  },
+  "attention_consensus": {
+    "recipe": "attention_consensus",
+    "seeds": [
+      42,
+      17,
+      29
+    ],
+    "rule": "equal mean of class probabilities",
+    "total_trainable": 567483,
+    "correct": 3962,
+    "accuracy_percent": 88.04444444444445,
+    "ordinary_errors": 154,
+    "streak_correct": 62,
+    "ordinary_all_wrong": 114,
+    "ordinary_disagreement": 141
+  },
+  "attention": {
+    "recipe": "attention",
+    "seeds": [
+      42,
+      17,
+      29
+    ],
+    "rule": "equal mean of class probabilities",
+    "total_trainable": 567483,
+    "correct": 3960,
+    "accuracy_percent": 88.0,
+    "ordinary_errors": 157,
+    "streak_correct": 63,
+    "ordinary_all_wrong": 111,
+    "ordinary_disagreement": 147
+  },
+  "attention_xla": {
+    "recipe": "attention_xla",
+    "seeds": [
+      42,
+      17,
+      29
+    ],
+    "rule": "equal mean of class probabilities",
+    "total_trainable": 567483,
+    "correct": 3960,
+    "accuracy_percent": 88.0,
+    "ordinary_errors": 157,
+    "streak_correct": 63,
+    "ordinary_all_wrong": 111,
+    "ordinary_disagreement": 147
+  },
+  "polar_shallow": {
+    "recipe": "polar_shallow",
+    "seeds": [
+      42,
+      17,
+      29
+    ],
+    "rule": "equal mean of class probabilities",
+    "total_trainable": 563187,
+    "correct": 3941,
+    "accuracy_percent": 87.57777777777778,
+    "ordinary_errors": 173,
+    "streak_correct": 60,
+    "ordinary_all_wrong": 121,
+    "ordinary_disagreement": 152
+  },
+  "bottleneck_hard": {
+    "recipe": "bottleneck_hard",
+    "seeds": [
+      42,
+      17,
+      29
+    ],
+    "rule": "equal mean of class probabilities",
+    "total_trainable": 590019,
+    "correct": 3954,
+    "accuracy_percent": 87.86666666666667,
+    "ordinary_errors": 158,
+    "streak_correct": 58,
+    "ordinary_all_wrong": 110,
+    "ordinary_disagreement": 148
+  },
+  "fusion_polar_feature": {
+    "recipe": "fusion_polar_feature",
+    "seeds": [
+      42,
+      17,
+      29
+    ],
+    "rule": "equal mean of class probabilities",
+    "total_trainable": 584931,
+    "correct": 3952,
+    "accuracy_percent": 87.82222222222222,
+    "ordinary_errors": 156,
+    "streak_correct": 54,
+    "ordinary_all_wrong": 120,
+    "ordinary_disagreement": 142
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "optimizer_updates": 0,
+  "synthetic_fit": 64,
+  "synthetic_held": 19,
+  "logit_mse_before": 1.553499350848142e-05,
+  "logit_mse_after": 1.4616152732571663e-08,
+  "params": 158257,
+  "trainable_tensors": 12,
+  "notebook_mismatches": 0,
+  "training_file_blocked": true
+}

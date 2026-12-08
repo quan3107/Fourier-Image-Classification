@@ -1,0 +1,15 @@
+{
+  "verified": [
+    "regional_exact"
+  ],
+  "seeds": [
+    42,
+    17,
+    29
+  ],
+  "teacher_ensemble_seeds": [
+    42,
+    17,
+    29
+  ]
+}

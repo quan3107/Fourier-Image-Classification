@@ -1,0 +1,18 @@
+{
+  "regional_complement": {
+    "loss": 2.21111798286438,
+    "optimizer_updates": 0,
+    "synthetic_n": 12,
+    "fresh_reload_mismatches": 0
+  },
+  "regional_complement_relations_guided": {
+    "loss": 3.4504029750823975,
+    "optimizer_updates": 0,
+    "synthetic_n": 12,
+    "fresh_reload_mismatches": 0
+  },
+  "rank": 265,
+  "null_dimension": 249,
+  "folded_logit_max_error": 3.2782554626464844e-07,
+  "counted_deployed_trainable_parameters": 168389
+}

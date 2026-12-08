@@ -1,0 +1,26 @@
+{
+  "check": "synthetic forward passes on CPU; no optimization steps",
+  "sample_size": 11,
+  "validated_notebooks": 18,
+  "chart_matches_archive": true,
+  "checked_loss_configurations": 3,
+  "training_manifest_sha256": "baad48c912822896d0ca2d8c4dc49c41087f2de8ed2e313ecfd5d89eb2c3f2ce",
+  "architectures": {
+    "regions": {
+      "params": 156169,
+      "stem": 32,
+      "max_abs_logit_difference": 8.195638656616211e-08,
+      "fold_label_mismatches": 0,
+      "synthetic_reload_mismatches": 0,
+      "trainable_including_auxiliary_decoder": 159097
+    },
+    "overlap": {
+      "params": 165065,
+      "stem": 32,
+      "max_abs_logit_difference": 8.940696716308594e-08,
+      "fold_label_mismatches": 0,
+      "synthetic_reload_mismatches": 0,
+      "trainable_including_auxiliary_decoder": 167993
+    }
+  }
+}

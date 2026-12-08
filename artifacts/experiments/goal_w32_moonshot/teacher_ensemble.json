@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "rule": "equal mean of raw logits",
+  "members": [
+    "native_power_s42",
+    "polar_live_s42"
+  ],
+  "sha256": {
+    "native_power_s42_scores.npz": "06000369a88c2ed78bb0b628327f09eda0678c63ed20a26be829db2c6817cb0e",
+    "polar_live_s42_scores.npz": "61085fd72f3529bab0285c00bb513f09c46ade9c363b16489bd02bd4896d9b02"
+  },
+  "total_trainable": 330194,
+  "overall_correct": 3964,
+  "overall_errors": 536,
+  "ordinary_errors": 150,
+  "streak_correct": 60,
+  "raw_overall_nll": 0.3363349082062214,
+  "raw_ordinary_nll": 0.1315700349904923,
+  "fixed_vs_W48": 118,
+  "lost_vs_W48": 83
+}

@@ -1,0 +1,19 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796098239.277160   26421 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796098239.345882   26421 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796098241.667325   26421 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+NVIDIA L4
+W0000 00:00:1796098244.477758   26421 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1796098244.479214   26421 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1796098255.854027   26478 cuda_dnn.cc:461] Loaded cuDNN version 92800
+regional_cepstrum 10 0.5264366865158081
+regional_cepstrum 20 0.4898126721382141
+regional_cepstrum 30 0.4546866714954376
+regional_cepstrum 40 0.4411560893058777
+regional_cepstrum 50 0.4217047095298767
+regional_cepstrum 60 0.40375611186027527
+regional_cepstrum 70 0.39873695373535156
+regional_cepstrum 80 0.3954475224018097
+regional_cepstrum_s42 3933 171

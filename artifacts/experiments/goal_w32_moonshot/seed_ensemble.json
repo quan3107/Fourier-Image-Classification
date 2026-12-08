@@ -1,0 +1,16 @@
+{
+  "recipe": "polar_power",
+  "seeds": [
+    42,
+    17,
+    29
+  ],
+  "rule": "equal mean of class probabilities",
+  "total_trainable": 497019,
+  "correct": 3958,
+  "accuracy_percent": 87.95555555555555,
+  "ordinary_errors": 157,
+  "streak_correct": 61,
+  "ordinary_all_wrong": 120,
+  "ordinary_disagreement": 144
+}

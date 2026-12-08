@@ -1,0 +1,38 @@
+{
+  "device": "CPU",
+  "model": "archived polar_power",
+  "rows": [
+    {
+      "seed": 42,
+      "sample_size": 4500,
+      "mismatches": 1,
+      "ordinary_mismatches": 0,
+      "L4_top_two_score_margins": [
+        4.3526291847229004e-05
+      ],
+      "seconds": 3.0051928530010628,
+      "sha256": "533ca1ba0196627358077655b78420e1acc80a113ea51bd79055d660735d605b"
+    },
+    {
+      "seed": 17,
+      "sample_size": 4500,
+      "mismatches": 0,
+      "ordinary_mismatches": 0,
+      "L4_top_two_score_margins": [],
+      "seconds": 3.1442217389994767,
+      "sha256": "c08c3cb637b98c2fb180028b268789081e5b2c041928fc1bd1ec0ff785e38050"
+    },
+    {
+      "seed": 29,
+      "sample_size": 4500,
+      "mismatches": 2,
+      "ordinary_mismatches": 1,
+      "L4_top_two_score_margins": [
+        0.008438587188720703,
+        0.0006474778056144714
+      ],
+      "seconds": 3.7990542920015287,
+      "sha256": "87817b66ca53cdae93a7b18f1909f3a1433e492cd435746f53cea566e138bc7b"
+    }
+  ]
+}

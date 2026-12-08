@@ -1,0 +1,16 @@
+{
+  "specialist_loss": [
+    2.6185314655303955
+  ],
+  "selected_training_views": 378,
+  "available_training_views": 8905,
+  "base_correct_selected": 195,
+  "mixed_target_correct_selected": 259,
+  "target_gains_selected": 76,
+  "target_losses_selected": 12,
+  "n_sampled": 768,
+  "sampling_seed": 1807,
+  "train_only": true,
+  "optimizer_updates": 0,
+  "full_training_teachers": true
+}

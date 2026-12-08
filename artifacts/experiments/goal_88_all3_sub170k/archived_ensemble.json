@@ -1,0 +1,125 @@
+{
+  "members": [
+    "regional_morph_guided",
+    "polar_power",
+    "archived_w48"
+  ],
+  "method": "equal arithmetic mean of uncalibrated class probabilities within seed",
+  "paired_reference": "regional_morph_guided",
+  "paired_comparisons": [
+    {
+      "seed": 42,
+      "subset": "whole",
+      "difference_pp": 0.42222222222222217,
+      "ci95_pp": [
+        -0.044444444444444446,
+        0.9111111111111111
+      ],
+      "gained": 72,
+      "lost": 53,
+      "mcnemar_p": 0.10703141160601276
+    },
+    {
+      "seed": 42,
+      "subset": "ordinary",
+      "difference_pp": 0.2220029600394672,
+      "ci95_pp": [
+        -0.0740009866798224,
+        0.5180069067587568
+      ],
+      "gained": 22,
+      "lost": 13,
+      "mcnemar_p": 0.175465248990804
+    },
+    {
+      "seed": 17,
+      "subset": "whole",
+      "difference_pp": 0.022222222222222223,
+      "ci95_pp": [
+        -0.46722222222222204,
+        0.5333333333333333
+      ],
+      "gained": 68,
+      "lost": 67,
+      "mcnemar_p": 1.0
+    },
+    {
+      "seed": 17,
+      "subset": "ordinary",
+      "difference_pp": 0.2960039467192896,
+      "ci95_pp": [
+        -0.0246669955599408,
+        0.61667488899852
+      ],
+      "gained": 27,
+      "lost": 15,
+      "mcnemar_p": 0.08842954698775429
+    },
+    {
+      "seed": 29,
+      "subset": "whole",
+      "difference_pp": -0.022222222222222223,
+      "ci95_pp": [
+        -0.5111111111111111,
+        0.4666666666666667
+      ],
+      "gained": 66,
+      "lost": 67,
+      "mcnemar_p": 1.0
+    },
+    {
+      "seed": 29,
+      "subset": "ordinary",
+      "difference_pp": 0.1480019733596448,
+      "ci95_pp": [
+        -0.1486186482486431,
+        0.44462259496793516
+      ],
+      "gained": 23,
+      "lost": 17,
+      "mcnemar_p": 0.42959050784338615
+    },
+    {
+      "seed": "mean",
+      "subset": "whole",
+      "difference_pp": 0.14074074074074075,
+      "ci95_pp": [
+        -0.17055555555555552,
+        0.46666666666666656
+      ]
+    },
+    {
+      "seed": "mean",
+      "subset": "ordinary",
+      "difference_pp": 0.22200296003946715,
+      "ci95_pp": [
+        0.03288932741325439,
+        0.41111659266568
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "seed": 42,
+      "correct": 3965,
+      "ordinary_errors": 149,
+      "streak_correct": 60,
+      "shared_ordinary_errors": 112
+    },
+    {
+      "seed": 17,
+      "correct": 3946,
+      "ordinary_errors": 157,
+      "streak_correct": 49,
+      "shared_ordinary_errors": 118
+    },
+    {
+      "seed": 29,
+      "correct": 3953,
+      "ordinary_errors": 152,
+      "streak_correct": 51,
+      "shared_ordinary_errors": 109
+    }
+  ],
+  "mean_whole_accuracy": 0.8788148148148148
+}

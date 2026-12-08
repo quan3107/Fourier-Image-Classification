@@ -1,0 +1,43 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  2\nOn-line CPU(s) list:                     0,1\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Xeon(R) CPU @ 2.20GHz\nCPU family:                              6\nModel:                                   79\nThread(s) per core:                      2\nCore(s) per socket:                      1\nSocket(s):                               1\nStepping:                                0\nBogoMIPS:                                4399.99\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm rdseed adx smap xsaveopt arat md_clear arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               32 KiB (1 instance)\nL1i cache:                               32 KiB (1 instance)\nL2 cache:                                256 KiB (1 instance)\nL3 cache:                                55 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0,1\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Vulnerable\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Mitigation; PTE Inversion\nVulnerability Mds:                       Vulnerable; SMT Host state unknown\nVulnerability Meltdown:                  Vulnerable\nVulnerability Mmio stale data:           Vulnerable\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Vulnerable\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Vulnerable\nVulnerability Spectre v1:                Vulnerable: __user pointer sanitization and usercopy barriers only; no swapgs barriers\nVulnerability Spectre v2:                Vulnerable; IBPB: disabled; STIBP: disabled; PBRSB-eIBRS: Not affected; BHI: Vulnerable\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Vulnerable\nVulnerability Vmscape:                   Not affected",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2"
+  },
+  "host": "dedicated Google Colab CPU",
+  "train_sha256": "52a761d998ad736d7ba0c02cbb0f1c570bd0a3fbc92921698e70d3f853dfd05c",
+  "remote_source_sha256": {
+    "certify.py": "aa15b693bd18af1dc23c9b288441cf17fda472529e5ae60e6eaa9843c2b1e559",
+    "subsets.py": "514e9f7e791ca518caea1b9917ab3f22ac8e34b3911366a5d98605751e1a6e23",
+    "prepare.py": "92782784f97e6efb2b4cb248141287c55d8698d8551eece5f6d31bc7affe9005",
+    "control_scores.py": "fca6d68a803241dfef925bee7a4c081ab0135c512162520c5f99ad37a991c79c",
+    "last_sources.py": "9a41481ae7299eb4bbbb8ceffadaa2d72db663f5c930ac7e0952863050fa54a7",
+    "lattice.py": "0d61893e37daf00b0f415b37e486359ceaefeb7dfaf0ac7571b25b4585cb529a",
+    "historical_bank.py": "ce599fb4590564df4576a2919bdc6625e7215c225b8c7c473266986fd13dc79c",
+    "polar_complement.py": "58524d61f1afefdb38b0bd8040f04f4215f02864c5626fb84459b97b89d9c3d1",
+    "regional_net.py": "388a2ed4316e1532aa8bc21f39594a5a9d445e990bf3fe4be7962719be135bfd",
+    "classical.py": "672936ed102e69677f3a0c807b6c221fb1d5812692047f15d5c52f490a746506",
+    "ordinary.py": "20ba75525e1a1ee677b725763334c9f19b9e5114ad07e7e6918ff2c148080bca",
+    "cert_models.py": "7c63638f1a8c3eba2fb47d282b0848bb5de568fea56e68fd9ec359f04557da0a",
+    "graph_models.py": "6daf06873771e034b6b5d89dddcc1c13c52e6931aeb4be3e52da43f0d3c4ff23",
+    "teacher_convergence.py": "ab8def32dcc19405fe77004ccdfeeae4d6e8fcc41161a782f752c9bdbbd1603d",
+    "deep.py": "358f80409cd007d1fa0846a2ab4374775bac3c892ea27d6f2d2ce16614e75802",
+    "teachers.py": "89581126ab54f743463c83d7945bea268c0342afc9826d8196811eb24d700419",
+    "class_tests.py": "c21b4255c78c2f1afa57f76495b147aa70d244b4b46a39982d982d04b3ffc6b6",
+    "ghost_models.py": "29c18a0a05fb57cc2029c8e4d99572a5bfd4d6e6ac95de4e5439da13d0852a5d",
+    "models.py": "ae7a2e430da06c20e813df30bee1a58185cc0126ce682bc506a85fe67e26e92e",
+    "common.py": "2a63f0eba8436b7f8fcd4189e3f760c97a0e64548514f251698d2a1864e6a875",
+    "repair.py": "cc770e58b3cfa7f7686c29b715ee6f2a13c49945a9dd83860e2e57268759a017",
+    "physics.py": "beedd28b5c45b01057899d4c0859d71445573f3c83af87c108cb53dba3d129ad"
+  },
+  "teacher_sha256": {
+    "source_teacher_s42.keras": "7b59f6049a0e24725007359e6caa3e4dba05404a3294a4c874fd0cd0913413c4",
+    "polar_teacher_s42.keras": "48a2d16202f3022798b6cb4bed51ceb9b7ca1ea1acd0f882e64d1fe284b3465a",
+    "cart_teacher_s42.keras": "b0f09e989afd5eb276c243fc46997250d725311da85597b5106bd94e0fbd802d"
+  }
+}

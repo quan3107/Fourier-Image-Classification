@@ -1,0 +1,15 @@
+{
+  "rows": 17953,
+  "training_only": true,
+  "independent_input_dimensions": 514,
+  "polar_cells": 640,
+  "polar_rank": 265,
+  "complement_dimensions": 249,
+  "residual_share_of_centered_variance": 0.2683856424857954,
+  "class_variation": {
+    "full": 0.050254474188943556,
+    "polar_visible": 0.06440034871986947,
+    "complement": 0.011693069526143737
+  },
+  "maximum_polar_response_to_residual": 9.646105195949721e-08
+}

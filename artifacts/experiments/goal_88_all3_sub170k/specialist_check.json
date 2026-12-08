@@ -1,0 +1,39 @@
+{
+  "regional_specialist": {
+    "trainable_params": 167770,
+    "n_synthetic": 12,
+    "optimizer_updates": 0,
+    "reload_label_mismatches": 0,
+    "folding_max_error": 1.519918441772461e-06,
+    "feature_batches": [
+      192,
+      5
+    ],
+    "specialist_loss": [
+      2.2040109634399414
+    ],
+    "selected_training_views": 2561,
+    "available_training_views": 2561,
+    "base_correct_selected": 429
+  },
+  "regional_specialist_guided": {
+    "trainable_params": 167770,
+    "n_synthetic": 12,
+    "optimizer_updates": 0,
+    "reload_label_mismatches": 0,
+    "folding_max_error": 1.519918441772461e-06,
+    "feature_batches": [
+      192,
+      5
+    ],
+    "specialist_loss": [
+      3.847877025604248
+    ],
+    "selected_training_views": 2561,
+    "available_training_views": 2561,
+    "base_correct_selected": 429,
+    "mixed_target_correct_selected": 429,
+    "target_gains_selected": 0,
+    "target_losses_selected": 0
+  }
+}

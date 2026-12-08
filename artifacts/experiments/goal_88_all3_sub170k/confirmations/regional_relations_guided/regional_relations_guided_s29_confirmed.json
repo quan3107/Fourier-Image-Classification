@@ -1,0 +1,173 @@
+{
+  "student": {
+    "parameters": 156169,
+    "metrics": {
+      "ordinary": {
+        "acc": 0.9610261470152935,
+        "raw_nll": 0.12462625688492954,
+        "cal_nll": 0.12107339850407202
+      },
+      "streak": {
+        "acc": 0.09865470852017937,
+        "raw_nll": 2.1977695183836445,
+        "cal_nll": 2.1978831468759195
+      },
+      "overall": {
+        "acc": 0.8755555555555555,
+        "raw_nll": 0.33009778902458,
+        "cal_nll": 0.3269083202315929
+      }
+    },
+    "ordinary_train": 0.9864550264550265
+  },
+  "regional": {
+    "parameters": 156169,
+    "metrics": {
+      "ordinary": {
+        "acc": 0.9610261470152935,
+        "raw_nll": 0.13963612852810298
+      },
+      "streak": {
+        "acc": 0.13004484304932734,
+        "raw_nll": 2.1951345818119874
+      },
+      "overall": {
+        "acc": 0.8786666666666667,
+        "raw_nll": 0.343358864120239
+      }
+    },
+    "ordinary_train": 0.9876190476190476
+  },
+  "polar": {
+    "parameters": 165673,
+    "metrics": {
+      "ordinary": {
+        "acc": 0.9588061174148989,
+        "raw_nll": 0.14228466757376246
+      },
+      "streak": {
+        "acc": 0.13901345291479822,
+        "raw_nll": 2.1977286199608232
+      },
+      "overall": {
+        "acc": 0.8775555555555555,
+        "raw_nll": 0.3460020015214578
+      }
+    },
+    "ordinary_train": 0.9887830687830688
+  },
+  "folded": {
+    "parameters": 318473,
+    "metrics": {
+      "ordinary": {
+        "acc": 0.9555994079921065,
+        "raw_nll": 0.2522892414643473
+      },
+      "streak": {
+        "acc": 0.10762331838565023,
+        "raw_nll": 2.7967100004929715
+      },
+      "overall": {
+        "acc": 0.8715555555555555,
+        "raw_nll": 0.5044696100258509
+      }
+    },
+    "ordinary_train": 0.9987830687830688
+  },
+  "archived": {
+    "parameters": 318953,
+    "metrics": {
+      "ordinary": {
+        "acc": 0.9555994079921065,
+        "raw_nll": 0.2522636010649097
+      },
+      "streak": {
+        "acc": 0.10762331838565023,
+        "raw_nll": 2.7968574432526223
+      },
+      "overall": {
+        "acc": 0.8715555555555555,
+        "raw_nll": 0.5044611240906253
+      }
+    },
+    "ordinary_train": 0.9987830687830688
+  },
+  "verification": {
+    "reload_mismatches": 0,
+    "path_mismatches": 0,
+    "n": 4500,
+    "measurement_vs_reload": 0,
+    "training_dataset_blocked": true,
+    "train_seconds": 874.9954044250003,
+    "reload_seconds": 6.844927313999506
+  },
+  "latency": {
+    "student": {
+      "device": "NVIDIA L4",
+      "batch_size": 128,
+      "interleaved_blocks": 3,
+      "iters_per_block": 50,
+      "end_to_end_decode": true,
+      "n1_median_ms": 1.5549,
+      "n1_iqr_ms": 0.0928,
+      "n1024_median_ms": 18.249,
+      "n1024_iqr_ms": 0.514,
+      "throughput_imgs_per_sec": 56112.1
+    },
+    "regional": {
+      "device": "NVIDIA L4",
+      "batch_size": 128,
+      "interleaved_blocks": 3,
+      "iters_per_block": 50,
+      "end_to_end_decode": true,
+      "n1_median_ms": 1.5389,
+      "n1_iqr_ms": 0.0931,
+      "n1024_median_ms": 18.292,
+      "n1024_iqr_ms": 0.384,
+      "throughput_imgs_per_sec": 55980.1
+    },
+    "polar": {
+      "device": "NVIDIA L4",
+      "batch_size": 128,
+      "interleaved_blocks": 3,
+      "iters_per_block": 50,
+      "end_to_end_decode": true,
+      "n1_median_ms": 1.4717,
+      "n1_iqr_ms": 0.0986,
+      "n1024_median_ms": 17.456,
+      "n1024_iqr_ms": 0.265,
+      "throughput_imgs_per_sec": 58663.1
+    },
+    "folded": {
+      "device": "NVIDIA L4",
+      "batch_size": 128,
+      "interleaved_blocks": 3,
+      "iters_per_block": 50,
+      "end_to_end_decode": true,
+      "n1_median_ms": 1.5441,
+      "n1_iqr_ms": 0.1032,
+      "n1024_median_ms": 25.53,
+      "n1024_iqr_ms": 0.573,
+      "throughput_imgs_per_sec": 40109.5
+    },
+    "archived": {
+      "device": "NVIDIA L4",
+      "batch_size": 128,
+      "interleaved_blocks": 3,
+      "iters_per_block": 50,
+      "end_to_end_decode": true,
+      "n1_median_ms": 1.714,
+      "n1_iqr_ms": 0.1129,
+      "n1024_median_ms": 25.969,
+      "n1024_iqr_ms": 0.434,
+      "throughput_imgs_per_sec": 39431.6
+    }
+  },
+  "environment": {
+    "keras": "3.13.2",
+    "tf": "2.21.0",
+    "device": "NVIDIA L4",
+    "deterministic_ops": true,
+    "dtype": "float32"
+  }
+}

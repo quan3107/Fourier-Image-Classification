@@ -1,0 +1,132 @@
+{
+  "confirmed": {
+    "fusion_polar_feature": {
+      "accuracy": false,
+      "every_seed_errors": true,
+      "speed": false,
+      "size": true,
+      "notebooks": true,
+      "ordinary_nll": true,
+      "overall_nll": true
+    },
+    "bottleneck_hard": {
+      "accuracy": false,
+      "every_seed_errors": true,
+      "speed": false,
+      "size": true,
+      "notebooks": true,
+      "ordinary_nll": true,
+      "overall_nll": true
+    },
+    "polar_power": {
+      "accuracy": false,
+      "every_seed_errors": true,
+      "speed": true,
+      "size": true,
+      "notebooks": true,
+      "ordinary_nll": true,
+      "overall_nll": true
+    }
+  },
+  "screened": {
+    "bottleneck_hard": {
+      "ordinary": 155,
+      "overall": 543,
+      "seconds": 415.0262538390007
+    },
+    "polar_complete": {
+      "ordinary": 184,
+      "overall": 575,
+      "seconds": 187.5090362560004
+    },
+    "polar_lag": {
+      "ordinary": 171,
+      "overall": 557,
+      "seconds": 237.16013877399928
+    },
+    "polar_shallow": {
+      "ordinary": 166,
+      "overall": 549,
+      "seconds": 237.43642733899833
+    },
+    "polar_inverse": {
+      "ordinary": 163,
+      "overall": 547,
+      "seconds": 247.6410231689988
+    },
+    "polar_ink": {
+      "ordinary": 166,
+      "overall": 552,
+      "seconds": 242.7119465370015
+    },
+    "affine_power": {
+      "ordinary": 173,
+      "overall": 571,
+      "seconds": 250.30975270400086
+    },
+    "polar_cycles": {
+      "ordinary": 161,
+      "overall": 549,
+      "seconds": 352.45779915599996
+    },
+    "twins_live": {
+      "ordinary": 175,
+      "overall": 562,
+      "seconds": 225.99364534400047
+    },
+    "stacked_double": {
+      "ordinary": 186,
+      "overall": 581,
+      "seconds": 503.63290779399904
+    },
+    "complete_transport": {
+      "ordinary": 197,
+      "overall": 589,
+      "seconds": 201.95616798599985
+    },
+    "polar_consistent": {
+      "ordinary": 170,
+      "overall": 548,
+      "seconds": 407.3156649329994
+    },
+    "full_power": {
+      "ordinary": 167,
+      "overall": 569,
+      "seconds": 279.60289476400067
+    },
+    "native_repair": {
+      "ordinary": 176,
+      "overall": 562,
+      "seconds": 292.48057761200107
+    },
+    "coords_repaired": {
+      "ordinary": 197,
+      "overall": 590,
+      "seconds": 217.58244653300062
+    },
+    "polar_neighbors": {
+      "ordinary": 160,
+      "overall": 550,
+      "seconds": 230.58679411999765
+    },
+    "polar_wedges": {
+      "ordinary": 160,
+      "overall": 546,
+      "seconds": 236.40908228300032
+    },
+    "polar_sam": {
+      "ordinary": 3583,
+      "overall": 3975,
+      "seconds": 326.5086341620008
+    },
+    "polar_power": {
+      "ordinary": 163,
+      "overall": 549,
+      "seconds": 222.22381041000017
+    }
+  },
+  "supplementary_compilation_exit_code": 0,
+  "pair_compression_exit_code": 0,
+  "bottleneck_screen_exit_code": 0,
+  "finished": true
+}

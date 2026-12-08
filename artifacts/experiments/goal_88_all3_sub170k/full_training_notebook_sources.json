@@ -1,0 +1,10 @@
+{
+  "train_rows": 21000,
+  "ordinary_rows": 18920,
+  "offline_verified": 18802,
+  "notebook_verified": 18802,
+  "lost": 0,
+  "additional": 0,
+  "cpu_seconds": 133.68197241700545,
+  "optimizer_steps": 0
+}

@@ -1,0 +1,72 @@
+{
+  "n": 828,
+  "results": {
+    "16": {
+      "correct": 446,
+      "paired_vs_40": {
+        "difference_pp": -5.676328502415459,
+        "ci95_pp": [
+          -8.091787439613526,
+          -3.140096618357488
+        ],
+        "gained": 31,
+        "lost": 78,
+        "mcnemar_p": 7.733924871438954e-06
+      }
+    },
+    "40": {
+      "correct": 493,
+      "paired_vs_40": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gained": 0,
+        "lost": 0,
+        "mcnemar_p": 1.0
+      }
+    },
+    "64": {
+      "correct": 498,
+      "paired_vs_40": {
+        "difference_pp": 0.6038647342995169,
+        "ci95_pp": [
+          -0.966183574879227,
+          2.2946859903381642
+        ],
+        "gained": 24,
+        "lost": 19,
+        "mcnemar_p": 0.542384011856484
+      }
+    },
+    "96": {
+      "correct": 500,
+      "paired_vs_40": {
+        "difference_pp": 0.8454106280193237,
+        "ci95_pp": [
+          -0.6038647342995169,
+          2.2946859903381642
+        ],
+        "gained": 24,
+        "lost": 17,
+        "mcnemar_p": 0.34888887944907765
+      }
+    },
+    "complete": {
+      "correct": 507,
+      "paired_vs_40": {
+        "difference_pp": 1.6908212560386473,
+        "ci95_pp": [
+          0.0,
+          3.502415458937198
+        ],
+        "gained": 35,
+        "lost": 21,
+        "mcnemar_p": 0.08142681460950618
+      }
+    }
+  },
+  "optimizer_steps": 0,
+  "limitation": "Only the spectral scores were out of fold. The spatial expert trained on these source identities."
+}

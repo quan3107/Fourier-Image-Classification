@@ -1,0 +1,26 @@
+{
+  "attention_refined": {
+    "initial_compiled_speed_and_parity": false,
+    "sample_grid_choice": null
+  },
+  "attention_consensus": {
+    "initial_compiled_speed_and_parity": false,
+    "sample_grid_choice": null
+  },
+  "attention": {
+    "initial_compiled_speed_and_parity": true,
+    "sample_grid_choice": "packed",
+    "compiled_bundle_gates": {
+      "accuracy": false,
+      "every_seed_errors": true,
+      "speed": false,
+      "size": true,
+      "notebooks": true,
+      "ordinary_nll": true,
+      "overall_nll": true
+    }
+  },
+  "selected": "polar_power",
+  "protocol": "archived",
+  "total_errors": 1664
+}

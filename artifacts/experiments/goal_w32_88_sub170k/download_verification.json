@@ -1,0 +1,33 @@
+{
+  "checked_runs": [
+    "overlap_native_s42",
+    "overlap_pair_s42",
+    "overlap_self_s42",
+    "polar_morph_pool_s42",
+    "regional_inverse_s42",
+    "regional_light_pair_s42",
+    "regional_morph_guided_s17",
+    "regional_morph_guided_s29",
+    "regional_morph_guided_s42",
+    "regional_morph_s17",
+    "regional_morph_s29",
+    "regional_morph_s42",
+    "regional_pair_s42",
+    "warm_content_s17",
+    "warm_groups_s17",
+    "warm_groups_s29",
+    "warm_groups_s42",
+    "warm_pool_s17",
+    "warm_pool_s42"
+  ],
+  "validation_images_per_seed": 4500,
+  "ordinary": 4054,
+  "streak": 446,
+  "reconciled": [
+    "validation labels and masks",
+    "per-image predicted labels",
+    "subset errors",
+    "raw negative log likelihood"
+  ],
+  "all_recorded_L4_reload_and_path_mismatches_zero": true
+}

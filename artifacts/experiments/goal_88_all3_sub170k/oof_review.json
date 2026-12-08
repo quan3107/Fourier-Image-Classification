@@ -1,0 +1,110 @@
+{
+  "ordinary": 18920,
+  "unanimous_disagreements": 307,
+  "flagged": 48,
+  "confidence_counts": {
+    "0.5": 205,
+    "0.75": 113,
+    "0.9": 64,
+    "0.95": 48,
+    "0.99": 6
+  },
+  "inspected": [
+    {
+      "id": 13136,
+      "supplied": "k",
+      "alternative": "f",
+      "teacher_probabilities": [
+        0.994840681552887,
+        0.995793342590332
+      ],
+      "max_roundtrip_error": 3.4574415441746e-08,
+      "supplied_reference": 28162,
+      "alternative_reference": 20404
+    },
+    {
+      "id": 19700,
+      "supplied": "k",
+      "alternative": "f",
+      "teacher_probabilities": [
+        0.9930949211120605,
+        0.9961950778961182
+      ],
+      "max_roundtrip_error": 6.468808462500863e-08,
+      "supplied_reference": 19957,
+      "alternative_reference": 24129
+    },
+    {
+      "id": 6214,
+      "supplied": "k",
+      "alternative": "f",
+      "teacher_probabilities": [
+        0.9917922019958496,
+        0.995381772518158
+      ],
+      "max_roundtrip_error": 3.2589395626558826e-08,
+      "supplied_reference": 24659,
+      "alternative_reference": 26151
+    },
+    {
+      "id": 19509,
+      "supplied": "d",
+      "alternative": "g",
+      "teacher_probabilities": [
+        0.9924753308296204,
+        0.9917845726013184
+      ],
+      "max_roundtrip_error": 5.312788915745603e-08,
+      "supplied_reference": 20022,
+      "alternative_reference": 18127
+    },
+    {
+      "id": 10226,
+      "supplied": "f",
+      "alternative": "a",
+      "teacher_probabilities": [
+        0.9913205504417419,
+        0.990925669670105
+      ],
+      "max_roundtrip_error": 3.7900319303091345e-08,
+      "supplied_reference": 26916,
+      "alternative_reference": 28732
+    },
+    {
+      "id": 29441,
+      "supplied": "k",
+      "alternative": "f",
+      "teacher_probabilities": [
+        0.990624725818634,
+        0.9961991906166077
+      ],
+      "max_roundtrip_error": 3.466416076403078e-08,
+      "supplied_reference": 19755,
+      "alternative_reference": 14692
+    },
+    {
+      "id": 11028,
+      "supplied": "k",
+      "alternative": "f",
+      "teacher_probabilities": [
+        0.9888561367988586,
+        0.9984322190284729
+      ],
+      "max_roundtrip_error": 3.415650762228495e-08,
+      "supplied_reference": 19917,
+      "alternative_reference": 6768
+    },
+    {
+      "id": 24230,
+      "supplied": "e",
+      "alternative": "c",
+      "teacher_probabilities": [
+        0.9872987866401672,
+        0.9904167652130127
+      ],
+      "max_roundtrip_error": 3.413422422667012e-08,
+      "supplied_reference": 7423,
+      "alternative_reference": 24479
+    }
+  ]
+}

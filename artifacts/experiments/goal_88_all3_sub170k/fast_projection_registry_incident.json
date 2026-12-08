@@ -1,0 +1,1 @@
+{"error": "CalledProcessError", "message": "Command '['/usr/bin/python3', '-u', '/content/work/goal_88_all3_sub170k/verify_final.py', 'measure', 'regional_conditional_trimmed_half_turn', '42']' returned non-zero exit status 1."}

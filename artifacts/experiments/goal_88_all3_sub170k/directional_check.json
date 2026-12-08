@@ -1,0 +1,8 @@
+{
+  "synthetic_images": 18,
+  "maximum_logit_error": 2.6226043701171875e-06,
+  "fold_label_mismatches": 0,
+  "reload_label_mismatches": 0,
+  "trainable_parameters": 156169,
+  "optimizer_steps": 0
+}

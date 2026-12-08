@@ -1,0 +1,11 @@
+{
+  "query_position": 0,
+  "max_absolute_probability_difference": {
+    "historical_verified_bank": 0.0,
+    "nca_rank2": 2.458691596152196e-08,
+    "rank2_lead": 0.0,
+    "knn_rank5": 5.551115123125783e-17,
+    "certified_exact_nearest": 0.0
+  },
+  "argmax_identical": true
+}

@@ -1,0 +1,55 @@
+{
+  "source_teacher": {
+    "params": 1241265,
+    "reload_max_delta": 0.0,
+    "loss": 2.1972665786743164,
+    "optimizer_steps": 0
+  },
+  "cart_teacher": {
+    "params": 1241625,
+    "reload_max_delta": 0.0,
+    "loss": 2.197251558303833,
+    "optimizer_steps": 0
+  },
+  "polar_teacher": {
+    "params": 1228953,
+    "reload_max_delta": 0.0,
+    "loss": 2.197251558303833,
+    "optimizer_steps": 0
+  },
+  "dual": {
+    "params": 96025,
+    "reload_max_delta": 0.0,
+    "loss": 2.196423292160034,
+    "guided_loss": 3.628709077835083,
+    "optimizer_steps": 0
+  },
+  "unrolled": {
+    "params": 132505,
+    "reload_max_delta": 0.0,
+    "loss": 2.356804132461548,
+    "guided_loss": 3.783414125442505,
+    "optimizer_steps": 0
+  },
+  "unrolled_physical": {
+    "params": 132699,
+    "reload_max_delta": 0.0,
+    "loss": 2.412729501724243,
+    "guided_loss": 3.8288161754608154,
+    "optimizer_steps": 0
+  },
+  "fast_factor": {
+    "params": 141869,
+    "reload_max_delta": 0.0,
+    "loss": 2.3493287563323975,
+    "guided_loss": 3.774582624435425,
+    "optimizer_steps": 0
+  },
+  "regional_exact": {
+    "params": 156457,
+    "reload_max_delta": 0.0,
+    "loss": 2.2041375637054443,
+    "guided_loss": 3.6035804748535156,
+    "optimizer_steps": 0
+  }
+}

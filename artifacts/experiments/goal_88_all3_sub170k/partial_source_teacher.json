@@ -1,0 +1,28 @@
+{
+  "n": 1024,
+  "sample_seed": 9577,
+  "training_only": true,
+  "teacher_seed": 42,
+  "optimizer_updates": 0,
+  "full_source_correct": 1009,
+  "partial_source_correct": {
+    "known_source_magnitude": {
+      "1": 164,
+      "2": 239,
+      "4": 410,
+      "8": 637,
+      "16": 846,
+      "32": 938,
+      "64": 963
+    },
+    "fixed_slope_5": {
+      "1": 190,
+      "2": 297,
+      "4": 390,
+      "8": 565,
+      "16": 727,
+      "32": 741,
+      "64": 800
+    }
+  }
+}

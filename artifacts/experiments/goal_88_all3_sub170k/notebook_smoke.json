@@ -1,0 +1,42 @@
+{
+  "dual": {
+    "n": 19,
+    "mismatches": 0,
+    "trainable_parameters": 96025,
+    "optimizer_steps": 0,
+    "fresh_process": true,
+    "training_file_blocked": true
+  },
+  "unrolled": {
+    "n": 19,
+    "mismatches": 0,
+    "trainable_parameters": 132505,
+    "optimizer_steps": 0,
+    "fresh_process": true,
+    "training_file_blocked": true
+  },
+  "unrolled_physical": {
+    "n": 19,
+    "mismatches": 0,
+    "trainable_parameters": 132699,
+    "optimizer_steps": 0,
+    "fresh_process": true,
+    "training_file_blocked": true
+  },
+  "fast_factor": {
+    "n": 19,
+    "mismatches": 0,
+    "trainable_parameters": 141869,
+    "optimizer_steps": 0,
+    "fresh_process": true,
+    "training_file_blocked": true
+  },
+  "regional_exact": {
+    "n": 19,
+    "mismatches": 0,
+    "trainable_parameters": 156169,
+    "optimizer_steps": 0,
+    "fresh_process": true,
+    "training_file_blocked": true
+  }
+}

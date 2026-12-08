@@ -1,0 +1,19 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796099775.796735   34289 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796099775.865837   34289 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796099778.181859   34289 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+NVIDIA L4
+W0000 00:00:1796099780.946528   34289 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1796099780.947978   34289 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1796099793.497802   34340 cuda_dnn.cc:461] Loaded cuDNN version 92800
+regional_minimum_phase 10 1.1807005405426025
+regional_minimum_phase 20 1.1137275695800781
+regional_minimum_phase 30 1.0619158744812012
+regional_minimum_phase 40 1.0386970043182373
+regional_minimum_phase 50 1.0136076211929321
+regional_minimum_phase 60 0.9928451180458069
+regional_minimum_phase 70 0.9884757995605469
+regional_minimum_phase 80 0.9842404723167419
+regional_profile_relations_guided_s42 3946 151

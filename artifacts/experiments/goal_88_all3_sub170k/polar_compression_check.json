@@ -1,0 +1,19 @@
+{
+  "widths": {
+    "40": 16,
+    "64": 24,
+    "96": 32,
+    "144": 48
+  },
+  "params": 156105,
+  "all_channels_identity_exact": true,
+  "synthetic_loss": 4.361390590667725,
+  "optimizer_updates": 0,
+  "reload_n": 19,
+  "reload_mismatches": 0,
+  "initialization_dtype": "float32",
+  "heldout_synthetic_logit_mse_before_after_layerwise": [
+    2.1566245555877686,
+    0.51726895570755
+  ]
+}

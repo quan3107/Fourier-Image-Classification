@@ -1,0 +1,82 @@
+{
+  "sample_seed": 59031,
+  "training_only": true,
+  "n": 1024,
+  "reference_n": 2048,
+  "group_overlap": 0,
+  "optimizer_steps": 0,
+  "compact_correct": 928,
+  "top3_contains_true": 1012,
+  "teacher_on_transformed_source": 979,
+  "results": {
+    "2": {
+      "top_compact_class": {
+        "correct": 820,
+        "corrected": 12,
+        "regressed": 120,
+        "median_similarity": 0.9082785844802856,
+        "start_class_correct": 928
+      },
+      "lowest_magnitude_error": {
+        "correct": 717,
+        "corrected": 29,
+        "regressed": 240,
+        "median_similarity": 0.9093054533004761,
+        "start_class_correct": 679
+      },
+      "known_source_similarity": {
+        "correct": 766,
+        "corrected": 32,
+        "regressed": 194,
+        "median_similarity": 0.9144260883331299,
+        "start_class_correct": 733
+      }
+    },
+    "4": {
+      "top_compact_class": {
+        "correct": 766,
+        "corrected": 31,
+        "regressed": 193,
+        "median_similarity": 0.9228004217147827,
+        "start_class_correct": 928
+      },
+      "lowest_magnitude_error": {
+        "correct": 750,
+        "corrected": 36,
+        "regressed": 214,
+        "median_similarity": 0.9256017208099365,
+        "start_class_correct": 628
+      },
+      "known_source_similarity": {
+        "correct": 775,
+        "corrected": 42,
+        "regressed": 195,
+        "median_similarity": 0.9325563311576843,
+        "start_class_correct": 646
+      }
+    },
+    "8": {
+      "top_compact_class": {
+        "correct": 737,
+        "corrected": 31,
+        "regressed": 222,
+        "median_similarity": 0.9325599670410156,
+        "start_class_correct": 928
+      },
+      "lowest_magnitude_error": {
+        "correct": 768,
+        "corrected": 42,
+        "regressed": 202,
+        "median_similarity": 0.9381744861602783,
+        "start_class_correct": 548
+      },
+      "known_source_similarity": {
+        "correct": 796,
+        "corrected": 44,
+        "regressed": 176,
+        "median_similarity": 0.944982647895813,
+        "start_class_correct": 518
+      }
+    }
+  }
+}

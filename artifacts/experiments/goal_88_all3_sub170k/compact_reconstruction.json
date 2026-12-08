@@ -1,0 +1,78 @@
+{
+  "n": 828,
+  "optimizer_steps": 0,
+  "membership": "train",
+  "results": {
+    "standard16": {
+      "mixed_correct": 382,
+      "expert_correct": 362,
+      "paired_vs_standard16": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gained": 0,
+        "lost": 0,
+        "mcnemar_p": 1.0
+      }
+    },
+    "standard21": {
+      "mixed_correct": 385,
+      "expert_correct": 364,
+      "paired_vs_standard16": {
+        "difference_pp": 0.36231884057971014,
+        "ci95_pp": [
+          -1.570048309178744,
+          2.2946859903381642
+        ],
+        "gained": 36,
+        "lost": 33,
+        "mcnemar_p": 0.8099490529189248
+      }
+    },
+    "pyramid": {
+      "mixed_correct": 365,
+      "expert_correct": 341,
+      "paired_vs_standard16": {
+        "difference_pp": -2.0531400966183577,
+        "ci95_pp": [
+          -4.951690821256038,
+          0.7246376811594203
+        ],
+        "gained": 63,
+        "lost": 80,
+        "mcnemar_p": 0.1807010858414861
+      }
+    },
+    "standard40": {
+      "mixed_correct": 403,
+      "expert_correct": 386,
+      "paired_vs_standard16": {
+        "difference_pp": 2.536231884057971,
+        "ci95_pp": [
+          0.36231884057971014,
+          4.7101449275362315
+        ],
+        "gained": 54,
+        "lost": 33,
+        "mcnemar_p": 0.03141811023384611
+      }
+    },
+    "true_source": {
+      "mixed_correct": 392,
+      "expert_correct": 375,
+      "paired_vs_standard16": {
+        "difference_pp": 1.2077294685990339,
+        "ci95_pp": [
+          -1.8115942028985508,
+          4.2270531400966185
+        ],
+        "gained": 88,
+        "lost": 78,
+        "mcnemar_p": 0.4849565608422813
+      }
+    }
+  },
+  "limitation": "The expert trained on these source identities and on 16-step reconstructions. Only polar probabilities were out of fold."
+}

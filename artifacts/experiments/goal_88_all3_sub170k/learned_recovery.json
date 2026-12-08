@@ -1,0 +1,57 @@
+{
+  "training_n": 1024,
+  "sample_seed": 9577,
+  "optimizer_updates": 0,
+  "models": {
+    "fast_factor_guided": {
+      "student_correct": 1000,
+      "teacher_on_estimate_correct": 269,
+      "teacher_on_true_source_correct": 1009,
+      "similarity": {
+        "median": 0.7445263862609863,
+        "q10": 0.6371685862541199,
+        "q90": 0.8409618735313416
+      }
+    },
+    "unrolled_guided": {
+      "student_correct": 1009,
+      "teacher_on_estimate_correct": 456,
+      "teacher_on_true_source_correct": 1009,
+      "similarity": {
+        "median": 0.8226031064987183,
+        "q10": 0.7152589559555054,
+        "q90": 0.9072948098182678
+      }
+    },
+    "unrolled_physical_guided": {
+      "student_correct": 1014,
+      "teacher_on_estimate_correct": 409,
+      "teacher_on_true_source_correct": 1009,
+      "similarity": {
+        "median": 0.8171566128730774,
+        "q10": 0.69921875,
+        "q90": 0.9026342034339905
+      },
+      "learned_error": {
+        "median": 0.02547469641071795,
+        "q10": 0.010750472353437346,
+        "q90": 0.04122200849477475
+      },
+      "fixed_error": {
+        "median": 0.03073864799768572,
+        "q10": 0.006968441242927045,
+        "q90": 0.06028220698824982
+      },
+      "slope_error": {
+        "median": 0.35316731888395925,
+        "q10": 0.14906949494998403,
+        "q90": 0.5694794419808713
+      },
+      "floor_error": {
+        "median": 0.0003197188221203668,
+        "q10": 5.996592230881933e-05,
+        "q90": 0.0008031478451409751
+      }
+    }
+  }
+}

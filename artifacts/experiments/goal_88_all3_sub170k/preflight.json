@@ -1,0 +1,27 @@
+{
+  "source_teacher": {
+    "params": 1241265,
+    "reload_max_delta": 0.0,
+    "finite_gradients": true
+  },
+  "cart_teacher": {
+    "params": 1241625,
+    "reload_max_delta": 0.0,
+    "finite_gradients": true
+  },
+  "polar_teacher": {
+    "params": 1228953,
+    "reload_max_delta": 0.0,
+    "finite_gradients": true
+  },
+  "dual": {
+    "params": 96025,
+    "reload_max_delta": 0.0,
+    "finite_gradients": true
+  },
+  "unrolled": {
+    "params": 132505,
+    "reload_max_delta": 0.0,
+    "finite_gradients": true
+  }
+}

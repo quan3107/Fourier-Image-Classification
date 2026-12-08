@@ -1,0 +1,20 @@
+{
+  "W48_seed_ensemble": {
+    "models": 3,
+    "ordinary_errors": 181,
+    "errors": 571,
+    "accuracy": 0.8731111111111112,
+    "streak_correct": 56,
+    "missed_by_every_member_ordinary": 121,
+    "missed_by_every_member_overall": 463
+  },
+  "structural_variants_plus_W48": {
+    "models": 15,
+    "ordinary_errors": 170,
+    "errors": 564,
+    "accuracy": 0.8746666666666667,
+    "streak_correct": 52,
+    "missed_by_every_member_ordinary": 93,
+    "missed_by_every_member_overall": 337
+  }
+}

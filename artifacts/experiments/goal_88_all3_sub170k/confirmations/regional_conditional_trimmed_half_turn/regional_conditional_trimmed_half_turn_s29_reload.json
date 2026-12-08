@@ -1,0 +1,9 @@
+{
+  "seconds": 20.094073771000694,
+  "n": 4500,
+  "screen_reload_mismatches": 0,
+  "training_dataset_blocked": true,
+  "device": "NVIDIA L4",
+  "keras": "3.13.2",
+  "tensorflow": "2.21.0"
+}
