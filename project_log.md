@@ -554,6 +554,51 @@ Use this log to record architectural and modelling decisions, their rationale, a
 - **Evidence:** [project1_explorations.ipynb](project1_explorations.ipynb) (Sections 7.5, 8, 9), `artifacts/experiments/goal_88_all3_sub170k/regional_conditional_support_xla_comparison.md`.
 - **Assistance to disclose:** AI-assisted Hartley XLA engineering, `HalfTurnConv` design, and 3-seed L4 verification (`gpt-6.2-astra` `high`).
 
+## 2026-12-02 · One-Time Unbiased Locked-Test Evaluation (`test_idx`, `n = 4,500`) and Final Submission Freeze (`s4193655`)
+
+- **Decision:** Unsealed `test_idx` (`4,500` images: `4,043` ordinary, `457` streaks; manifest SHA-256 `baad48c9...c3f2ce`) **once** after locking all hyperparameters, evaluated all six frozen `21,000`-trained model families across seeds `42, 17, 29` on Colab CPU, confirmed the **Cropped Hartley Student (`168,630` params)** as the final submission architecture, built the cleaned 3-code-cell `s4193655_project1_reduced_notebook.ipynb` and IEEE-cited 13-page A4 LaTeX report `s4193655_project1_report.pdf` (with 38 verified research references), and executed the single Option A `30,000`-image L4 final refit (`s4193655_project1_model.keras`).
+- **Verified Option A 30,000-image L4 final freeze receipt (`artifacts/final_freeze/final_refit_verification.json`):**
+  - `s4193655_project1_model.keras`: `950.7 KB`, `168,746` total / **`168,630` trainable parameters**, SHA-256 `400f6199fa8195d8d05900ccc04430a7832eeafd99bf99617b4edf770aa9d82e`.
+  - Fresh-kernel `Cell 1 -> Cell 3` (`30,000` images, NVIDIA L4, Python `3.13.16`, TF `2.21.0`, Keras `3.13.2`): `703.7 s`, contract checks `(0,), (1,), (137,)` passed.
+  - Fresh-kernel `Cell 2 -> Cell 3` (isolated temp dir with no `student_dataset.npz`): `41.5 s`, **`0 / 4,500` cross-path mismatches** against `Cell 1 -> Cell 3`.
+  - Same-session interleaved L4 latency (`3×30` timed calls after 5 warm-ups): `N=1` unrouted **`1.47 ms`** (vs. `W48` `1.72 ms`, `M0` `1.51 ms`); `N=1` routed **`2.12 ms`**; `N=1,024` **`23.13 ms`** (vs. `W48` `24.57 ms`, `17` routed, `~44,278 imgs/s`). Colab L4 session cleanly terminated (`0` active sessions).
+- **Verified locked-test results (`n = 4,500`, 3-seed means, 4,000 grouped bootstrap replicates):**
+  - `M0_baseline` (`79.3k`, s42): `83.04%` (`91.22%` ord, `1.0050` raw NLL).
+  - `Prune48 + LDA` (`192.6k`): `85.97%` (`94.31%` ord, `0.6775` raw NLL).
+  - `W48 Stage 7g` (`319.0k`): `86.12%` (`94.42%` ord, `0.5266` raw NLL).
+  - `W32 regional_morph_guided` (`156.2k`): `86.31%` (`94.94%` ord, `0.3680` raw NLL).
+  - `W32 polar_power` (`165.7k`): `86.36%` (`94.93%` ord, `0.3727` raw NLL).
+  - **Cropped Hartley Student (`168.6k`):** **`86.89%`** (`86.71% / 86.96% / 87.00%`, **`95.52%`** ord, `188 / 177 / 178` ord err, **`0.3543`** raw NLL).
+  - Paired locked-test gains (all 95% CIs exclude zero): **`+0.770 pp`** `[+0.274, +1.267]` vs. `W48` (`p = 0.0104, 0.0214, 0.0462`), **`+0.919 pp`** vs. `Prune48`, **`+0.526 pp`** vs. `polar_power`, **`+0.578 pp`** vs. `regional_morph_guided`. Conditional Hartley routing triggered on `5.20%–5.38%` (`234–242`) of test images and delivered **`+20 / +21 / +20` net extra correct predictions** (`+8.5` to `+8.7 pp` lift on routed hard images). Non-twin ordinary recall was `95.80%–98.20%`; `180°` twins `f` (`89.49%`) and `k` (`91.36%`) accounted for `31.7%` (`57.3/181`) of ordinary errors.
+- **Evidence:** [locked_test_results.json](artifacts/final_freeze/locked_test_results.json), [references.md](artifacts/final_freeze/references.md), [s4193655_project1_reduced_notebook.ipynb](s4193655_project1_reduced_notebook.ipynb), [project1_explorations.ipynb](project1_explorations.ipynb), [s4193655_project1_report.pdf](s4193655_project1_report.pdf).
+- **Assistance to disclose:** AI-assisted locked-test evaluation harness, online citation verification (38 papers), visualization & A4 PDF typesetting, and final submission packaging (Antigravity / Gemini).
+
+## 2026-12-08 · Pure-L4 16-Checkpoint Locked-Test Re-Evaluation & Final Report Synchronization
+
+- **Decision:** Re-executed the entire 16-checkpoint validation and locked-test (`test_idx`, `n = 4,500`) inference sweep strictly on Google Colab NVIDIA L4 GPU (`23034 MiB`, driver `580.82.07`, Python `3.13.16`, TensorFlow `2.21.0`, Keras `3.15.1`, `110.8 s`) via `work/final_freeze/run_l4_locked_test.py` so every reported metric comes from matched NVIDIA L4 hardware with zero GPU-to-CPU rounding caveats.
+- **Verified pure-L4 locked-test results (`artifacts/final_freeze/locked_test_results.json`):**
+  - `M0_baseline` (`79.3k`): `83.09%` (`91.29%` ord, `352` ord err, `1.0048` raw NLL).
+  - `Prune48 + LDA` (`192.6k`): `85.98%` (`94.31%` ord, `230.0` ord err, `0.6774` raw NLL).
+  - `W48 Stage 7g` (`319.0k`): `86.13%` (`94.43%` ord, `225.3` ord err, `0.5266` raw NLL).
+  - `W32 regional_morph_guided` (`156.2k`): `86.30%` (`94.93%` ord, `205.0` ord err, `0.3680` raw NLL).
+  - `W32 polar_power` (`165.7k`): `86.38%` (`94.94%` ord, `204.7` ord err, `0.3727` raw NLL).
+  - **Cropped Hartley Student (`168.6k`):** **`86.94%`** (`86.80% / 86.93% / 87.09%`, **`95.58%`** ord, `184 / 178 / 174` ord err, **`0.3535`** raw NLL, **`0.1441`** ord NLL, **`0.0061`** ordinary ECE); Path B routing delivered **`+24 / +19 / +25`** net extra correct predictions (`+9.77 pp` lift on routed hard images). Paired 95% grouped CIs exclude zero against all baselines (`+0.815 pp` vs. `W48`, `+0.963 pp` vs. `Prune48`, `+0.563 pp` vs. `polar_power`, `+0.637 pp` vs. `regional_morph`).
+  - L4 session (`p1-eval-l4`) cleanly terminated after downloading artifacts (`s4193655_project1_model.keras` and `s4193655_project1_reduced_notebook.ipynb` untouched).
+- **Evidence:** `artifacts/experiments/goal_88_all3_sub170k/`, [project1_explorations.ipynb](project1_explorations.ipynb).
+
+## 2026-12-09 · Final Model Upgrade: `consensus128` (`169,846` trainable params, `87.76%` locked holdout, 30,000-image final refit)
+
+- **Decision:** Replaced the earlier `Cropped Hartley` submission with **`consensus128`** (`169,846` trainable / `171,830` total parameters, `1,257.0 KiB`), selected strictly via four-fold grouped cross-validation on `train_idx` (`96.908%` ordinary OOF, `18,335 / 18,920`, `0.30400` cal NLL, `0.00166` cal ECE, `0 / 5,250` reload diffs) and confirmed across three seeds on `val_idx` (`88.970%` obs / `88.995%` exp, `97.478%` ord, `0.28764` cal NLL, `0.545 pp` gap).
+- **Verified locked `test_idx` holdout (`n = 4,500`: `4,052` ordinary, `448` high-streak; NVIDIA L4, seeds `42, 17, 29`):**
+  - 21k train-only `consensus128`: **`87.785%`** obs / **`88.069%`** exp / **`96.578%`** ord (`138.7` err/seed), `0.31401` cal NLL, `0 / 4,500` batched reload diffs.
+  - 25.5k `train + val` `consensus128` refit (`22,843 / 22,978` ordinary sources verified): **`87.763%`** obs / **`88.047%`** exp / **`88.009%`** 10%-std / **`96.553%`** ord (`139.7` err/seed), **`0.31219`** cal NLL (`0.31214 / 0.31239 / 0.31204`), `0.00771` emp (`0.00494` exp) cal ECE, **`88`** pooled `f <-> k` swaps (`-47.9%` vs. `Cropped Hartley` `169`, `-60.4%` vs. `W48` `222`).
+  - Paired locked-test gains (10,000 grouped resamples, exact two-sided McNemar): **`+0.822 pp`** all (`+1.160 pp` ord, `p <= 1.3e-5`) vs. `Cropped Hartley` (`86.94%`), and **`+1.770 pp`** all (`+2.410 pp` ord, `p <= 1.5e-14`) vs. `W48 Stage 7g` (`85.99%`).
+  - Same-session interleaved L4 latency (`45` calls/batch): **`1.485 ms`** (`N=1`) and **`22.310 ms`** (`N=1,024`), faster than both `W48` (`2.209 / 24.809 ms`) and `Cropped Hartley` (`1.771 / 24.834 ms`) on all 3 seeds.
+- **Final 30,000-image refit and verified submission artifacts (Seed 42, RTX PRO 6000 Blackwell, `887.28 s`, `26,878 / 27,030` ordinary sources verified):**
+  - [s4193655_project1_model.keras](s4193655_project1_model.keras): SHA-256 `f08a9767adeec1788db3f39a992ec28cc6f4f7736ad5ea42094b60e12ed35447` (`1,287,178 bytes`, `169,846` trainable params).
+  - [s4193655_project1_reduced_notebook.ipynb](s4193655_project1_reduced_notebook.ipynb): SHA-256 `71d81760aab133f450ac369e7778e1433283d001ded943272b2f8b32b81e8591` (clean 3-code-cell rewrite; fresh-kernel Path A load `3.76 s` / eval `19.86 s`, `0/30,000` batched & `0/256` singleton diffs, `2,970/2,970` exact `1/9` streaks, max abs diff `2.12e-6`; Path B from-scratch retrain `851.83 s` / eval `15.45 s`, `+0.017 pp` parity).
+  - [s4193655_project1_report.pdf](s4193655_project1_report.pdf): SHA-256 `5aca2eb8a42d92a410754b18a890ce956810f8a8cf010699f9c267178c5efe0d` (exact `30 / 30` A4 pages, 34 clickable TOC entries, 53 verified IEEE references, exported from [project1_explorations.ipynb](project1_explorations.ipynb)).
+- **Evidence:** [goal_innov88](artifacts/experiments/goal_innov88/), [isolated_holdout_consensus128](artifacts/experiments/isolated_holdout_consensus128/), [trainval_refit_consensus128](artifacts/experiments/trainval_refit_consensus128/), [final_refit_30k_consensus128](artifacts/experiments/final_refit_30k_consensus128/).
 
 ## Template for future entries
 

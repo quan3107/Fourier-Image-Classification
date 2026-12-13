@@ -8,12 +8,14 @@
 .ipynb_checkpoints/
 __pycache__/
 *.py[cod]
+.ruff_cache/
 .venv/
 venv/
 
-# Local environment files.
+# Local environment files and large precursor caches.
 /AGENTS.md
 /work/
+artifacts/experiments/trainval_refit_consensus128/precursors/
 .env
 .env.*
 !.env.example
