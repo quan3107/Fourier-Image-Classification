@@ -1,0 +1,16 @@
+{
+  "seed": 17,
+  "rows": 4500,
+  "fresh_notebook_vs_original": 1,
+  "fresh_asset_vs_original": 1,
+  "direct_vs_original": 0,
+  "keras_sha256": "0df0f387500cd08ad8788e8d568d6a4f815c9505903ddcf700218552f5f7e56a",
+  "notebook_sha256": "8d1fef09df0904a15bc2d49b33a13a357bce1dbae8ea0fa548f1410a7569d391",
+  "request_sha256": "7c0d8a81958bf3e00d509359f6040d66d40ac08ef10a0e18f396ef483e199ec3",
+  "blocked_read_probes": [
+    "student_dataset.npz",
+    "split_manifest.npz",
+    "holdout_rows.npz",
+    "labels.npy"
+  ]
+}

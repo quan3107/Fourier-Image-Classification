@@ -1,0 +1,152 @@
+{
+  "pnp8": {
+    "held": {
+      "n": 5250,
+      "ordinary_correct": 4299,
+      "ordinary_n": 4730,
+      "ordinary_acc": 0.9088794926004228,
+      "empirical_whole": 0.8314285714285714,
+      "expected_whole": 0.8298624338624337,
+      "nll": 0.47505998611450195,
+      "ece15_empirical": 0.01769851671655973,
+      "ece15_uniform_expected": 0.016451242306087382
+    },
+    "fit": {
+      "n": 15750,
+      "ordinary_correct": 12991,
+      "ordinary_n": 14190,
+      "ordinary_acc": 0.9155038759689923,
+      "empirical_whole": 0.8357460317460318,
+      "expected_whole": 0.8358306878306879,
+      "nll": 0.44863733649253845,
+      "ece15_empirical": 0.01191335581313996,
+      "ece15_uniform_expected": 0.011998011897796044
+    },
+    "ordinary_gap_pp": 0.662438336856952
+  },
+  "compact_chart": {
+    "held": {
+      "n": 5250,
+      "ordinary_correct": 4483,
+      "ordinary_n": 4730,
+      "ordinary_acc": 0.9477801268498943,
+      "empirical_whole": 0.8664761904761905,
+      "expected_whole": 0.8649100529100529,
+      "nll": 0.36238762736320496,
+      "ece15_empirical": 0.01092519956543332,
+      "ece15_uniform_expected": 0.009359061999295754
+    },
+    "fit": {
+      "n": 15750,
+      "ordinary_correct": 13827,
+      "ordinary_n": 14190,
+      "ordinary_acc": 0.9744186046511628,
+      "empirical_whole": 0.8888253968253969,
+      "expected_whole": 0.888910052910053,
+      "nll": 0.28407707810401917,
+      "ece15_empirical": 0.008893673149366227,
+      "ece15_uniform_expected": 0.00897832923402231
+    },
+    "ordinary_gap_pp": 2.663847780126849
+  },
+  "dual48": {
+    "held": {
+      "n": 5250,
+      "ordinary_correct": 4517,
+      "ordinary_n": 4730,
+      "ordinary_acc": 0.954968287526427,
+      "empirical_whole": 0.8729523809523809,
+      "expected_whole": 0.8713862433862433,
+      "nll": 0.3504011631011963,
+      "ece15_empirical": 0.011356404865071888,
+      "ece15_uniform_expected": 0.00979026729893432
+    },
+    "fit": {
+      "n": 15750,
+      "ordinary_correct": 13801,
+      "ordinary_n": 14190,
+      "ordinary_acc": 0.9725863284002819,
+      "empirical_whole": 0.8871746031746032,
+      "expected_whole": 0.8872592592592593,
+      "nll": 0.28586965799331665,
+      "ece15_empirical": 0.006027472303500251,
+      "ece15_uniform_expected": 0.006112128388156336
+    },
+    "ordinary_gap_pp": 1.7618040873854879
+  },
+  "factor96": {
+    "held": {
+      "n": 5250,
+      "ordinary_correct": 4550,
+      "ordinary_n": 4730,
+      "ordinary_acc": 0.9619450317124736,
+      "empirical_whole": 0.8792380952380953,
+      "expected_whole": 0.8776719576719576,
+      "nll": 0.3287425637245178,
+      "ece15_empirical": 0.009418727671816236,
+      "ece15_uniform_expected": 0.008213537415972463
+    },
+    "fit": {
+      "n": 15750,
+      "ordinary_correct": 13854,
+      "ordinary_n": 14190,
+      "ordinary_acc": 0.9763213530655391,
+      "empirical_whole": 0.8905396825396825,
+      "expected_whole": 0.8906243386243387,
+      "nll": 0.27707692980766296,
+      "ece15_empirical": 0.004940919102657409,
+      "ece15_uniform_expected": 0.005025575187313494
+    },
+    "ordinary_gap_pp": 1.4376321353065546
+  },
+  "reliable64": {
+    "held": {
+      "n": 5250,
+      "ordinary_correct": 4543,
+      "ordinary_n": 4730,
+      "ordinary_acc": 0.9604651162790697,
+      "empirical_whole": 0.8779047619047619,
+      "expected_whole": 0.8763386243386243,
+      "nll": 0.3256087601184845,
+      "ece15_empirical": 0.009143158281133289,
+      "ece15_uniform_expected": 0.008065668785540516
+    },
+    "fit": {
+      "n": 15750,
+      "ordinary_correct": 13886,
+      "ordinary_n": 14190,
+      "ordinary_acc": 0.9785764622973925,
+      "empirical_whole": 0.8925714285714286,
+      "expected_whole": 0.8926560846560847,
+      "nll": 0.27175256609916687,
+      "ece15_empirical": 0.00511306315187424,
+      "ece15_uniform_expected": 0.005197719236530324
+    },
+    "ordinary_gap_pp": 1.811134601832276
+  },
+  "oriented64": {
+    "held": {
+      "n": 5250,
+      "ordinary_correct": 4555,
+      "ordinary_n": 4730,
+      "ordinary_acc": 0.9630021141649049,
+      "empirical_whole": 0.8801904761904762,
+      "expected_whole": 0.8786243386243385,
+      "nll": 0.3214282691478729,
+      "ece15_empirical": 0.009571668731314795,
+      "ece15_uniform_expected": 0.008839202351197995
+    },
+    "fit": {
+      "n": 15750,
+      "ordinary_correct": 13921,
+      "ordinary_n": 14190,
+      "ordinary_acc": 0.9810429880197322,
+      "empirical_whole": 0.8947936507936508,
+      "expected_whole": 0.8948783068783069,
+      "nll": 0.2677103877067566,
+      "ece15_empirical": 0.003868093319828548,
+      "ece15_uniform_expected": 0.003952749404484633
+    },
+    "ordinary_gap_pp": 1.8040873854827333
+  }
+}

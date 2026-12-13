@@ -1,0 +1,14 @@
+{
+  "64": {
+    "reencoding_below_1e6": 2323,
+    "compact_correct": 4561
+  },
+  "96": {
+    "reencoding_below_1e6": 3777,
+    "compact_correct": 4565
+  },
+  "128": {
+    "reencoding_below_1e6": 3989,
+    "compact_correct": 4563
+  }
+}

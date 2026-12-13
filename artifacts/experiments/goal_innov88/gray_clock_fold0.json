@@ -1,0 +1,32 @@
+{
+  "centroid": {
+    "correct": 4586,
+    "nll": 0.1008694528503678,
+    "standalone_pair": 521
+  },
+  "centroid_mean": {
+    "correct": 4609,
+    "nll": 0.0864680433716442,
+    "standalone_pair": 911
+  },
+  "atlas": {
+    "correct": 4607,
+    "nll": 0.08872382013922278,
+    "standalone_pair": 916
+  },
+  "atlas_mean": {
+    "correct": 4620,
+    "nll": 0.08408885364851992,
+    "standalone_pair": 947
+  },
+  "joint": {
+    "correct": 4618,
+    "nll": 0.08469559721608959,
+    "standalone_pair": 952
+  },
+  "joint_mean": {
+    "correct": 4622,
+    "nll": 0.0836830375090957,
+    "standalone_pair": 964
+  }
+}

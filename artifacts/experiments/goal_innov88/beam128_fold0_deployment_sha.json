@@ -1,0 +1,10 @@
+{
+  "beam128_fold0_split.keras": "49f5401adcbdfaebb9c331bf5535cd3123472d71c726b651b393f374a63498a5",
+  "beam128_fold0_split_predict_blocked.ipynb": "39f15705e5dd84e0316212eedb381a14d350b4b54b2a4db759e5ba9670f49273",
+  "beam128_fold0_blocked_timing.json": "e5750311595bd85ab7ab99476c311613ece70c05e580f1acc60f4a719a786a7d",
+  "beam128_fold0_blocked_timing_sha.json": "3ea854ca8ccac33c4373170e6e63e48f8da8e87cea07a26c68016d660aeb1bba",
+  "beam128_fold0_blocked_quiet.json": "693a20e8ac591207ebeff6e8cf3195f83d5e0b009bac9d7f342da946d4cb2a4c",
+  "beam128_fold0_blocked_quiet_sha.json": "bd3118d56c08954cc12ab97453556bea5299f30f7d0c616c4b901ae08cf96774",
+  "beam128_fold0_fresh_train_blocked_full.json": "30908237cffa18f62849e143b9fbcea57c87007c0a8c78b6818bb3a8606e6972",
+  "beam128_fold0_fresh_train_blocked_full_sha.json": "dfeaecc9577cf5669d59d26232cde5d1546049140d658254aa4f660f0a2f78c2"
+}

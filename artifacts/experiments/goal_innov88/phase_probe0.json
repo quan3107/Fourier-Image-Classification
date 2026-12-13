@@ -1,0 +1,42 @@
+{
+  "exact": {
+    "correct": 4535,
+    "ordinary_verified": 4705,
+    "orbit_cosine": 0.9999998211860657
+  },
+  "warm": {
+    "correct": 2330,
+    "ordinary_verified": 4705,
+    "orbit_cosine": 0.8005012273788452
+  },
+  "pnp": {
+    "correct": 4128,
+    "ordinary_verified": 4705,
+    "orbit_cosine": 0.9196165800094604
+  },
+  "adaptive_hio40": {
+    "correct": 4211,
+    "ordinary_verified": 4705,
+    "orbit_cosine": 0.9522967338562012
+  },
+  "adaptive_warm16": {
+    "correct": 4327,
+    "ordinary_verified": 4705,
+    "orbit_cosine": 0.9491899013519287
+  },
+  "dual16": {
+    "correct": 4401,
+    "ordinary_verified": 4705,
+    "orbit_cosine": 0.9601060152053833
+  },
+  "dual32": {
+    "correct": 4444,
+    "ordinary_verified": 4705,
+    "orbit_cosine": 0.9793298840522766
+  },
+  "dual48": {
+    "correct": 4488,
+    "ordinary_verified": 4705,
+    "orbit_cosine": 0.9876984357833862
+  }
+}

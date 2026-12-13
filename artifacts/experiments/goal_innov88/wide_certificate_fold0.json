@@ -1,0 +1,8 @@
+{
+  "certified": 4644,
+  "certified_verified": 4626,
+  "correct_dc": 4621,
+  "quantized_reencoding_below_1e6": 3935,
+  "compact_correct": 4565,
+  "concurrent_64_ms": 23.52840799903788
+}

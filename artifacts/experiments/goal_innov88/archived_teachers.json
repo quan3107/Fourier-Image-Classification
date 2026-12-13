@@ -1,0 +1,59 @@
+{
+  "manifest_sha256": "baad48c912822896d0ca2d8c4dc49c41087f2de8ed2e313ecfd5d89eb2c3f2ce",
+  "train": 21000,
+  "ordinary": 18920,
+  "verified_ordinary": 18802,
+  "train_fold_sizes": [
+    5250,
+    5250,
+    5250,
+    5250
+  ],
+  "correct": {
+    "source": 18219,
+    "polar": 18067,
+    "equal_probability_mean": 18256,
+    "oracle_either_correct": 18406
+  },
+  "correct_per_ordinary_fold": {
+    "source": [
+      4552,
+      4543,
+      4571,
+      4553
+    ],
+    "polar": [
+      4520,
+      4500,
+      4542,
+      4505
+    ],
+    "equal_probability_mean": [
+      4562,
+      4556,
+      4585,
+      4553
+    ],
+    "oracle_either_correct": [
+      4601,
+      4597,
+      4614,
+      4594
+    ]
+  },
+  "ordinary_per_fold": [
+    4730,
+    4730,
+    4730,
+    4730
+  ],
+  "source_only_correct": 339,
+  "polar_only_correct": 187,
+  "both_wrong": 514,
+  "expected_whole_at_10pct_streaks": {
+    "source": 0.8777654451491661,
+    "polar": 0.870535001174536,
+    "equal_probability_mean": 0.8795254874324642,
+    "oracle_either_correct": 0.8866607939863753
+  }
+}

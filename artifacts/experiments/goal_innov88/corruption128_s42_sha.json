@@ -1,0 +1,7 @@
+{
+  "corruption128_s42.keras": "ae4a59bf02d95097346608c4e6693bf4a1271913b6014cd118873ecadc7b7797",
+  "corruption128_s42.npz": "75f6f5cfcfecb2c4615004c5cad089bd26040f8cc2f7847fd9e3166ffb7df786",
+  "corruption128_s42.json": "5040d4529c48c22bd2d71a9d96f2e7abad89309c7c0a97be103b58f495543700",
+  "corruption128_s42_predict.ipynb": "64d4e1d0c255aaeb03d27c4bc5337ed749c215ca7ada31ed71b846d7fab64a5c",
+  "corruption128_s42_training.json": "df34a93d5b87963fbf961aa15673f3484968dc954e93c35f703aceb5bf3619d5"
+}

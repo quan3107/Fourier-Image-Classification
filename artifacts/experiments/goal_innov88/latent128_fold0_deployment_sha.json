@@ -1,0 +1,10 @@
+{
+  "latent128_fold0_split.keras": "8cfec41f63810694a6e9e2d458213e2758f4b4a1993022e1ba7310a070d6e37e",
+  "latent128_fold0_split_predict_blocked.ipynb": "403f735fc4cd70b80b8339cfa0f547da83d2d1fcf2c74007cfb0f9be9f7f5f1b",
+  "latent128_fold0_blocked_timing.json": "9e49a644def5c6c092d2e6619bd77bd1664c7198c36c8d85b0b6831cec31bc2e",
+  "latent128_fold0_blocked_timing_sha.json": "a101dcb05a74bfb8829223ba375d65448f92009fdf408ef800481797e064c731",
+  "latent128_fold0_blocked_quiet.json": "bd4398321b23b075f8f061bdc5bd20315e4e629647818cc86c6daea227aeaa67",
+  "latent128_fold0_blocked_quiet_sha.json": "39eb913feec65f58d8bbd99e7fffff304aa8f3b2d3e29c10662ce13078577ddc",
+  "latent128_fold0_fresh_train_blocked_full.json": "0e297784bd587f33965c7e1b2558f4b02a27ed2ffb4fd5a4a2e7445571cbb0bf",
+  "latent128_fold0_fresh_train_blocked_full_sha.json": "aa4a8024478d88ec43f3fdfc56d62bbc93472fa74f2fb99a18ddce13116c22a8"
+}

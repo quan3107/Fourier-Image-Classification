@@ -1,0 +1,74 @@
+{
+  "privileged": {
+    "unmodified": {
+      "ordinary_correct": 4586,
+      "gained": 0,
+      "lost": 0,
+      "ordinary_nll": 0.10092870891094208
+    },
+    "exact_transfer_half_odds": {
+      "ordinary_correct": 4597,
+      "gained": 18,
+      "lost": 7,
+      "ordinary_nll": 0.09208130137102324
+    },
+    "exact_pair_half_odds": {
+      "ordinary_correct": 4599,
+      "gained": 19,
+      "lost": 6,
+      "ordinary_nll": 0.0920570184922409
+    },
+    "recovered_transfer_half_odds": {
+      "ordinary_correct": 4581,
+      "gained": 6,
+      "lost": 11,
+      "ordinary_nll": 0.10023275220491139
+    },
+    "recovered_pair_half_odds": {
+      "ordinary_correct": 4584,
+      "gained": 11,
+      "lost": 13,
+      "ordinary_nll": 0.09947029401791524
+    }
+  },
+  "oriented64": {
+    "unmodified": {
+      "ordinary_correct": 4555,
+      "gained": 0,
+      "lost": 0,
+      "ordinary_nll": 0.11520962417125702
+    },
+    "recovered_transfer_half_odds": {
+      "ordinary_correct": 4560,
+      "gained": 7,
+      "lost": 2,
+      "ordinary_nll": 0.11463496527505214
+    },
+    "recovered_pair_half_odds": {
+      "ordinary_correct": 4563,
+      "gained": 13,
+      "lost": 5,
+      "ordinary_nll": 0.11420944910693613
+    }
+  },
+  "gallery64": {
+    "unmodified": {
+      "ordinary_correct": 4558,
+      "gained": 0,
+      "lost": 0,
+      "ordinary_nll": 0.10883331298828125
+    },
+    "recovered_transfer_half_odds": {
+      "ordinary_correct": 4557,
+      "gained": 5,
+      "lost": 6,
+      "ordinary_nll": 0.10846312937749517
+    },
+    "recovered_pair_half_odds": {
+      "ordinary_correct": 4559,
+      "gained": 7,
+      "lost": 6,
+      "ordinary_nll": 0.10794816443968692
+    }
+  }
+}

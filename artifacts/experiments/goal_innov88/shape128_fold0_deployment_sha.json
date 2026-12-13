@@ -1,0 +1,10 @@
+{
+  "shape128_fold0_split.keras": "9c0ba6747c2502f537910ff9faf26fc0c040b801e3ae377866a982795742a2b1",
+  "shape128_fold0_split_predict_blocked.ipynb": "e2a678fac5a79ba599e408dc0d213430e88d1c225cac0102ed004c7e967a95f4",
+  "shape128_fold0_blocked_timing.json": "17402350fc082d0a376f9e5a31e1a9db2aa1cfb5dc2f3b65255f7aea49068cd1",
+  "shape128_fold0_blocked_timing_sha.json": "b62e94693537bba30b9d2e32bfee75e3f0a6bcef97825d5656713367cc46ae5c",
+  "shape128_fold0_blocked_quiet.json": "61be90ce955aaaa068838fe5493ede4706ba68e035fadbf0176848595290f73b",
+  "shape128_fold0_blocked_quiet_sha.json": "f1ef9adf27e7589168fbd978a23d9724217bb9f607c1f59b4dc86744bccb6b47",
+  "shape128_fold0_fresh_train_blocked_full.json": "465347658cab9287fa425f95fb79f30bb3f6e631aa3c878d575e32d91cd7d104",
+  "shape128_fold0_fresh_train_blocked_full_sha.json": "9d0b2efdba47b40195f1a468e8de37bab74d8e2aa87a154f490ab0a93686bc8e"
+}

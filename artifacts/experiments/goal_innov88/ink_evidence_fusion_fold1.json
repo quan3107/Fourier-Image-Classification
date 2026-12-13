@@ -1,0 +1,30 @@
+{
+  "privileged": {
+    "unmodified": {
+      "ordinary_correct": 4564,
+      "gained": 0,
+      "lost": 0,
+      "ordinary_nll": 0.1022397056221962
+    },
+    "exact_transfer_half_odds": {
+      "ordinary_correct": 4579,
+      "gained": 21,
+      "lost": 6,
+      "ordinary_nll": 0.09451341459192211
+    },
+    "exact_pair_half_odds": {
+      "ordinary_correct": 4581,
+      "gained": 21,
+      "lost": 4,
+      "ordinary_nll": 0.09445369307226686
+    }
+  },
+  "oriented64": {
+    "unmodified": {
+      "ordinary_correct": 4551,
+      "gained": 0,
+      "lost": 0,
+      "ordinary_nll": 0.12460919469594955
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "arithmetic": {
+    "correct": 18306,
+    "folds": [
+      4581,
+      4564,
+      4587,
+      4574
+    ],
+    "ordinary_nll": 0.10368479788303375,
+    "expected_at_10pct": 0.8819039229504345
+  },
+  "geometric": {
+    "correct": 18295,
+    "folds": [
+      4580,
+      4562,
+      4583,
+      4570
+    ],
+    "ordinary_nll": 0.1039169579744339,
+    "expected_at_10pct": 0.8813806671364811
+  },
+  "half_arithmetic_geometric": {
+    "correct": 18302,
+    "folds": [
+      4581,
+      4563,
+      4584,
+      4574
+    ],
+    "ordinary_nll": 0.10015342384576797,
+    "expected_at_10pct": 0.8817136481089969
+  },
+  "winsorized_logits": {
+    "correct": 18302,
+    "folds": [
+      4581,
+      4562,
+      4585,
+      4574
+    ],
+    "ordinary_nll": 0.097924143075943,
+    "expected_at_10pct": 0.8817136481089969
+  },
+  "bounded_disagreement": {
+    "correct": 18303,
+    "folds": [
+      4582,
+      4562,
+      4587,
+      4572
+    ],
+    "ordinary_nll": 0.10160213708877563,
+    "expected_at_10pct": 0.8817612168193563
+  },
+  "source_verified": {
+    "correct": 18306,
+    "folds": [
+      4582,
+      4563,
+      4587,
+      4574
+    ],
+    "ordinary_nll": 0.10346448421478271,
+    "expected_at_10pct": 0.8819039229504345
+  },
+  "elastic_view_stability": {
+    "correct": 18305,
+    "folds": [
+      4581,
+      4564,
+      4587,
+      4573
+    ],
+    "ordinary_nll": 0.102338045835495,
+    "expected_at_10pct": 0.8818563542400751
+  }
+}

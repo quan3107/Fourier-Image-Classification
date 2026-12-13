@@ -1,0 +1,10 @@
+{
+  "dropout128_fold0_split.keras": "4f5b6632aeb1d8dc5c30581b0b5e3b48c8c37f23015fc8a4a5bc90b26227cd0a",
+  "dropout128_fold0_split_predict_blocked.ipynb": "1b23bae55d75edeea2f8da3fe964810c0015e2d3dc6af7250a75f0d83c4a4d9b",
+  "dropout128_fold0_blocked_timing.json": "344188a432543b3daccb556d776ddb2a4b9470da140d15e2b988678430d73838",
+  "dropout128_fold0_blocked_timing_sha.json": "1c8970d35190ea41be83b905988cbe73239095085712cd90cc519f207861c9fa",
+  "dropout128_fold0_blocked_quiet.json": "a36a76c82037ce1f79ad3ef8e2783a94b8bbcd8ef85ee0ee6e28b5f6fafa3c57",
+  "dropout128_fold0_blocked_quiet_sha.json": "5f8fbeb0e37b3402f228fa54827fe8350c23d28b2488c20723ecdd1d77d818ce",
+  "dropout128_fold0_fresh_train_blocked_full.json": "1c2d20ab6357121184e89b57b616d5dc5864b24b8907954e11a4e3ce232fdbc9",
+  "dropout128_fold0_fresh_train_blocked_full_sha.json": "ba4181b6674d286c576b235067b75539f948ee5a4bce559647a785d73169c57f"
+}

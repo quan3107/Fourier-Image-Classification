@@ -1,0 +1,8 @@
+{
+  "fit_verified": 14101,
+  "auxiliary_unlabeled": 1560,
+  "correct": 4553,
+  "n": 4730,
+  "uniform_score_above_075": 48,
+  "correct_in_high": 5
+}

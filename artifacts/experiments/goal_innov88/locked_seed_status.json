@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-09T08:59:28.990466+00:00",
+  "gpu": "NVIDIA L4, 0 MiB, 0 %",
+  "seeds": {
+    "42": {
+      "stage": "corruption128_fold42",
+      "last": "120 0.004939119331538677",
+      "complete": 10,
+      "trained": true,
+      "failure": false
+    },
+    "17": {
+      "stage": "corruption128_fold17",
+      "last": "120 0.003644100856035948",
+      "complete": 10,
+      "trained": true,
+      "failure": false
+    },
+    "29": {
+      "stage": "corruption128_fold29",
+      "last": "120 0.0032721145544201136",
+      "complete": 10,
+      "trained": true,
+      "failure": false
+    }
+  }
+}

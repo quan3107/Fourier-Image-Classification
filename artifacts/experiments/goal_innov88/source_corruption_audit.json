@@ -1,0 +1,76 @@
+{
+  "raster128": {
+    "flagged_ordinary": 215,
+    "correct_flagged": 26,
+    "current": {
+      "n": 21000,
+      "ordinary_correct": 18308,
+      "ordinary_n": 18920,
+      "ordinary_acc": 0.9676532769556025,
+      "empirical_whole": 0.8831428571428571,
+      "expected_whole": 0.8828148148148147,
+      "nll": 0.30993351340293884,
+      "ece15_empirical": 0.00537498511125644,
+      "ece15_uniform_expected": 0.005124596487947558
+    },
+    "privileged_uniform": {
+      "n": 21000,
+      "ordinary_correct": 18308,
+      "ordinary_n": 18920,
+      "ordinary_acc": 0.9676532769556025,
+      "empirical_whole": 0.8831428571428571,
+      "expected_whole": 0.8828148148148147,
+      "nll": 0.3083974242310221,
+      "ece15_empirical": 0.004363945726739493,
+      "ece15_uniform_expected": 0.00413330736479871
+    },
+    "privileged_class_mixture": {
+      "n": 21000,
+      "ordinary_correct": 18302,
+      "ordinary_n": 18920,
+      "ordinary_acc": 0.9673361522198731,
+      "empirical_whole": 0.8828571428571429,
+      "expected_whole": 0.8825291005291005,
+      "nll": 0.308715146239934,
+      "ece15_empirical": 0.0045706126852257485,
+      "ece15_uniform_expected": 0.0046881871580545945
+    }
+  },
+  "hartley128": {
+    "flagged_ordinary": 215,
+    "correct_flagged": 26,
+    "current": {
+      "n": 21000,
+      "ordinary_correct": 18330,
+      "ordinary_n": 18920,
+      "ordinary_acc": 0.968816067653277,
+      "empirical_whole": 0.8841904761904762,
+      "expected_whole": 0.8838624338624338,
+      "nll": 0.30725130438804626,
+      "ece15_empirical": 0.005618071533029988,
+      "ece15_uniform_expected": 0.0053676809101271886
+    },
+    "privileged_uniform": {
+      "n": 21000,
+      "ordinary_correct": 18330,
+      "ordinary_n": 18920,
+      "ordinary_acc": 0.968816067653277,
+      "empirical_whole": 0.8841904761904762,
+      "expected_whole": 0.8838624338624338,
+      "nll": 0.30572184358845794,
+      "ece15_empirical": 0.004602012965559927,
+      "ece15_uniform_expected": 0.004372212954556051
+    },
+    "privileged_class_mixture": {
+      "n": 21000,
+      "ordinary_correct": 18324,
+      "ordinary_n": 18920,
+      "ordinary_acc": 0.9684989429175476,
+      "empirical_whole": 0.8839047619047619,
+      "expected_whole": 0.8835767195767195,
+      "nll": 0.3060401061250389,
+      "ece15_empirical": 0.00480778439977711,
+      "ece15_uniform_expected": 0.004925344526192296
+    }
+  }
+}

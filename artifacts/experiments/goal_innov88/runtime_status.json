@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-09T07:24:12.600733+00:00",
+  "gpu": "NVIDIA L4, 3791 MiB, 16 %",
+  "jobs": {
+    "domain128_fold0_deployment": {
+      "pending": [],
+      "last_epoch": null
+    },
+    "gather128_fold0_deployment": {
+      "pending": [],
+      "last_epoch": null
+    },
+    "sensor128_fold0_deployment": {
+      "pending": [],
+      "last_epoch": "0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation."
+    },
+    "sensor128_fold1": {
+      "pending": [],
+      "last_epoch": "120 0.003255874151363969"
+    },
+    "sensor128_fold2": {
+      "pending": [],
+      "last_epoch": "120 0.004634462762624025"
+    }
+  },
+  "failures_current": []
+}

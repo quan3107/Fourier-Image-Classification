@@ -1,0 +1,10 @@
+{
+  "evidence64_fold0_split.keras": "ded625f1224645c411437a9b4e0ab682a41379455a36989d2d290a33eb672dd7",
+  "evidence64_fold0_split_predict_blocked.ipynb": "59d349329d854d29ec9ca3c3386295eb9a391c4501e68a84282da4396eaa2510",
+  "evidence64_fold0_blocked_timing.json": "108b6e88eb91162432bfa766746ec9084d3e7b6a42e0b0f9833b77fa86a510a8",
+  "evidence64_fold0_blocked_timing_sha.json": "b72957ca4e8fc81ca6628800d98a14cead981d43ea5bd10c0ef53a0a2f2ff875",
+  "evidence64_fold0_blocked_quiet.json": "40776f19dced428797e11d0c39f3efd48f479e1753310f4a8b615a19a4ee80ed",
+  "evidence64_fold0_blocked_quiet_sha.json": "35a03e88418b97b73bbed19b52c80a51be673f229b23925a486b0f655c870229",
+  "evidence64_fold0_fresh_train_blocked_full.json": "840d8594e18f339ccdb961a98a00be97ef21dc37bccbfe55ef895144dcf8c32d",
+  "evidence64_fold0_fresh_train_blocked_full_sha.json": "3e2dd2b7f5dab7af8a9afa6d3a43be6c38b6a17c630ab2bdd0dfa3a0d0705a0f"
+}

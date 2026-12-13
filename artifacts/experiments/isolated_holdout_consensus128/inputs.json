@@ -1,0 +1,21 @@
+{
+  "locked_finalist.json": "c4f383307ac2186d817c31f2f444aeab4d0fc2301f69a956bf26121698fabc47",
+  "archived_layers.py": "390727a07f7faf9d62ac1b59d43300a8ff537ffe6385966cbe4ab985620a2cb2",
+  "consensus128_s42.keras": "d116fea12ebfef3100b378fcb154a462fe0166392a576bd13b9c8a82315f0b6e",
+  "consensus128_s42_predict.ipynb": "01c04acf3aa58aa582029d106ac42966ee242d3823c5e87f1fc785b544593cee",
+  "M7g_w48_blurpool_s1_taper_s42_final.keras": "af0bf1f8e8b55731409f9ac5a0c883c62cc62c1f445f07ecb25aeeeb27196b17",
+  "regional_conditional_trimmed_half_turn_s42.keras": "a118af28c9f3c3753b79ade2c5df520c2572c0ad419d7376004a2f8b0aaab183",
+  "consensus128_s17.keras": "0df0f387500cd08ad8788e8d568d6a4f815c9505903ddcf700218552f5f7e56a",
+  "consensus128_s17_predict.ipynb": "8d1fef09df0904a15bc2d49b33a13a357bce1dbae8ea0fa548f1410a7569d391",
+  "M7g_w48_blurpool_s1_taper_s17_final.keras": "5b8aa680f6ea3eb6907b8a447471f00d6cd7ae9b560918c6163a22e9c615765a",
+  "regional_conditional_trimmed_half_turn_s17.keras": "c50496957dfcbb5578d091842ae2d6a7a1f4d52bd4eeaaef0154d9c5468eedf0",
+  "consensus128_s29.keras": "bb95f48bd77ed2f194f58250e1e16e12b9edc9783e0c3eb3849f0419491424d2",
+  "consensus128_s29_predict.ipynb": "2ec5d10e1eed61a10d5b2ee325f04685a1873ae222a3579775198bb83c5a2bb2",
+  "M7g_w48_blurpool_s1_taper_s29_final.keras": "4c86481f14cc0e310681e0654e7cc6e60ded753ceaa56b27fa832789ded7fd74",
+  "regional_conditional_trimmed_half_turn_s29.keras": "f609ee9a82e48594af61349d7cb0ac5a06197a84aa46e37b81ff786d27013530",
+  "request.npy": "7c0d8a81958bf3e00d509359f6040d66d40ac08ef10a0e18f396ef483e199ec3",
+  "student_dataset.npz": "e4770a89a3208a697ba6ac392b998d409b586e688a1dda833ee8d56f1df45ded",
+  "split_manifest.npz": "baad48c912822896d0ca2d8c4dc49c41087f2de8ed2e313ecfd5d89eb2c3f2ce",
+  "physics.py": "b96f1df3bd3ca49b28b35c89862f6388377b5b73eba2cd90efabe522d466cf15",
+  "holdout_rows.npz": "d9b52a2232f3ce07ed7e02ce527769f7d71ce0f44bd6cb9a280e285a1475acc6"
+}

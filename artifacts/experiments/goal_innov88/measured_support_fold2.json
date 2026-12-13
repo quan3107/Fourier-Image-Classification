@@ -1,0 +1,24 @@
+{
+  "head_params": 2901,
+  "16": {
+    "source_verified": 4470,
+    "compact_correct": 4539,
+    "verified_cosine": 0.9709688425064087,
+    "ratio_mae": 0.01350211538374424,
+    "fixed_ratio_mae": 0.055122289806604385
+  },
+  "32": {
+    "source_verified": 4501,
+    "compact_correct": 4561,
+    "verified_cosine": 0.9878937602043152,
+    "ratio_mae": 0.01350211538374424,
+    "fixed_ratio_mae": 0.055122289806604385
+  },
+  "64": {
+    "source_verified": 4519,
+    "compact_correct": 4561,
+    "verified_cosine": 0.9951972961425781,
+    "ratio_mae": 0.01350211538374424,
+    "fixed_ratio_mae": 0.055122289806604385
+  }
+}

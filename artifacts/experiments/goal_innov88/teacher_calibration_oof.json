@@ -1,0 +1,164 @@
+{
+  "augmented_source": {
+    "n": 21000,
+    "ordinary_correct": 18241,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.9641120507399578,
+    "empirical_whole": 0.8799523809523809,
+    "expected_whole": 0.8796243386243385,
+    "nll": 0.3077942132949829,
+    "ece15_empirical": 0.005464565853277842,
+    "ece15_uniform_expected": 0.005161428052439261,
+    "ordinary_correct_by_fold": [
+      4563,
+      4550,
+      4569,
+      4559
+    ],
+    "expected_whole_at_10pct": 0.878811956777073
+  },
+  "canonical_stroke": {
+    "n": 21000,
+    "ordinary_correct": 18183,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.961046511627907,
+    "empirical_whole": 0.8771904761904762,
+    "expected_whole": 0.8768624338624338,
+    "nll": 0.35264843702316284,
+    "ece15_empirical": 0.016435107156279542,
+    "ece15_uniform_expected": 0.016107064828237212,
+    "ordinary_correct_by_fold": [
+      4554,
+      4534,
+      4558,
+      4537
+    ],
+    "expected_whole_at_10pct": 0.8760529715762274
+  },
+  "tangent": {
+    "n": 21000,
+    "ordinary_correct": 17446,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.922093023255814,
+    "empirical_whole": 0.8420952380952381,
+    "expected_whole": 0.8417671957671957,
+    "nll": 0.5405515432357788,
+    "ece15_empirical": 0.029827478733091127,
+    "ece15_uniform_expected": 0.029499436569040416,
+    "ordinary_correct_by_fold": [
+      4387,
+      4326,
+      4363,
+      4370
+    ],
+    "expected_whole_at_10pct": 0.8409948320413437
+  },
+  "archived_pair": {
+    "n": 21000,
+    "ordinary_correct": 18256,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.9649048625792812,
+    "empirical_whole": 0.8806666666666667,
+    "expected_whole": 0.8803386243386243,
+    "nll": 0.32307490706443787,
+    "ece15_empirical": 0.014984789477927344,
+    "ece15_uniform_expected": 0.014656747313876633,
+    "ordinary_correct_by_fold": [
+      4562,
+      4556,
+      4585,
+      4553
+    ],
+    "expected_whole_at_10pct": 0.8795254874324642
+  },
+  "three_with_augmentation": {
+    "n": 21000,
+    "ordinary_correct": 18291,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.966754756871036,
+    "empirical_whole": 0.8823333333333333,
+    "expected_whole": 0.8820052910052909,
+    "nll": 0.31306588649749756,
+    "ece15_empirical": 0.012672019119064014,
+    "ece15_uniform_expected": 0.012343976955013302,
+    "ordinary_correct_by_fold": [
+      4571,
+      4560,
+      4589,
+      4571
+    ],
+    "expected_whole_at_10pct": 0.8811903922950435
+  },
+  "equal_four": {
+    "n": 21000,
+    "ordinary_correct": 18285,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.9664376321353065,
+    "empirical_whole": 0.8820476190476191,
+    "expected_whole": 0.8817195767195767,
+    "nll": 0.3105638921260834,
+    "ece15_empirical": 0.010158377600567682,
+    "ece15_uniform_expected": 0.00985547350528379,
+    "ordinary_correct_by_fold": [
+      4573,
+      4558,
+      4586,
+      4568
+    ],
+    "expected_whole_at_10pct": 0.880904980032887
+  },
+  "four_with_quarter_tangent": {
+    "n": 21000,
+    "ordinary_correct": 18288,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.9665961945031712,
+    "empirical_whole": 0.8821904761904762,
+    "expected_whole": 0.8818624338624338,
+    "nll": 0.3120158910751343,
+    "ece15_empirical": 0.012195536718482064,
+    "ece15_uniform_expected": 0.011867494390439734,
+    "ordinary_correct_by_fold": [
+      4574,
+      4559,
+      4587,
+      4568
+    ],
+    "expected_whole_at_10pct": 0.8810476861639652
+  },
+  "source_phase_closure": {
+    "n": 21000,
+    "ordinary_correct": 18120,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.9577167019027484,
+    "empirical_whole": 0.8741904761904762,
+    "expected_whole": 0.8738624338624338,
+    "nll": 0.3905597925186157,
+    "ece15_empirical": 0.021206958501111893,
+    "ece15_uniform_expected": 0.020878916337061182,
+    "ordinary_correct_by_fold": [
+      4526,
+      4524,
+      4540,
+      4530
+    ],
+    "expected_whole_at_10pct": 0.8730561428235847
+  },
+  "five_with_quarter_tangent": {
+    "n": 21000,
+    "ordinary_correct": 18306,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.9675475687103594,
+    "empirical_whole": 0.8830476190476191,
+    "expected_whole": 0.8827195767195767,
+    "nll": 0.31104493141174316,
+    "ece15_empirical": 0.01106559396783511,
+    "ece15_uniform_expected": 0.010737551803784396,
+    "ordinary_correct_by_fold": [
+      4581,
+      4564,
+      4587,
+      4574
+    ],
+    "expected_whole_at_10pct": 0.8819039229504345
+  }
+}

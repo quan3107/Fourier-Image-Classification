@@ -1,0 +1,14 @@
+{
+  "temporarily_suspended_owned_processes": 7,
+  "idle_samples_percent": [
+    28,
+    18,
+    60,
+    1,
+    36,
+    33,
+    0,
+    0
+  ],
+  "resumed_at_unix": 1796801390.8687558
+}

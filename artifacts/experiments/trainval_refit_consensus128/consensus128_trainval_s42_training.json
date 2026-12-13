@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "lock_sha256": "c4f383307ac2186d817c31f2f444aeab4d0fc2301f69a956bf26121698fabc47",
+  "n_refit": 25500,
+  "test_overlap": 0,
+  "training_folds_sha256": "72d267c555714678ad48ccb0e8618daffffd65cc3dda730caf2f3fde5820f822",
+  "original_source_teacher_sha256": "182fe9ff087982779159d5696f960a28200fe51c2e93fc443e763af6995f8dc2",
+  "refit_source_teacher_sha256": "50e449fc0798ba643081eb2e8ac552274afbc23a394860668bcb8a84bdb2a4c6",
+  "stages": {
+    "elastic_source_fold42": "3fc047f3c75b4275f83857f017ecb7509c8c9df526e241350a9d71cd9f324c59",
+    "stroke_teacher_fold42": "0939810275b8bf22a552625b9d51943c164d05f2415d82a2a6873bd1214c5bac",
+    "pnp8_fold42": "2132256290295dade34e2ad714cb1664bafa94502572c39a420bd05599fbea79",
+    "source_stage_fold42": "91bc39f1c6abcfb340413827eacf9234dc9b6068e746a9170e85c20ef3c36758",
+    "periodic_polar_fold42": "9cc49eb04c840586101df5674ec894b7f1bdb5043a3ec3c9d332843db54e18ff",
+    "prototype_warm42": "e911696c844b3ec73620062656c62993541925b64053d53af1ea050815fd07f0",
+    "measured_support_fold42": "70f1f8e175d4c4bbbc01deaba88e72340850e3687354911263c5e323298afdee",
+    "ink_evidence_fold42": "eb4679902c73c51deaad4e724a3db541b25598f996848e9283e85e36d67861a5",
+    "uniform_teacher_fold42": "faa3a56d6f741ecd7161ce39e45f67a821ccca9eb062f53f5bfd742c056fc4c6",
+    "sensor128_fold42": "b1615b1a56c9d7ee05a4fbc6c4f48121209e5c769fffceaad9f93eee3346ae3e"
+  },
+  "trainable_parameters": 169846
+}

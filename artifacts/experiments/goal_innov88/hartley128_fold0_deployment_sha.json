@@ -1,0 +1,10 @@
+{
+  "hartley128_fold0_split.keras": "023129cc5f42f50f8b3d3af46297b0db5e5cc1b03cdc0c820e5e124325071385",
+  "hartley128_fold0_split_predict_blocked.ipynb": "c9f71e21b5554dddf916eaef6bd105ea97ca5501211d01911528ca11b592179c",
+  "hartley128_fold0_blocked_timing.json": "914f7535453841eee69e2cf39dc1e81c2a0601b2f85e7396db5b494b9712efda",
+  "hartley128_fold0_blocked_timing_sha.json": "ea6906f760cd22268b14697a2cc75442888b08fbbba69d6d60f9d7f6d54eae73",
+  "hartley128_fold0_blocked_quiet.json": "874746a227f4ad94edb92e58383fd1642751566050e93f2a47e7dab7cbbbc3ac",
+  "hartley128_fold0_blocked_quiet_sha.json": "2688c7e136554b060d42fc5bf68bba37ec4f4f087652e2532e58471d1018b1e9",
+  "hartley128_fold0_fresh_train_blocked_full.json": "158e64b0b000c441de31dd7ed026d1db9df295e74c2e97a4dabb16dbcbf09d1a",
+  "hartley128_fold0_fresh_train_blocked_full_sha.json": "0fbe78c45ee22a338fe45bcfcf62408c0dff310462131799e4147dc22d20dbd1"
+}

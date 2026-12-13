@@ -1,0 +1,29 @@
+{
+  "start": {
+    "verified_exact": 42,
+    "roundtrip_below_1e6": 0,
+    "compact_correct": 4562,
+    "teacher_verified": 4520,
+    "texture_pair_correct": 682,
+    "median_source_rmse": 0.0034357625991106033,
+    "median_peak_forward_error": 0.015742763876914978
+  },
+  "continuous": {
+    "verified_exact": 360,
+    "roundtrip_below_1e6": 0,
+    "compact_correct": 4562,
+    "teacher_verified": 4522,
+    "texture_pair_correct": 741,
+    "median_source_rmse": 0.0016244228463619947,
+    "median_peak_forward_error": 0.002742365002632141
+  },
+  "integer": {
+    "verified_exact": 685,
+    "roundtrip_below_1e6": 667,
+    "compact_correct": 4563,
+    "teacher_verified": 4521,
+    "texture_pair_correct": 744,
+    "median_source_rmse": 0.0016395794227719307,
+    "median_peak_forward_error": 0.0044519491493701935
+  }
+}

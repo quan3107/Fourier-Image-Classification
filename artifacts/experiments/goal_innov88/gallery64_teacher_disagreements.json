@@ -1,0 +1,33 @@
+{
+  "folds": [
+    0
+  ],
+  "all": {
+    "n": 4730,
+    "both_correct": 4541,
+    "teacher_only": 45,
+    "student_only": 17,
+    "both_wrong": 127
+  },
+  "f_or_k": {
+    "n": 1047,
+    "both_correct": 943,
+    "teacher_only": 22,
+    "student_only": 15,
+    "both_wrong": 67
+  },
+  "other_classes": {
+    "n": 3683,
+    "both_correct": 3598,
+    "teacher_only": 23,
+    "student_only": 2,
+    "both_wrong": 60
+  },
+  "unverified_source": {
+    "n": 25,
+    "both_correct": 23,
+    "teacher_only": 0,
+    "student_only": 2,
+    "both_wrong": 0
+  }
+}

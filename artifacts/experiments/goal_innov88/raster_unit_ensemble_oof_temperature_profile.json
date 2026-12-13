@@ -1,0 +1,37 @@
+{
+  "family": "raster_unit_ensemble_oof",
+  "scope": "rank-preserving fit on other-fold ordinary OOF probabilities, fixed uniform streaks",
+  "metrics": {
+    "n": 21000,
+    "ordinary_correct": 18439,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.9745771670190275,
+    "empirical_whole": 0.8893809523809524,
+    "expected_whole": 0.88905291005291,
+    "nll": 0.28870701789855957,
+    "ece15_empirical": 0.00403118589023749,
+    "ece15_uniform_expected": 0.0038024360356980536
+  },
+  "log_inverse_temperature_coefficients": [
+    [
+      0.27713418111317695,
+      -0.06277583436981153,
+      -0.3
+    ],
+    [
+      0.2683479402264014,
+      -0.022144537698616414,
+      -0.3
+    ],
+    [
+      0.26872780142019526,
+      -0.03476702843779671,
+      -0.3
+    ],
+    [
+      0.28084795195182705,
+      -0.05344945713195377,
+      -0.3
+    ]
+  ]
+}

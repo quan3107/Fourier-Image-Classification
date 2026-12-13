@@ -1,0 +1,10 @@
+{
+  "raster128_fold0_split.keras": "18357f55db57b0c1b4f9f17933042d23269ffd1a3bc0d7f4cd815b423a299212",
+  "raster128_fold0_split_predict_blocked.ipynb": "1fe775a9d6a335ea5b054a0f27d528263298cc8ebb3cf3d3eb593dfd3fe8817c",
+  "raster128_fold0_blocked_timing.json": "2a39a8f6b56c7886a800637727dcf58416044aa85205ac5bbbdc6ca704717fa1",
+  "raster128_fold0_blocked_timing_sha.json": "b10ad34d9fd8d9d2eedefbe3a527bd8daf11ad24277ecc4fd4b04796f1a05087",
+  "raster128_fold0_blocked_quiet.json": "3c5106dae15df84d4e1cc0bec17d489ba70bc8039a8058520b4adc34e8931030",
+  "raster128_fold0_blocked_quiet_sha.json": "e416ec2d634365ff61f4f0badd5fb2d5332d467f0c482e2cb2ae7e9e2a020558",
+  "raster128_fold0_fresh_train_blocked_full.json": "a5bee1cac2caaf8ac256ef6602785554c96577b045701522b5d2d840b8d909c8",
+  "raster128_fold0_fresh_train_blocked_full_sha.json": "4aa5feeb5dfe5dd874146c60177a98eaf1e5ff4657a578f18137087f2d61cdcb"
+}

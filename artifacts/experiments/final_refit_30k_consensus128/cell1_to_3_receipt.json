@@ -1,0 +1,63 @@
+{
+  "route": "cell1_to_3",
+  "purpose": "Execution-only check on a renamed copy of student_dataset.npz.",
+  "notebook_sha256": "71d81760aab133f450ac369e7778e1433283d001ded943272b2f8b32b81e8591",
+  "model_sha256": "f08a9767adeec1788db3f39a992ec28cc6f4f7736ad5ea42094b60e12ed35447",
+  "cell_line_counts": [
+    2267,
+    570,
+    12
+  ],
+  "initial_files": [
+    "instructor_dataset.npz",
+    "s4193655_project1_reduced_notebook.ipynb",
+    "student_dataset.npz"
+  ],
+  "first_cell_seconds": 851.8311531570007,
+  "cell3_seconds": 15.446799285000452,
+  "audit_seconds": 0.01821312999982183,
+  "cell3_output": "Classification accuracy: 89.3833% (26815/30000)",
+  "trainable": 169846,
+  "rows": 30000,
+  "correct": 26815,
+  "accuracy": 0.8938333333333334,
+  "label_dtype": "<U1",
+  "class_order": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "k"
+  ],
+  "python": "3.13.16",
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB",
+  "kernel_pid": 35105,
+  "weight_dtype": "float32",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "scikit_learn": "1.6.1",
+  "threadpoolctl": "3.8.0",
+  "saved_model_absent": true,
+  "training_output": "Verified 26,878/27,030 ordinary sources; 2,970 high-streak rows.\nSource recovery: 87.5 s\nElastic source: 50.3 s\nStroke teacher: 101.6 s\nPnP8: 63.9 s\nSource reader: 247.5 s\nPeriodic polar: 167.3 s\nPrototype initializer: 21.2 s\nMeasured support: 9.4 s\nInk evidence: 2.0 s\nUniform teacher: 74.5 s\nConsensus student: 15.4 s",
+  "stage_seconds": {
+    "Source recovery": 87.5,
+    "Elastic source": 50.3,
+    "Stroke teacher": 101.6,
+    "PnP8": 63.9,
+    "Source reader": 247.5,
+    "Periodic polar": 167.3,
+    "Prototype initializer": 21.2,
+    "Measured support": 9.4,
+    "Ink evidence": 2.0,
+    "Uniform teacher": 74.5,
+    "Consensus student": 15.4
+  },
+  "saved_model_correct": 26810,
+  "accuracy_difference_percentage_points": 0.016666666666666666
+}

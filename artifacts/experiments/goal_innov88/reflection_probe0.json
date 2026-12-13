@@ -1,0 +1,30 @@
+{
+  "hio32": {
+    "correct": 4537,
+    "verified_cosine": 0.9814230799674988
+  },
+  "hio64_half": {
+    "correct": 4558,
+    "verified_cosine": 0.9918950796127319
+  },
+  "hio96_half": {
+    "correct": 4560,
+    "verified_cosine": 0.9939139485359192
+  },
+  "raar32": {
+    "correct": 4528,
+    "verified_cosine": 0.9791004061698914
+  },
+  "raar64": {
+    "correct": 4558,
+    "verified_cosine": 0.9913049340248108
+  },
+  "shrinkwrap32": {
+    "correct": 4545,
+    "verified_cosine": 0.9847949743270874
+  },
+  "shrinkwrap64_half": {
+    "correct": 4560,
+    "verified_cosine": 0.9944441914558411
+  }
+}

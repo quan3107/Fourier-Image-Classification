@@ -1,0 +1,12 @@
+{
+  "gpu": "NVIDIA L4",
+  "utilization_samples_pct": [
+    0,
+    0,
+    0
+  ],
+  "memory_mib": 342,
+  "session": "p1-l4-neon-beast",
+  "utc": "2026-12-09T15:35:02.929092+00:00",
+  "evaluation_processes_exited": true
+}

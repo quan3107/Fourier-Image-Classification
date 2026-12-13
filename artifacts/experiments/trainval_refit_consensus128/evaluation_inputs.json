@@ -1,0 +1,10 @@
+{
+  "request.npy": "7c0d8a81958bf3e00d509359f6040d66d40ac08ef10a0e18f396ef483e199ec3",
+  "evaluate_refits.py": "8d2466eb5146b2c33a59fa44099b2d132dedb112b2b8fcfe5c6765d37fb1e8c3",
+  "M7g_w48_blurpool_s1_taper_s42_final.keras": "af0bf1f8e8b55731409f9ac5a0c883c62cc62c1f445f07ecb25aeeeb27196b17",
+  "regional_conditional_trimmed_half_turn_s42.keras": "a118af28c9f3c3753b79ade2c5df520c2572c0ad419d7376004a2f8b0aaab183",
+  "M7g_w48_blurpool_s1_taper_s17_final.keras": "5b8aa680f6ea3eb6907b8a447471f00d6cd7ae9b560918c6163a22e9c615765a",
+  "regional_conditional_trimmed_half_turn_s17.keras": "c50496957dfcbb5578d091842ae2d6a7a1f4d52bd4eeaaef0154d9c5468eedf0",
+  "M7g_w48_blurpool_s1_taper_s29_final.keras": "4c86481f14cc0e310681e0654e7cc6e60ded753ceaa56b27fa832789ded7fd74",
+  "regional_conditional_trimmed_half_turn_s29.keras": "f609ee9a82e48594af61349d7cb0ac5a06197a84aa46e37b81ff786d27013530"
+}

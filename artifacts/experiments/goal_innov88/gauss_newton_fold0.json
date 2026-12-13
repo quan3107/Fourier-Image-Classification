@@ -1,0 +1,50 @@
+{
+  "hio16_gn0": {
+    "compact_correct": 4541,
+    "teacher_verified": 4468,
+    "verified_cosine": 0.972795307636261,
+    "median_source_rmse": 0.047007545828819275,
+    "median_forward_rmse": 0.031882576644420624,
+    "verified_exact_after_rounding": 0
+  },
+  "hio16_gn3": {
+    "compact_correct": 4541,
+    "teacher_verified": 4460,
+    "verified_cosine": 0.9737076163291931,
+    "median_source_rmse": 0.04214298725128174,
+    "median_forward_rmse": 0.01690174639225006,
+    "verified_exact_after_rounding": 0
+  },
+  "hio16_gn9": {
+    "compact_correct": 4542,
+    "teacher_verified": 4435,
+    "verified_cosine": 0.9733138084411621,
+    "median_source_rmse": 0.04000362381339073,
+    "median_forward_rmse": 0.013976910151541233,
+    "verified_exact_after_rounding": 0
+  },
+  "hio64_gn0": {
+    "compact_correct": 4564,
+    "teacher_verified": 4519,
+    "verified_cosine": 0.996038556098938,
+    "median_source_rmse": 0.0029083252884447575,
+    "median_forward_rmse": 0.0028875204734504223,
+    "verified_exact_after_rounding": 263
+  },
+  "hio64_gn3": {
+    "compact_correct": 4561,
+    "teacher_verified": 4511,
+    "verified_cosine": 0.9962500333786011,
+    "median_source_rmse": 0.0021466994658112526,
+    "median_forward_rmse": 0.0005660363240167499,
+    "verified_exact_after_rounding": 412
+  },
+  "hio64_gn9": {
+    "compact_correct": 4562,
+    "teacher_verified": 4506,
+    "verified_cosine": 0.9961867332458496,
+    "median_source_rmse": 0.0018294431501999497,
+    "median_forward_rmse": 0.0005174610996618867,
+    "verified_exact_after_rounding": 460
+  }
+}

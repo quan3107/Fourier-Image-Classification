@@ -1,0 +1,26 @@
+{
+  "scope": "verified ordinary sources from the Fold 0 fit only",
+  "orientation_target": "template-derived direction, confidence above 0.9",
+  "direction_fit_n": 6998,
+  "other_class_evaluation_n": 3091,
+  "accuracy": {
+    "local": {
+      "5": 0.7186484730344379,
+      "8": 0.8356958762886598,
+      "pair": 0.7774183112261404,
+      "other_digit_fit": 0.7599314089739926
+    },
+    "location": {
+      "5": 0.5328135152696556,
+      "8": 0.6759020618556701,
+      "pair": 0.6046586865092203,
+      "other_digit_fit": 0.6606173192340669
+    },
+    "combined": {
+      "5": 0.7024041585445094,
+      "8": 0.8472938144329897,
+      "pair": 0.775153671950825,
+      "other_digit_fit": 0.7877965132895113
+    }
+  }
+}

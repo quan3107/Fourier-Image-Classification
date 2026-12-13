@@ -1,0 +1,44 @@
+{
+  "hio32_base": {
+    "compact_correct": 4554,
+    "teacher_verified": 4515,
+    "verified_exact": 18,
+    "texture_pair_correct": 581,
+    "roundtrip_1e6": 0
+  },
+  "hio32_continuous": {
+    "compact_correct": 4556,
+    "teacher_verified": 4511,
+    "verified_exact": 236,
+    "texture_pair_correct": 697,
+    "roundtrip_1e6": 2
+  },
+  "hio32_integer": {
+    "compact_correct": 4555,
+    "teacher_verified": 4511,
+    "verified_exact": 942,
+    "texture_pair_correct": 687,
+    "roundtrip_1e6": 908
+  },
+  "hio64_base": {
+    "compact_correct": 4566,
+    "teacher_verified": 4522,
+    "verified_exact": 1031,
+    "texture_pair_correct": 785,
+    "roundtrip_1e6": 0
+  },
+  "hio64_continuous": {
+    "compact_correct": 4563,
+    "teacher_verified": 4521,
+    "verified_exact": 2109,
+    "texture_pair_correct": 836,
+    "roundtrip_1e6": 81
+  },
+  "hio64_integer": {
+    "compact_correct": 4564,
+    "teacher_verified": 4520,
+    "verified_exact": 2883,
+    "texture_pair_correct": 836,
+    "roundtrip_1e6": 2776
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "laplace128_fold0_split.keras": "d7b63caa1419e3c5914a23d116c55b9b7fc438997fe14094005d57afd5e282e2",
+  "laplace128_fold0_split_predict_blocked.ipynb": "36967570630aff2c78640e7eaf99b85c2b7180a6a648e91e74b6860408e1d4cd",
+  "laplace128_fold0_blocked_timing.json": "72d9fb23bef46e44a98d23f1bd3a4b14d2b1484474606e87aa570149485f3ec5",
+  "laplace128_fold0_blocked_timing_sha.json": "ee9b0c344b3ee8e14c7bb99034410c79e7d2bd1df857465615f788bb45947be3",
+  "laplace128_fold0_blocked_quiet.json": "89095f2f356c49cad2e4ab94d516ca7bca6a47f320a82d50579ad5ee8c5d0c72",
+  "laplace128_fold0_blocked_quiet_sha.json": "cad1c2ec3c62ff0ec0c62c2175fa0e77a4cf1593c62fb59e83d60f53b55caa47",
+  "laplace128_fold0_fresh_train_blocked_full.json": "2f43ebca8a7120b944e7fe1e376f958c84831326d062d4951171b93195114357",
+  "laplace128_fold0_fresh_train_blocked_full_sha.json": "44670ea757c70e3b71429c079c0e5f48b6a0d53784cbb601c04174338739838e"
+}

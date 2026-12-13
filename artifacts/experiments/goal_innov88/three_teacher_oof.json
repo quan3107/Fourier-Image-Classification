@@ -1,0 +1,43 @@
+{
+  "archived_pair": {
+    "correct": 18256,
+    "ordinary_accuracy": 0.9649048625792812,
+    "expected_whole_at_10pct": 0.8795254874324642,
+    "by_fold": [
+      4562,
+      4556,
+      4585,
+      4553
+    ],
+    "ordinary_nll": 0.1170373260974884
+  },
+  "elastic_source": {
+    "correct": 18236,
+    "ordinary_accuracy": 0.9638477801268499,
+    "expected_whole_at_10pct": 0.878574113225276,
+    "by_fold": [
+      4557,
+      4547,
+      4570,
+      4562
+    ],
+    "ordinary_nll": 0.10339418053627014
+  },
+  "equal_three": {
+    "correct": 18290,
+    "ordinary_accuracy": 0.9667019027484144,
+    "expected_whole_at_10pct": 0.881142823584684,
+    "by_fold": [
+      4569,
+      4560,
+      4591,
+      4570
+    ],
+    "ordinary_nll": 0.10634592920541763
+  },
+  "equal_three_vs_pair": {
+    "gained": 71,
+    "lost": 37
+  },
+  "oracle_three_correct": 18456
+}

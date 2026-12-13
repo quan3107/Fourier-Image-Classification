@@ -1,0 +1,16 @@
+{
+  "n_refit": 25500,
+  "n_train": 21000,
+  "n_validation": 4500,
+  "ordinary_train": 18920,
+  "verified_train": 18802,
+  "ordinary_validation": 4058,
+  "verified_validation": 4041,
+  "ordinary_refit": 22978,
+  "verified_refit": 22843,
+  "training_folds_sha256": "72d267c555714678ad48ccb0e8618daffffd65cc3dda730caf2f3fde5820f822",
+  "validation_sources_sha256": "5fc3637bc02e819eb692330e75bc746216bf40089c3cfe9c1c4f4da04b293245",
+  "membership_sha256": "b9b2e4dce33cba835ef4978ec7a725816d262e28f704b10e8a1fbff17dc4ad55",
+  "test_row_overlap": 0,
+  "test_group_overlap": 0
+}

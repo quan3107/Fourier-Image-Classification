@@ -1,0 +1,138 @@
+{
+  "folds_complete": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "folds": {
+    "0": {
+      "n": 5250,
+      "ordinary_correct": 4596,
+      "ordinary_n": 4730,
+      "ordinary_acc": 0.9716701902748415,
+      "empirical_whole": 0.888,
+      "expected_whole": 0.8864338624338624,
+      "nll": 0.3014262318611145,
+      "ece15_empirical": 0.005486971286081132,
+      "ece15_uniform_expected": 0.003920833719943566
+    },
+    "1": {
+      "n": 5250,
+      "ordinary_correct": 4565,
+      "ordinary_n": 4730,
+      "ordinary_acc": 0.9651162790697675,
+      "empirical_whole": 0.8811428571428571,
+      "expected_whole": 0.8805291005291005,
+      "nll": 0.31277725100517273,
+      "ece15_empirical": 0.00783557969473657,
+      "ece15_uniform_expected": 0.008319882033520907
+    },
+    "2": {
+      "n": 5250,
+      "ordinary_correct": 4589,
+      "ordinary_n": 4730,
+      "ordinary_acc": 0.9701902748414376,
+      "empirical_whole": 0.8841904761904762,
+      "expected_whole": 0.885100529100529,
+      "nll": 0.30654558539390564,
+      "ece15_empirical": 0.006602794073876881,
+      "ece15_uniform_expected": 0.005954676926451385
+    },
+    "3": {
+      "n": 5250,
+      "ordinary_correct": 4580,
+      "ordinary_n": 4730,
+      "ordinary_acc": 0.9682875264270613,
+      "empirical_whole": 0.8834285714285715,
+      "expected_whole": 0.8833862433862433,
+      "nll": 0.3082561492919922,
+      "ece15_empirical": 0.006446925039802279,
+      "ece15_uniform_expected": 0.006404596997474235
+    }
+  },
+  "raw": {
+    "n": 21000,
+    "ordinary_correct": 18330,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.968816067653277,
+    "empirical_whole": 0.8841904761904762,
+    "expected_whole": 0.8838624338624338,
+    "nll": 0.30725130438804626,
+    "ece15_empirical": 0.005618071533029988,
+    "ece15_uniform_expected": 0.0053676809101271886
+  },
+  "expected_whole_at_10pct": 0.8830455719990604,
+  "ordinary_fit_accuracy": 0.9798097251585624,
+  "ordinary_gap_pp": 1.099365750528536,
+  "trainable_parameters": [
+    169293,
+    169293,
+    169293,
+    169293
+  ],
+  "crossfit_temperature": [
+    1.22,
+    1.1949999999999998,
+    1.205,
+    1.205
+  ],
+  "calibrated": {
+    "n": 21000,
+    "ordinary_correct": 18330,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.968816067653277,
+    "empirical_whole": 0.8841904761904762,
+    "expected_whole": 0.8838624338624338,
+    "nll": 0.30388781428337097,
+    "ece15_empirical": 0.0018696545114119847,
+    "ece15_uniform_expected": 0.0015416121833696562
+  },
+  "scalar_calibrated": {
+    "n": 21000,
+    "ordinary_correct": 18330,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.968816067653277,
+    "empirical_whole": 0.8841904761904762,
+    "expected_whole": 0.8838624338624338,
+    "nll": 0.3050194978713989,
+    "ece15_empirical": 0.0034045124334238825,
+    "ece15_uniform_expected": 0.003170697694772451
+  },
+  "crossfit_rank_profile": [
+    [
+      -0.13391995887341024,
+      -0.0957940024990683,
+      -0.2572267946250976
+    ],
+    [
+      -0.11986812005476168,
+      -0.08017341139314214,
+      -0.22892670881621185
+    ],
+    [
+      -0.13156606772463605,
+      -0.12040790781635845,
+      -0.13173043928929362
+    ],
+    [
+      -0.13065665943369284,
+      -0.1203662893143822,
+      -0.1558529715170037
+    ]
+  ],
+  "gates": {
+    "complete_oof": true,
+    "ordinary_accuracy": true,
+    "expected_whole": true,
+    "raw_ece": false,
+    "ordinary_gap": true,
+    "parameters": true,
+    "calibrated_nll": true,
+    "calibrated_ece": true,
+    "fold0_cross_path": false,
+    "latency_at_both_sizes": true,
+    "matching_replay_and_timing": true
+  },
+  "eligible_to_lock": false
+}

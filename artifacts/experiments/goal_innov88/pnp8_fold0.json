@@ -1,0 +1,17 @@
+{
+  "trainable_parameters": 138853,
+  "fold": 0,
+  "warm_teacher_acc": 0.4916046758767269,
+  "pnp_teacher_acc": 0.8758767268862911,
+  "hio40_teacher_acc": 0.869500531349628,
+  "exact_teacher_acc": 0.9642933049946865,
+  "warm_orbit_cosine": 0.8005010485649109,
+  "pnp_orbit_cosine": 0.9196125864982605,
+  "hio40_orbit_cosine": 0.9443524479866028,
+  "held_ordinary_acc": 0.9088794926004228,
+  "held_expected_whole": 0.8298624338624337,
+  "held_nll": 0.47505998611450195,
+  "fit_ordinary_acc": 0.9155038759689923,
+  "fit_expected_whole": 0.8358306878306879,
+  "fit_nll": 0.44863733649253845
+}

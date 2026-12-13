@@ -1,0 +1,33 @@
+{
+  "all_observed": {
+    "folds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ordinary_n": 18920,
+    "ordinary_correct": 18333,
+    "ordinary_accuracy": 0.9689746300211417,
+    "expected_whole_at_10pct": 0.8831882781301387,
+    "group_bootstrap_95pct_expected_accuracy": [
+      0.8809525487432465,
+      0.8853764388066715
+    ]
+  },
+  "excluding_discovery_fold": {
+    "folds": [
+      1,
+      2,
+      3
+    ],
+    "ordinary_n": 14190,
+    "ordinary_correct": 13738,
+    "ordinary_accuracy": 0.9681465821000704,
+    "expected_whole_at_10pct": 0.8824430350011745,
+    "group_bootstrap_95pct_expected_accuracy": [
+      0.8798426121681936,
+      0.8850434578341555
+    ]
+  }
+}

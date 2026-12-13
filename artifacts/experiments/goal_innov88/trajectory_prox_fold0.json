@@ -1,0 +1,18 @@
+{
+  "prox_parameters": 6214,
+  "8": {
+    "source_verified": 4441,
+    "compact_correct": 4493,
+    "verified_cosine": 0.9534581303596497
+  },
+  "16": {
+    "source_verified": 4508,
+    "compact_correct": 4549,
+    "verified_cosine": 0.9805973172187805
+  },
+  "32": {
+    "source_verified": 4526,
+    "compact_correct": 4557,
+    "verified_cosine": 0.9939045310020447
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ordinary": 18920,
+  "groups": 18920,
+  "gain": 71,
+  "loss": 37,
+  "paired_delta_pp": 0.17970401691331925,
+  "mcnemar_exact_p": 0.0013816410213383493,
+  "group_bootstrap_draws": 10000,
+  "group_bootstrap_95pct_pp": [
+    0.07399577167019028,
+    0.29069767441860467
+  ]
+}

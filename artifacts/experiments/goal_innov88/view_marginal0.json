@@ -1,0 +1,19 @@
+{
+  "center": 4559,
+  "up": 4545,
+  "down": 4549,
+  "left": 4552,
+  "right": 4546,
+  "thin": 4557,
+  "thick": 4560,
+  "deskew": 4552,
+  "deskew_half": 4553,
+  "narrow": 4557,
+  "wide": 4548,
+  "turn_left": 4552,
+  "turn_right": 4554,
+  "shifts": 4557,
+  "ink": 4564,
+  "geometric": 4560,
+  "all": 4556
+}
