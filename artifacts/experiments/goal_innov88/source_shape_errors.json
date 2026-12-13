@@ -1,0 +1,32 @@
+{
+  "all_ordinary": {
+    "count": 18920,
+    "errors": 630,
+    "pair_swaps": 222,
+    "mean_error_confidence": 0.5132664442062378
+  },
+  "verified_slender_ratio_below_0.20": {
+    "count": 47,
+    "errors": 40,
+    "pair_swaps": 2,
+    "mean_error_confidence": 0.25658780336380005
+  },
+  "verified_ratio_at_least_0.20": {
+    "count": 18755,
+    "errors": 585,
+    "pair_swaps": 219,
+    "mean_error_confidence": 0.5321085453033447
+  },
+  "verified_f_or_k": {
+    "count": 4172,
+    "errors": 322,
+    "pair_swaps": 221,
+    "mean_error_confidence": 0.6433666348457336
+  },
+  "unverified": {
+    "count": 118,
+    "errors": 5,
+    "pair_swaps": 1,
+    "mean_error_confidence": 0.3621705174446106
+  }
+}

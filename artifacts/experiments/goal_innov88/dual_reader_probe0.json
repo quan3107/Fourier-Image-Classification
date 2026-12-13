@@ -1,0 +1,42 @@
+{
+  "primary_small": {
+    "ordinary_correct": 4571,
+    "routed_n": 873,
+    "ordinary_nll": 0.10889696659454128
+  },
+  "primary_original": {
+    "ordinary_correct": 4579,
+    "routed_n": 748,
+    "ordinary_nll": 0.10682915870785767
+  },
+  "dictionary_reader_small": {
+    "ordinary_correct": 4569,
+    "routed_n": 873,
+    "ordinary_nll": 0.10475602204980829
+  },
+  "dictionary_reader_original": {
+    "ordinary_correct": 4575,
+    "routed_n": 748,
+    "ordinary_nll": 0.10263984961225169
+  },
+  "oriented_small": {
+    "ordinary_correct": 4566,
+    "routed_n": 873,
+    "ordinary_nll": 0.10763092195496403
+  },
+  "oriented_original": {
+    "ordinary_correct": 4576,
+    "routed_n": 748,
+    "ordinary_nll": 0.10586392696250801
+  },
+  "oriented_plain_small": {
+    "ordinary_correct": 4568,
+    "routed_n": 873,
+    "ordinary_nll": 0.10740725713173883
+  },
+  "oriented_plain_original": {
+    "ordinary_correct": 4577,
+    "routed_n": 748,
+    "ordinary_nll": 0.1052863636904059
+  }
+}

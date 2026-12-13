@@ -1,0 +1,54 @@
+{
+  "seed_pairs": {
+    "42": {
+      "ordinary": {
+        "fixed": 3,
+        "lost": 3,
+        "mcnemar_p": 1.0
+      },
+      "overall": {
+        "fixed": 4,
+        "lost": 6,
+        "mcnemar_p": 0.75390625
+      }
+    },
+    "17": {
+      "ordinary": {
+        "fixed": 7,
+        "lost": 4,
+        "mcnemar_p": 0.548828125
+      },
+      "overall": {
+        "fixed": 10,
+        "lost": 8,
+        "mcnemar_p": 0.8145294189453125
+      }
+    },
+    "29": {
+      "ordinary": {
+        "fixed": 4,
+        "lost": 3,
+        "mcnemar_p": 1.0
+      },
+      "overall": {
+        "fixed": 5,
+        "lost": 6,
+        "mcnemar_p": 1.0
+      }
+    }
+  },
+  "ordinary": {
+    "delta_pp": 0.0328893274132544,
+    "ci95_pp": [
+      -0.04933399111988159,
+      0.11511264594639038
+    ]
+  },
+  "overall": {
+    "delta_pp": -0.007407407407407401,
+    "ci95_pp": [
+      -0.0962962962962963,
+      0.08148148148148149
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "seed": 29,
+  "metrics": {
+    "source_teacher": {
+      "whole_correct": 3980,
+      "ordinary_errors": 126,
+      "streak_correct": 52,
+      "whole_raw_nll": 0.31223906582857835,
+      "ordinary_raw_nll": 0.10489264165531006
+    },
+    "polar_teacher": {
+      "whole_correct": 3952,
+      "ordinary_errors": 152,
+      "streak_correct": 50,
+      "whole_raw_nll": 0.3346473192500531,
+      "ordinary_raw_nll": 0.12925332981698284
+    },
+    "cart_teacher": {
+      "whole_correct": 3932,
+      "ordinary_errors": 164,
+      "streak_correct": 42,
+      "whole_raw_nll": 0.3502983298262593,
+      "ordinary_raw_nll": 0.14696761604322514
+    },
+    "ensemble": {
+      "whole_correct": 3975,
+      "ordinary_errors": 129,
+      "streak_correct": 50,
+      "whole_raw_nll": 0.3109585955550384,
+      "ordinary_raw_nll": 0.10333881732964861
+    }
+  },
+  "ensemble_paired": {
+    "regional_morph_guided": {
+      "whole": {
+        "difference_pp": 0.46666666666666673,
+        "ci95_pp": [
+          -0.08888888888888889,
+          1.0444444444444445
+        ],
+        "gained": 92,
+        "lost": 71,
+        "mcnemar_p": 0.11695440246353744
+      },
+      "ordinary": {
+        "difference_pp": 0.7153428712382831,
+        "ci95_pp": [
+          0.3206709422792304,
+          1.1346817957572768
+        ],
+        "gained": 51,
+        "lost": 22,
+        "mcnemar_p": 0.0009142745821630902
+      }
+    },
+    "source_teacher": {
+      "whole": {
+        "difference_pp": -0.1111111111111111,
+        "ci95_pp": [
+          -0.6222222222222222,
+          0.37777777777777777
+        ],
+        "gained": 60,
+        "lost": 65,
+        "mcnemar_p": 0.7206725161126956
+      },
+      "ordinary": {
+        "difference_pp": -0.0740009866798224,
+        "ci95_pp": [
+          -0.4440059200789344,
+          0.2960039467192896
+        ],
+        "gained": 30,
+        "lost": 33,
+        "mcnemar_p": 0.8013064925040663
+      }
+    }
+  },
+  "ordinary_pair_errors": {
+    "source_teacher": {
+      "fk": 34,
+      "fg": 6,
+      "ce": 1
+    },
+    "polar_teacher": {
+      "fk": 45,
+      "fg": 10,
+      "ce": 6
+    },
+    "cart_teacher": {
+      "fk": 46,
+      "fg": 11,
+      "ce": 8
+    },
+    "ensemble": {
+      "fk": 39,
+      "fg": 6,
+      "ce": 6
+    }
+  },
+  "ordinary_correct_by_number_of_teachers": [
+    77,
+    60,
+    91,
+    3826
+  ]
+}

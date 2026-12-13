@@ -1,0 +1,120 @@
+{
+  "n": 828,
+  "training_only": true,
+  "optimizer_steps": 0,
+  "results": {
+    "0+16": {
+      "source_correct": 487,
+      "mixed_correct": 476,
+      "median_similarity": 0.9645991325378418,
+      "mixed_nll": 1.083983302116394,
+      "paired_vs_native16": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gained": 0,
+        "lost": 0,
+        "mcnemar_p": 1.0
+      }
+    },
+    "0+8": {
+      "source_correct": 307,
+      "mixed_correct": 370,
+      "median_similarity": 0.8942479491233826,
+      "mixed_nll": 1.403806209564209,
+      "paired_vs_native16": {
+        "difference_pp": -12.80193236714976,
+        "ci95_pp": [
+          -15.942028985507246,
+          -9.66183574879227
+        ],
+        "gained": 40,
+        "lost": 146,
+        "mcnemar_p": 2.2311625696796058e-15
+      }
+    },
+    "0+21": {
+      "source_correct": 550,
+      "mixed_correct": 523,
+      "median_similarity": 0.9757047891616821,
+      "mixed_nll": 0.9852254390716553,
+      "paired_vs_native16": {
+        "difference_pp": 5.676328502415459,
+        "ci95_pp": [
+          3.3816425120772946,
+          7.971014492753623
+        ],
+        "gained": 71,
+        "lost": 24,
+        "mcnemar_p": 1.4640982465812788e-06
+      }
+    },
+    "0+40": {
+      "source_correct": 620,
+      "mixed_correct": 576,
+      "median_similarity": 0.9970297813415527,
+      "mixed_nll": 0.8544606566429138,
+      "paired_vs_native16": {
+        "difference_pp": 12.077294685990339,
+        "ci95_pp": [
+          9.541062801932368,
+          14.734299516908212
+        ],
+        "gained": 116,
+        "lost": 16,
+        "mcnemar_p": 6.691287683282994e-20
+      }
+    },
+    "12+4": {
+      "source_correct": 382,
+      "mixed_correct": 405,
+      "median_similarity": 0.9318090677261353,
+      "mixed_nll": 1.2661638259887695,
+      "paired_vs_native16": {
+        "difference_pp": -8.57487922705314,
+        "ci95_pp": [
+          -12.077294685990339,
+          -5.072463768115942
+        ],
+        "gained": 76,
+        "lost": 147,
+        "mcnemar_p": 2.2936591693350754e-06
+      }
+    },
+    "24+8": {
+      "source_correct": 454,
+      "mixed_correct": 457,
+      "median_similarity": 0.9491097927093506,
+      "mixed_nll": 1.1731550693511963,
+      "paired_vs_native16": {
+        "difference_pp": -2.2946859903381642,
+        "ci95_pp": [
+          -5.676328502415459,
+          1.0869565217391304
+        ],
+        "gained": 90,
+        "lost": 109,
+        "mcnemar_p": 0.2018426032987927
+      }
+    },
+    "24+16": {
+      "source_correct": 562,
+      "mixed_correct": 537,
+      "median_similarity": 0.9762434959411621,
+      "mixed_nll": 0.9484368562698364,
+      "paired_vs_native16": {
+        "difference_pp": 7.367149758454106,
+        "ci95_pp": [
+          4.2270531400966185,
+          10.507246376811594
+        ],
+        "gained": 119,
+        "lost": 58,
+        "mcnemar_p": 5.2949142447499845e-06
+      }
+    }
+  },
+  "limitation": "The spatial teacher saw these training rows. Polar predictions were out of fold."
+}

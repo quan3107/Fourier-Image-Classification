@@ -1,0 +1,72 @@
+[
+  {
+    "tag": "elastic_source_fold29",
+    "seconds": 107.38427785599924,
+    "pid": 377893,
+    "float_policy": "float32",
+    "receipt_sha256": "55b411a87e4ed4d577ee74db20e45a95e1362a6711df0d741ce0e59c76854b7d"
+  },
+  {
+    "tag": "stroke_teacher_fold29",
+    "seconds": 286.05522873599693,
+    "pid": 377893,
+    "float_policy": "float32",
+    "receipt_sha256": "cf58b86d1f4b26250387fc04d95754e0b79da2c78b124efb29d82417e8df311c"
+  },
+  {
+    "tag": "pnp8_fold29",
+    "seconds": 130.23079883500031,
+    "pid": 377893,
+    "float_policy": "float32",
+    "receipt_sha256": "eaaf5bad1d24f8d65cbf079078d53ba3c52a91c36fe94d963e7f3040ab1623bb"
+  },
+  {
+    "tag": "source_stage_fold29",
+    "seconds": 477.6761540630032,
+    "pid": 377893,
+    "float_policy": "float32",
+    "receipt_sha256": "ad78099ec6a22603a7c593baa9909779234c9c44e812258b8b32ad4e21d2c5f5"
+  },
+  {
+    "tag": "periodic_polar_fold29",
+    "seconds": 379.90656312799547,
+    "pid": 377893,
+    "float_policy": "float32",
+    "receipt_sha256": "d5fd2056e58ea932f9c0f44e65c70ef0e35bfe58e4101ffd5ba9edd33a60435a"
+  },
+  {
+    "tag": "prototype_warm29",
+    "seconds": 50.00611400500202,
+    "pid": 377893,
+    "float_policy": "float32",
+    "receipt_sha256": "d4842d5f55bcd88c66c1b129887675929dafd9b118462e933f235769328b747f"
+  },
+  {
+    "tag": "measured_support_fold29",
+    "seconds": 29.366986034001457,
+    "pid": 377893,
+    "float_policy": "float32",
+    "receipt_sha256": "7c70bfd0a0332bca0a49115343745305c169efd00c105181bad5fc4d90201b3f"
+  },
+  {
+    "tag": "ink_evidence_fold29",
+    "seconds": 6.822304764995351,
+    "pid": 377893,
+    "float_policy": "float32",
+    "receipt_sha256": "00e08f98ab02bf0a1fda80dd7f0c63b83ccc986d771a2000b0c5d3051865e1c9"
+  },
+  {
+    "tag": "uniform_teacher_fold29",
+    "seconds": 161.1711679209984,
+    "pid": 377893,
+    "float_policy": "float32",
+    "receipt_sha256": "41eda9437a70a83d1b1a9e1d09be94f41604045847c44f32da585c1cd70276bd"
+  },
+  {
+    "tag": "sensor128_fold29",
+    "seconds": 79.50030839499959,
+    "pid": 377893,
+    "float_policy": "float32",
+    "receipt_sha256": "e6bd25c5dcf7a37e45540729c3a1293fa722b2ddfa99ee9bb198ac3dc45a23ec"
+  }
+]

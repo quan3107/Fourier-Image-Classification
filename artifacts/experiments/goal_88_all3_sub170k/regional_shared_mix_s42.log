@@ -1,0 +1,19 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796102598.946945   48908 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796102599.016579   48908 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796102601.321362   48908 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+NVIDIA L4
+W0000 00:00:1796102604.125321   48908 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1796102604.126935   48908 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1796102617.149600   48967 cuda_dnn.cc:461] Loaded cuDNN version 92800
+regional_exact 10 0.5103719830513
+regional_exact 20 0.4810059070587158
+regional_exact 30 0.44766271114349365
+regional_exact 40 0.43443846702575684
+regional_exact 50 0.41889041662216187
+regional_exact 60 0.4042428135871887
+regional_exact 70 0.3993394374847412
+regional_exact 80 0.3967989683151245
+regional_shared_mix_s42 3945 158

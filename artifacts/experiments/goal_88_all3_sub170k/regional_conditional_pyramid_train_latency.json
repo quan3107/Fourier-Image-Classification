@@ -1,0 +1,30 @@
+{
+  "membership": "train",
+  "n": 1024,
+  "latency": {
+    "candidate": {
+      "device": "NVIDIA L4",
+      "batch_size": 128,
+      "interleaved_blocks": 3,
+      "iters_per_block": 15,
+      "end_to_end_decode": true,
+      "n1_median_ms": 1.4259,
+      "n1_iqr_ms": 0.0703,
+      "n1024_median_ms": 28.122,
+      "n1024_iqr_ms": 0.447,
+      "throughput_imgs_per_sec": 36412.3
+    },
+    "archived": {
+      "device": "NVIDIA L4",
+      "batch_size": 128,
+      "interleaved_blocks": 3,
+      "iters_per_block": 15,
+      "end_to_end_decode": true,
+      "n1_median_ms": 1.7178,
+      "n1_iqr_ms": 0.0618,
+      "n1024_median_ms": 25.455,
+      "n1024_iqr_ms": 0.254,
+      "throughput_imgs_per_sec": 40227.3
+    }
+  }
+}

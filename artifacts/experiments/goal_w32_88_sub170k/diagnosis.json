@@ -1,0 +1,50 @@
+{
+  "ordinary_misses_in_0_to_3_seeds": [
+    3838,
+    56,
+    40,
+    120
+  ],
+  "all_three_wrong": 120,
+  "same_wrong_label": 72,
+  "true_label_second_in_mean_probability": 57,
+  "median_true_probability": 0.10147720422143128,
+  "unanimous_wrong_label_pairs": {
+    "fk": 27,
+    "fg": 9,
+    "ce": 4,
+    "bh": 4,
+    "ch": 3,
+    "bg": 3,
+    "dk": 3,
+    "be": 3,
+    "dg": 2,
+    "af": 2,
+    "ef": 2,
+    "gh": 2,
+    "fh": 1,
+    "cf": 1,
+    "ae": 1,
+    "hk": 1,
+    "ad": 1,
+    "ck": 1,
+    "bd": 1,
+    "dh": 1
+  },
+  "seed42_cartesian_and_polar": {
+    "native_correct_polar_wrong": 40,
+    "polar_correct_native_wrong": 50,
+    "blend_correct_polar_wrong": 27,
+    "polar_correct_blend_wrong": 23,
+    "blend_correct_on_all_three_wrong": 8,
+    "blend_all_correct": 3956,
+    "native_power_plus_polar_live_all_correct": 3964,
+    "native_power_plus_polar_live_ordinary_errors": 150
+  },
+  "native_seed42_correct_on_all_three_wrong": 17,
+  "attention_refined_correct_on_all_three_wrong": [
+    17,
+    7,
+    11
+  ]
+}

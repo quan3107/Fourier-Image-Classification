@@ -1,0 +1,32 @@
+{
+  "field": {
+    "ordinary_correct": 4613,
+    "nll": 0.0855099158704442,
+    "pair_direction": 931
+  },
+  "field_mean": {
+    "ordinary_correct": 4618,
+    "nll": 0.08484912735363864,
+    "pair_direction": 919
+  },
+  "patch": {
+    "ordinary_correct": 4611,
+    "nll": 0.08532652594469096,
+    "pair_direction": 939
+  },
+  "patch_mean": {
+    "ordinary_correct": 4617,
+    "nll": 0.08458890552354863,
+    "pair_direction": 941
+  },
+  "both": {
+    "ordinary_correct": 4612,
+    "nll": 0.08679236522989241,
+    "pair_direction": 936
+  },
+  "both_mean": {
+    "ordinary_correct": 4619,
+    "nll": 0.08509106660621607,
+    "pair_direction": 939
+  }
+}

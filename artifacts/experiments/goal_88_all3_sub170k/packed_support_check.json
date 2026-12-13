@@ -1,0 +1,18 @@
+{
+  "fft": {
+    "routed": 21,
+    "size": 29,
+    "easy_score_changes": 0,
+    "blocked_notebook_reload_mismatches": 0,
+    "max_routed_logit_difference": 0.003998011350631714,
+    "routed_label_changes": 0
+  },
+  "matrix": {
+    "routed": 21,
+    "size": 29,
+    "easy_score_changes": 0,
+    "blocked_notebook_reload_mismatches": 0,
+    "max_routed_logit_difference": 0.004377320408821106,
+    "routed_label_changes": 0
+  }
+}

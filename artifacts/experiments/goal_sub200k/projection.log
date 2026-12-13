@@ -1,0 +1,7 @@
+START rank40_project_s42
+DONE rank40_project_s42 {'n': 4054, 'correct': 3870, 'errors': 184, 'acc': 0.9546127281697089, 'raw_nll': 0.26448961543174526, 'cal_nll': 0.18803186539731032}
+START rank40_project_s17
+DONE rank40_project_s17 {'n': 4054, 'correct': 3854, 'errors': 200, 'acc': 0.9506660088801184, 'raw_nll': 0.27059387092099163, 'cal_nll': 0.19668533217643117}
+START rank40_project_s29
+DONE rank40_project_s29 {'n': 4054, 'correct': 3875, 'errors': 179, 'acc': 0.9558460779477059, 'raw_nll': 0.2684904876865963, 'cal_nll': 0.19653577393549523}
+PROJECTION SEARCH FINISHED

@@ -1,0 +1,56 @@
+{
+  "recipe": "archived source and polar, augmented source, canonical stroke, phase closure at unit weight; tangent at quarter weight; fixed unit-weight metric-neighbor probability added following Fold 0 screen; add half the fold-exclusive exact-source gray-transition log odds to the f/k odds, preserving their combined probability",
+  "raw": {
+    "n": 21000,
+    "ordinary_correct": 18369,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.970877378435518,
+    "empirical_whole": 0.8860476190476191,
+    "expected_whole": 0.8857195767195767,
+    "nll": 0.3021976053714752,
+    "ece15_empirical": 0.009412367055813472,
+    "ece15_uniform_expected": 0.00908432489176276
+  },
+  "crossfit_temperature": [
+    0.9049999999999999,
+    0.8999999999999999,
+    0.8999999999999999,
+    0.8899999999999999
+  ],
+  "crossfit_calibrated": {
+    "n": 21000,
+    "ordinary_correct": 18369,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.970877378435518,
+    "empirical_whole": 0.8860476190476191,
+    "expected_whole": 0.8857195767195767,
+    "nll": 0.30114272236824036,
+    "ece15_empirical": 0.005722387851703734,
+    "ece15_uniform_expected": 0.005394345687653022
+  },
+  "calibration_scope": "scalar fit on ordinary OOF predictions of the other three training folds",
+  "ordinary_correct_by_fold": [
+    4599,
+    4581,
+    4605,
+    4584
+  ],
+  "expected_whole_at_ten_percent": 0.8849007517030774,
+  "conditional_group_bootstrap_95pct_expected_at_ten_percent": [
+    0.882760159736904,
+    0.8870413436692507
+  ],
+  "versus_archived_pair": {
+    "gained": 164,
+    "lost": 51,
+    "delta_pp": 0.5972515856236786,
+    "group_bootstrap_95pct_pp": [
+      0.4492600422832981,
+      0.7505285412262156
+    ],
+    "mcnemar_exact_p": 4.97721111157126e-15,
+    "improved_duplicate_groups": 164,
+    "worsened_duplicate_groups": 51,
+    "paired_group_sign_p": 4.97721111157126e-15
+  }
+}

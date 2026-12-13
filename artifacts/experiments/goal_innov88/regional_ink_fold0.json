@@ -1,0 +1,17 @@
+{
+  "prior": {
+    "texture_pair_correct": 896,
+    "correct": 4599,
+    "ordinary_nll": 0.0920570184922409
+  },
+  "regional": {
+    "texture_pair_correct": 973,
+    "correct": 4599,
+    "ordinary_nll": 0.09546902733484074
+  },
+  "equal_odds": {
+    "texture_pair_correct": 976,
+    "correct": 4599,
+    "ordinary_nll": 0.09304130380003017
+  }
+}

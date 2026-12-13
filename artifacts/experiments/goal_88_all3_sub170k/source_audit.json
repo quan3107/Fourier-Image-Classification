@@ -1,0 +1,45 @@
+{
+  "count": 18920,
+  "within_roundoff": 17953,
+  "pixel_tolerance": 1e-07,
+  "repeated_groups": [],
+  "conflicting_groups": [],
+  "per_class": {
+    "a": {
+      "n": 2097,
+      "within_roundoff": 1996
+    },
+    "b": {
+      "n": 2141,
+      "within_roundoff": 1993
+    },
+    "c": {
+      "n": 2166,
+      "within_roundoff": 2061
+    },
+    "d": {
+      "n": 2074,
+      "within_roundoff": 1956
+    },
+    "e": {
+      "n": 1937,
+      "within_roundoff": 1862
+    },
+    "f": {
+      "n": 2080,
+      "within_roundoff": 1979
+    },
+    "g": {
+      "n": 2236,
+      "within_roundoff": 2118
+    },
+    "h": {
+      "n": 2081,
+      "within_roundoff": 1945
+    },
+    "k": {
+      "n": 2108,
+      "within_roundoff": 2043
+    }
+  }
+}

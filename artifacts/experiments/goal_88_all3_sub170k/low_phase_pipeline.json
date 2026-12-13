@@ -1,0 +1,9 @@
+{
+  "shift_max_error": 4.464760422706604e-06,
+  "halfturn_loss_max": 1.4901161193847656e-07,
+  "free_phases": 82,
+  "optimizer_steps": 0,
+  "synthetic_loss": 2.3927106857299805,
+  "fresh_reload_mismatches": 0,
+  "n_synthetic": 12
+}

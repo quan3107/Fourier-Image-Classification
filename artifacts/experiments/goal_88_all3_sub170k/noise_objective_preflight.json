@@ -1,0 +1,10 @@
+{
+  "loss": 3.384350538253784,
+  "finite_gradients": true,
+  "optimizer_steps": 0,
+  "notebook_seeds": [
+    42,
+    17,
+    29
+  ]
+}

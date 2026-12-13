@@ -1,0 +1,64 @@
+{
+  "seed": 42,
+  "gpu": "NVIDIA L4",
+  "python": "3.13.16",
+  "keras": "3.13.2",
+  "tensorflow": "2.21.0",
+  "precision": "float32",
+  "deterministic_ops": true,
+  "c1": 32,
+  "params": 156169,
+  "candidate": {
+    "overall": {
+      "n": 4500,
+      "correct": 3933,
+      "errors": 567,
+      "acc": 0.874,
+      "raw_nll": 0.34447206645908446,
+      "cal_nll": 0.3308835949585172
+    },
+    "ordinary": {
+      "n": 4054,
+      "correct": 3886,
+      "errors": 168,
+      "acc": 0.9585594474592994,
+      "raw_nll": 0.14044137235723736,
+      "cal_nll": 0.1252639992296483
+    },
+    "streak": {
+      "n": 446,
+      "correct": 47,
+      "errors": 399,
+      "acc": 0.10538116591928251,
+      "raw_nll": 2.1990470303355147,
+      "cal_nll": 2.1999011758662186
+    },
+    "transition": {
+      "n": 118,
+      "correct": 93,
+      "errors": 25,
+      "acc": 0.788135593220339,
+      "raw_nll": 0.5447442879947649,
+      "cal_nll": 0.5416008264020405
+    },
+    "mean_cal_temp": 0.7448439458292588,
+    "per_class_recall": {
+      "a": 0.8837675350701403,
+      "b": 0.8690476190476191,
+      "c": 0.8643410852713178,
+      "d": 0.8830645161290323,
+      "e": 0.8695652173913043,
+      "f": 0.902,
+      "g": 0.8666666666666667,
+      "h": 0.8927125506072875,
+      "k": 0.8359683794466403
+    }
+  },
+  "train_ordinary_accuracy": 0.9834920634920635,
+  "reload_mismatches": 0,
+  "path_mismatches": 0,
+  "tensorfloat32_enabled": true,
+  "gap_pp": 2.4932616032764088,
+  "train_seconds": 560.196079453,
+  "reload_seconds": 6.898675739000282
+}

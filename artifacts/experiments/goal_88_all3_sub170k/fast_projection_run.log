@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/content/work/goal_88_all3_sub170k/fast_projection_run.py", line 53, in <module>
+    main()
+    ~~~~^^
+  File "/content/work/goal_88_all3_sub170k/fast_projection_run.py", line 38, in main
+    verify(base,tag)
+    ~~~~~~^^^^^^^^^^
+  File "/content/work/goal_88_all3_sub170k/finalists.py", line 56, in verify
+    subprocess.run([sys.executable,"-u",*map(str,args)],cwd=directory,stdout=log,stderr=subprocess.STDOUT,check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '-u', '/content/work/goal_88_all3_sub170k/verify_final.py', 'measure', 'regional_conditional_trimmed_half_turn', '42']' returned non-zero exit status 1.

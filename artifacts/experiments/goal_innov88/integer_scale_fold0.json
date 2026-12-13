@@ -1,0 +1,32 @@
+{
+  "32": {
+    "certified_fit": 3866,
+    "certified_verified": 3854,
+    "correct_dc_on_certified_verified": 3853,
+    "verified_exact": 18,
+    "verified_cosine": 0.9898416996002197,
+    "compact_correct": 4556,
+    "teacher_verified": 4515,
+    "texture_pair_correct": 578
+  },
+  "64": {
+    "certified_fit": 3866,
+    "certified_verified": 3854,
+    "correct_dc_on_certified_verified": 3853,
+    "verified_exact": 1032,
+    "verified_cosine": 0.9965400099754333,
+    "compact_correct": 4567,
+    "teacher_verified": 4523,
+    "texture_pair_correct": 774
+  },
+  "128": {
+    "certified_fit": 3866,
+    "certified_verified": 3854,
+    "correct_dc_on_certified_verified": 3853,
+    "verified_exact": 3421,
+    "verified_cosine": 0.9979327321052551,
+    "compact_correct": 4567,
+    "teacher_verified": 4532,
+    "texture_pair_correct": 844
+  }
+}

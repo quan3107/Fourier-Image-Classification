@@ -1,0 +1,7 @@
+{
+  "corruption128_s29_validation_metrics.json": "8a0373bb3e9838b7294f647c28df7ca319466dbed19ccdea39c2b85756682b87",
+  "corruption128_s29_validation_predictions.npz": "37a25edcc55d5d6918752ba717e3545904d51e2b9bc7307b2a83acae6e531778",
+  "corruption128_s29_timing.json": "e3b015b0f51d6e0b72ccb042e2a021212b7c52bb4d671274d83118ad9a0185a0",
+  "corruption128_s29_quiet.json": "4ca8c5105a2a1f9e6db5b3f272450f3e9b1466b921e90b17bfd3c5e8893b6df0",
+  "corruption128_s29_fresh_validation_full.json": "9a2cad5eac86a3c6c0416e4aa587a52c7b540b9bcc4748a18b0262005fc7fdfd"
+}

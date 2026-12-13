@@ -1,0 +1,12 @@
+{
+  "training_images": 1024,
+  "synthetic_images": 5,
+  "max_logit_error": 6.8247318267822266e-06,
+  "coarse_label_changes": 0,
+  "route_changes": 0,
+  "routed": 28,
+  "reload_examples": 18,
+  "fresh_reload_mismatches": 0,
+  "parameters": 168630,
+  "optimizer_updates": 0
+}

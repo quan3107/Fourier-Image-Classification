@@ -1,0 +1,72 @@
+{
+  "training_only": true,
+  "optimizer_updates": 0,
+  "views": 13,
+  "seed": 42,
+  "all": {
+    "rows": 18920,
+    "original": 441,
+    "any_view": 3436,
+    "total_admissions": 11668,
+    "never_admitted": 15484
+  },
+  "out_of_fold_uncertain": {
+    "rows": 881,
+    "original": 302,
+    "any_view": 821,
+    "total_admissions": 5176,
+    "never_admitted": 60
+  },
+  "out_of_fold_confident": {
+    "rows": 18039,
+    "original": 139,
+    "any_view": 2615,
+    "total_admissions": 6492,
+    "never_admitted": 15424
+  },
+  "uncertain_source_only": {
+    "rows": 201,
+    "original": 28,
+    "any_view": 190,
+    "total_admissions": 928,
+    "never_admitted": 11
+  },
+  "uncertain_polar_only": {
+    "rows": 74,
+    "original": 25,
+    "any_view": 74,
+    "total_admissions": 432,
+    "never_admitted": 0
+  },
+  "uncertain_by_fold": [
+    {
+      "rows": 217,
+      "original": 66,
+      "any_view": 202,
+      "total_admissions": 1258,
+      "never_admitted": 15
+    },
+    {
+      "rows": 229,
+      "original": 79,
+      "any_view": 211,
+      "total_admissions": 1277,
+      "never_admitted": 18
+    },
+    {
+      "rows": 219,
+      "original": 78,
+      "any_view": 205,
+      "total_admissions": 1292,
+      "never_admitted": 14
+    },
+    {
+      "rows": 216,
+      "original": 79,
+      "any_view": 203,
+      "total_admissions": 1349,
+      "never_admitted": 13
+    }
+  ],
+  "limitation": "The frozen regional router trained on the input rows. The comparison polar and source teachers predicted out of fold."
+}

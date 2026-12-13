@@ -1,0 +1,20 @@
+{
+  "n": 32,
+  "train_only": true,
+  "optimizer_updates": 0,
+  "parameters": 166434,
+  "expert_parameters": 10265,
+  "max_slope_and_floor_differences": [
+    1.3828277587890625e-05,
+    1.4081597328186035e-06
+  ],
+  "mean_solver_pixel_difference": 0.0012265355326235294,
+  "routing_mismatches": 0,
+  "unchanged_easy_logits": true,
+  "expert_synthetic_loss": 2.196467399597168,
+  "blocked_notebook_reload_mismatches": 0,
+  "expert_source_batches": [
+    128,
+    1
+  ]
+}

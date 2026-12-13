@@ -1,0 +1,118 @@
+{
+  "ordinary_training_rows": 18920,
+  "folds": {
+    "0": {
+      "source_teacher": {
+        "correct": 4552,
+        "n": 4730
+      },
+      "polar_teacher": {
+        "correct": 4520,
+        "n": 4730
+      },
+      "joint": {
+        "unanimous_disagreements": 77,
+        "flagged": 10,
+        "flagged_ids": [
+          715,
+          970,
+          4116,
+          6214,
+          14845,
+          18403,
+          20048,
+          21319,
+          24230,
+          29857
+        ]
+      }
+    },
+    "1": {
+      "source_teacher": {
+        "correct": 4543,
+        "n": 4730
+      },
+      "polar_teacher": {
+        "correct": 4500,
+        "n": 4730
+      },
+      "joint": {
+        "unanimous_disagreements": 80,
+        "flagged": 15,
+        "flagged_ids": [
+          1955,
+          2158,
+          3028,
+          3546,
+          4997,
+          7129,
+          7726,
+          8142,
+          10226,
+          12557,
+          12615,
+          21365,
+          21484,
+          25126,
+          25873
+        ]
+      }
+    },
+    "2": {
+      "source_teacher": {
+        "correct": 4571,
+        "n": 4730
+      },
+      "polar_teacher": {
+        "correct": 4542,
+        "n": 4730
+      },
+      "joint": {
+        "unanimous_disagreements": 66,
+        "flagged": 10,
+        "flagged_ids": [
+          2473,
+          5733,
+          6659,
+          11255,
+          13136,
+          13923,
+          16309,
+          19700,
+          29441,
+          29444
+        ]
+      }
+    },
+    "3": {
+      "source_teacher": {
+        "correct": 4553,
+        "n": 4730
+      },
+      "polar_teacher": {
+        "correct": 4505,
+        "n": 4730
+      },
+      "joint": {
+        "unanimous_disagreements": 84,
+        "flagged": 13,
+        "flagged_ids": [
+          2366,
+          2467,
+          3065,
+          4303,
+          8413,
+          11028,
+          12810,
+          17346,
+          18861,
+          19509,
+          22520,
+          27541,
+          28569
+        ]
+      }
+    }
+  },
+  "joint_rows": 18920
+}

@@ -1,0 +1,125 @@
+{
+  "manifest": "baad48c912822896d0ca2d8c4dc49c41087f2de8ed2e313ecfd5d89eb2c3f2ce",
+  "n": 4500,
+  "screens": {
+    "fast_factor_guided_s42": {
+      "reload_seconds": 3.3849733410024783,
+      "keras": "3.15.1",
+      "tensorflow": "2.21.0",
+      "device": "CPU",
+      "repeat_mismatches": 0,
+      "training_file_blocked": true,
+      "trainable_parameters": 141869,
+      "checkpoint_sha256": "7abdde1f2a0bba70910dd8a8ec8ead2a2079c4b772f675a0caf6893bc099635c",
+      "notebook_sha256": "9fd57ed59338c35705cead8d7150dba134334803e6cb992a9656c3610433efae",
+      "cpu_correct": 3913,
+      "l4_correct": 3913,
+      "cross_device_mismatches": 0,
+      "ordinary_mismatches": 0,
+      "streak_mismatches": 0,
+      "l4_top_two_margins": []
+    },
+    "regional_exact_guided_s42": {
+      "reload_seconds": 3.737000777000503,
+      "keras": "3.15.1",
+      "tensorflow": "2.21.0",
+      "device": "CPU",
+      "repeat_mismatches": 0,
+      "training_file_blocked": true,
+      "trainable_parameters": 156169,
+      "checkpoint_sha256": "7ab9c4339acc3af44b55583bf51eb68906311403fe5de1606d42ee3c65d6c87f",
+      "notebook_sha256": "45a65c9de05598c6324b7bf22e5315c13e577307dd557c3539319c3ff38c98f9",
+      "cpu_correct": 3930,
+      "l4_correct": 3930,
+      "cross_device_mismatches": 1,
+      "ordinary_mismatches": 1,
+      "streak_mismatches": 0,
+      "l4_top_two_margins": [
+        0.0005247890949249268
+      ]
+    },
+    "regional_power_guided_s42": {
+      "reload_seconds": 3.2277203959965846,
+      "keras": "3.15.1",
+      "tensorflow": "2.21.0",
+      "device": "CPU",
+      "repeat_mismatches": 0,
+      "training_file_blocked": true,
+      "trainable_parameters": 156169,
+      "checkpoint_sha256": "e8902557fceab16c3c28db994aaf11c47d628bb3aac20b049d7325f85ace4044",
+      "notebook_sha256": "6ada56640ed29df17c9f62c47b8d66a4cd7edfd7cfeb00a8f07ec01b05026dac",
+      "cpu_correct": 3948,
+      "l4_correct": 3947,
+      "cross_device_mismatches": 4,
+      "ordinary_mismatches": 1,
+      "streak_mismatches": 3,
+      "l4_top_two_margins": [
+        0.0009059607982635498,
+        0.006183624267578125,
+        0.0007044002413749695,
+        8.42660665512085e-05
+      ]
+    },
+    "regional_power_s42": {
+      "reload_seconds": 3.465033685002709,
+      "keras": "3.15.1",
+      "tensorflow": "2.21.0",
+      "device": "CPU",
+      "repeat_mismatches": 0,
+      "training_file_blocked": true,
+      "trainable_parameters": 156169,
+      "checkpoint_sha256": "5a601ec582fab9b6450d20dc34bbaf16f98dc4544aebd42c7ad73f88faafd214",
+      "notebook_sha256": "94b15004daa47a3eb8f026ccffd69e6a2a3639ba70f28c44453d950e96a8d4e9",
+      "cpu_correct": 3936,
+      "l4_correct": 3935,
+      "cross_device_mismatches": 1,
+      "ordinary_mismatches": 0,
+      "streak_mismatches": 1,
+      "l4_top_two_margins": [
+        0.00027611851692199707
+      ]
+    },
+    "unrolled_guided_s42": {
+      "reload_seconds": 6.470220493996749,
+      "keras": "3.15.1",
+      "tensorflow": "2.21.0",
+      "device": "CPU",
+      "repeat_mismatches": 0,
+      "training_file_blocked": true,
+      "trainable_parameters": 132505,
+      "checkpoint_sha256": "0176b7279860d4e9a04505a928140fe07370b2e5d58bb3518a478f5a0dbf4996",
+      "notebook_sha256": "d2ece3cd8c1608a95ec9b83f7589d55ae0f1c3c667b3314c327eb5e78bcbdf5b",
+      "cpu_correct": 3925,
+      "l4_correct": 3925,
+      "cross_device_mismatches": 3,
+      "ordinary_mismatches": 0,
+      "streak_mismatches": 3,
+      "l4_top_two_margins": [
+        6.724148988723755e-06,
+        0.0005298256874084473,
+        1.2375414371490479e-05
+      ]
+    },
+    "unrolled_physical_guided_s42": {
+      "reload_seconds": 6.722442382997542,
+      "keras": "3.15.1",
+      "tensorflow": "2.21.0",
+      "device": "CPU",
+      "repeat_mismatches": 0,
+      "training_file_blocked": true,
+      "trainable_parameters": 132699,
+      "checkpoint_sha256": "98f9649028750e2ee7fb89d39d8bbd7ccbc2f6977afd9af1ca06006df96521d0",
+      "notebook_sha256": "c996f1e48670db17db02234924a9e2c2c215520bca54932c31e493ef4b5b108a",
+      "cpu_correct": 3935,
+      "l4_correct": 3936,
+      "cross_device_mismatches": 3,
+      "ordinary_mismatches": 0,
+      "streak_mismatches": 3,
+      "l4_top_two_margins": [
+        0.00037632137537002563,
+        0.00022023171186447144,
+        0.0009728148579597473
+      ]
+    }
+  }
+}

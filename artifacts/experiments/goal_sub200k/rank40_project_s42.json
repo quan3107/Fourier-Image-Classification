@@ -1,0 +1,183 @@
+{
+  "variant": "rank40",
+  "recipe": "project",
+  "seed": 42,
+  "trainable_params": 195305,
+  "preflight": {
+    "candidate": {
+      "device": "NVIDIA L4",
+      "batch_size": 128,
+      "interleaved_blocks": 3,
+      "iters_per_block": 35,
+      "end_to_end_decode": true,
+      "n1_median_ms": 1.7614,
+      "n1_iqr_ms": 0.0631,
+      "n1024_median_ms": 25.258,
+      "n1024_iqr_ms": 0.285,
+      "throughput_imgs_per_sec": 40542.2
+    },
+    "W48": {
+      "device": "NVIDIA L4",
+      "batch_size": 128,
+      "interleaved_blocks": 3,
+      "iters_per_block": 35,
+      "end_to_end_decode": true,
+      "n1_median_ms": 1.7098,
+      "n1_iqr_ms": 0.04,
+      "n1024_median_ms": 25.907,
+      "n1024_iqr_ms": 0.367,
+      "throughput_imgs_per_sec": 39525.8
+    }
+  },
+  "environment": {
+    "gpu": "NVIDIA L4",
+    "python": "3.13.16",
+    "keras": "3.13.2",
+    "tensorflow": "2.21.0",
+    "numpy": "2.4.6",
+    "precision": "float32",
+    "deterministic_ops": true
+  },
+  "fit_seconds": null,
+  "best_epoch": 51,
+  "raw_average_max_factor_diff": null,
+  "parent_provenance": "Archived W48 checkpoints; raw projection matched same-session from-scratch parent and projection metrics.",
+  "best_definition": "Projection of the parent checkpoint with highest validation accuracy.",
+  "best": {
+    "eval": {
+      "overall": {
+        "n": 4500,
+        "correct": 3931,
+        "errors": 569,
+        "acc": 0.8735555555555555,
+        "raw_nll": 0.49440895183142036,
+        "cal_nll": 0.4618110333859093
+      },
+      "ordinary": {
+        "n": 4054,
+        "correct": 3872,
+        "errors": 182,
+        "acc": 0.9551060680809077,
+        "raw_nll": 0.2573271477965474,
+        "cal_nll": 0.18987228438253248
+      },
+      "streak": {
+        "n": 446,
+        "correct": 59,
+        "errors": 387,
+        "acc": 0.13228699551569506,
+        "raw_nll": 2.6494081302111856,
+        "cal_nll": 2.933648899887455
+      },
+      "transition": {
+        "n": 118,
+        "correct": 91,
+        "errors": 27,
+        "acc": 0.7711864406779662,
+        "raw_nll": 0.71744252372456,
+        "cal_nll": 0.7020760606196754
+      },
+      "mean_cal_temp": 0.7735372463897803,
+      "per_class_recall": {
+        "a": 0.8977955911823647,
+        "b": 0.878968253968254,
+        "c": 0.8507751937984496,
+        "d": 0.8891129032258065,
+        "e": 0.8847826086956522,
+        "f": 0.844,
+        "g": 0.8971428571428571,
+        "h": 0.8927125506072875,
+        "k": 0.8280632411067194
+      }
+    },
+    "swaps": {
+      "fk": 49,
+      "ce": 15,
+      "fg": 13
+    },
+    "reload_mismatches": 0,
+    "reloaded_trainable_params": 195305
+  },
+  "swa_raw": {
+    "eval": {
+      "overall": {
+        "n": 4500,
+        "correct": 3927,
+        "errors": 573,
+        "acc": 0.8726666666666667,
+        "raw_nll": 0.4992867175496742,
+        "cal_nll": 0.4606187887744843
+      },
+      "ordinary": {
+        "n": 4054,
+        "correct": 3870,
+        "errors": 184,
+        "acc": 0.9546127281697089,
+        "raw_nll": 0.26448961543174526,
+        "cal_nll": 0.18803186539731032
+      },
+      "streak": {
+        "n": 446,
+        "correct": 57,
+        "errors": 389,
+        "acc": 0.12780269058295965,
+        "raw_nll": 2.633518672675423,
+        "cal_nll": 2.938348356871038
+      },
+      "transition": {
+        "n": 118,
+        "correct": 90,
+        "errors": 28,
+        "acc": 0.7627118644067796,
+        "raw_nll": 0.7301269076266027,
+        "cal_nll": 0.7216346177725343
+      },
+      "mean_cal_temp": 0.758876703739635,
+      "per_class_recall": {
+        "a": 0.8877755511022044,
+        "b": 0.8650793650793651,
+        "c": 0.8624031007751938,
+        "d": 0.907258064516129,
+        "e": 0.8782608695652174,
+        "f": 0.836,
+        "g": 0.8914285714285715,
+        "h": 0.8967611336032388,
+        "k": 0.8300395256916996
+      }
+    },
+    "swaps": {
+      "fk": 46,
+      "ce": 13,
+      "fg": 12
+    },
+    "reload_mismatches": 0,
+    "reloaded_trainable_params": 195305
+  },
+  "latency": {
+    "W48": {
+      "device": "NVIDIA L4",
+      "batch_size": 128,
+      "interleaved_blocks": 3,
+      "iters_per_block": 50,
+      "end_to_end_decode": true,
+      "n1_median_ms": 1.6884,
+      "n1_iqr_ms": 0.0637,
+      "n1024_median_ms": 25.725,
+      "n1024_iqr_ms": 0.351,
+      "throughput_imgs_per_sec": 39805.7
+    },
+    "candidate": {
+      "device": "NVIDIA L4",
+      "batch_size": 128,
+      "interleaved_blocks": 3,
+      "iters_per_block": 50,
+      "end_to_end_decode": true,
+      "n1_median_ms": 1.7506,
+      "n1_iqr_ms": 0.0764,
+      "n1024_median_ms": 25.232,
+      "n1024_iqr_ms": 0.233,
+      "throughput_imgs_per_sec": 40584.0
+    }
+  },
+  "process_seconds": 28.08933248099993
+}

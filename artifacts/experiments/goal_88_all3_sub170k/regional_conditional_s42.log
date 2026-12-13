@@ -1,0 +1,68 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796102986.218922   50958 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796102986.287902   50958 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796102988.634751   50958 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+NVIDIA L4
+W0000 00:00:1796102991.432780   50958 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1796102991.434225   50958 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1796103001.876430   51011 cuda_dnn.cc:461] Loaded cuDNN version 92800
+regional_exact 10 0.5296472907066345
+regional_exact 20 0.49138301610946655
+regional_exact 30 0.45279592275619507
+regional_exact 40 0.43973904848098755
+regional_exact 50 0.4194210469722748
+regional_exact 60 0.4040415585041046
+regional_exact 70 0.400188684463501
+regional_exact 80 0.39360445737838745
+Traceback (most recent call last):
+  File "/content/work/goal_88_all3_sub170k/experiment.py", line 168, in <module>
+    run(sys.argv[1],int(sys.argv[2]),int(sys.argv[3]),"--guided" in sys.argv,"--robust" in sys.argv)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/work/goal_88_all3_sub170k/experiment.py", line 135, in run
+    model,hist=fit_net(kind,x,y,s,k,seed,epochs,teachers,weights)
+               ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/work/goal_88_all3_sub170k/training.py", line 283, in fit_net
+    expert,expert_history=train_spatial_expert(images,classes,sources,seed)
+                          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/work/goal_88_all3_sub170k/training.py", line 575, in train_spatial_expert
+    chunks.append(reconstruct(x).numpy())
+                  ~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/util/traceback_utils.py", line 167, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/eager/execute.py", line 65, in quick_execute
+    raise e
+TypeError: <tf.Tensor 'bounded_recovery/Const:0' shape=(514,) dtype=int32> is out of scope and cannot be used here. Use return values, explicit Python locals or TensorFlow collections to access it.
+Please see https://www.tensorflow.org/guide/function#all_outputs_of_a_tffunction_must_be_return_values for more information.
+
+<tf.Tensor 'bounded_recovery/Const:0' shape=(514,) dtype=int32> was defined here:
+    File "/content/work/goal_88_all3_sub170k/experiment.py", line 168, in <module>
+    File "/content/work/goal_88_all3_sub170k/experiment.py", line 135, in run
+    File "/content/work/goal_88_all3_sub170k/training.py", line 283, in fit_net
+    File "/content/work/goal_88_all3_sub170k/training.py", line 575, in train_spatial_expert
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/util/traceback_utils.py", line 164, in error_handler
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/eager/polymorphic_function/polymorphic_function.py", line 833, in __call__
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/eager/polymorphic_function/polymorphic_function.py", line 889, in _call
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/eager/polymorphic_function/polymorphic_function.py", line 696, in _initialize
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/eager/polymorphic_function/tracing_compilation.py", line 178, in trace_function
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/eager/polymorphic_function/tracing_compilation.py", line 283, in _maybe_define_function
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/eager/polymorphic_function/tracing_compilation.py", line 310, in _create_concrete_function
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/framework/func_graph.py", line 1060, in func_graph_from_py_func
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/eager/polymorphic_function/polymorphic_function.py", line 599, in wrapped_fn
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/eager/polymorphic_function/autograph_util.py", line 41, in autograph_handler
+    File "/content/work/goal_88_all3_sub170k/training.py", line 566, in reconstruct
+    File "/usr/local/lib/python3.13/dist-packages/keras/src/utils/traceback_utils.py", line 117, in error_handler
+    File "/usr/local/lib/python3.13/dist-packages/keras/src/layers/layer.py", line 878, in __call__
+    File "/usr/local/lib/python3.13/dist-packages/keras/src/layers/layer.py", line 1489, in _maybe_build
+    File "/usr/local/lib/python3.13/dist-packages/keras/src/layers/layer.py", line 232, in build_wrapper
+    File "/content/work/goal_88_all3_sub170k/conditional_source.py", line 16, in build
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/ops/weak_tensor_ops.py", line 142, in wrapper
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/framework/constant_op.py", line 276, in constant
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/framework/constant_op.py", line 291, in _constant_impl
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/framework/ops.py", line 289, in _create_graph_constant
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/framework/func_graph.py", line 614, in _create_op_internal
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/framework/ops.py", line 2726, in _create_op_internal
+    File "/usr/local/lib/python3.13/dist-packages/tensorflow/python/framework/ops.py", line 1221, in from_node_def
+
+The tensor <tf.Tensor 'bounded_recovery/Const:0' shape=(514,) dtype=int32> cannot be accessed from here, because it was defined in FuncGraph(name=reconstruct, id=134990203444032), which is out of scope.

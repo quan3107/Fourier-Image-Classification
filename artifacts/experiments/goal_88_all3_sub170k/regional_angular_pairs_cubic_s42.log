@@ -1,0 +1,19 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796101234.922146   42066 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796101234.993077   42066 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796101237.289498   42066 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+NVIDIA L4
+W0000 00:00:1796101240.109020   42066 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1796101240.110661   42066 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1796101252.392295   42125 cuda_dnn.cc:461] Loaded cuDNN version 92800
+regional_angular_pairs 10 0.5214073061943054
+regional_angular_pairs 20 0.47688111662864685
+regional_angular_pairs 30 0.4426945745944977
+regional_angular_pairs 40 0.42699477076530457
+regional_angular_pairs 50 0.41123658418655396
+regional_angular_pairs 60 0.3960670530796051
+regional_angular_pairs 70 0.3906709551811218
+regional_angular_pairs 80 0.38690251111984253
+regional_angular_pairs_cubic_s42 3944 160

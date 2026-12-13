@@ -1,0 +1,182 @@
+{
+  "selected": null,
+  "seeds": {
+    "42": {
+      "changed": {
+        "sparse": 0,
+        "packed": 0,
+        "W48": 0,
+        "folded": 0,
+        "uncompiled_sparse": 0
+      },
+      "latency": {
+        "sparse": {
+          "device": "NVIDIA L4",
+          "batch_size": 128,
+          "interleaved_blocks": 3,
+          "iters_per_block": 50,
+          "end_to_end_decode": true,
+          "n1_median_ms": 1.368,
+          "n1_iqr_ms": 0.0522,
+          "n1024_median_ms": 15.246,
+          "n1024_iqr_ms": 0.438,
+          "throughput_imgs_per_sec": 67165.1
+        },
+        "packed": {
+          "device": "NVIDIA L4",
+          "batch_size": 128,
+          "interleaved_blocks": 3,
+          "iters_per_block": 50,
+          "end_to_end_decode": true,
+          "n1_median_ms": 1.2221,
+          "n1_iqr_ms": 0.0534,
+          "n1024_median_ms": 14.605,
+          "n1024_iqr_ms": 0.427,
+          "throughput_imgs_per_sec": 70114.4
+        },
+        "W48": {
+          "device": "NVIDIA L4",
+          "batch_size": 128,
+          "interleaved_blocks": 3,
+          "iters_per_block": 50,
+          "end_to_end_decode": true,
+          "n1_median_ms": 1.2449,
+          "n1_iqr_ms": 0.0579,
+          "n1024_median_ms": 21.219,
+          "n1024_iqr_ms": 0.379,
+          "throughput_imgs_per_sec": 48258.1
+        },
+        "folded": {
+          "device": "NVIDIA L4",
+          "batch_size": 128,
+          "interleaved_blocks": 3,
+          "iters_per_block": 50,
+          "end_to_end_decode": true,
+          "n1_median_ms": 1.2081,
+          "n1_iqr_ms": 0.0583,
+          "n1024_median_ms": 20.012,
+          "n1024_iqr_ms": 0.421,
+          "throughput_imgs_per_sec": 51168.8
+        }
+      }
+    },
+    "17": {
+      "changed": {
+        "sparse": 4,
+        "packed": 1,
+        "W48": 0,
+        "folded": 0,
+        "uncompiled_sparse": 4
+      },
+      "latency": {
+        "sparse": {
+          "device": "NVIDIA L4",
+          "batch_size": 128,
+          "interleaved_blocks": 3,
+          "iters_per_block": 50,
+          "end_to_end_decode": true,
+          "n1_median_ms": 1.2981,
+          "n1_iqr_ms": 0.0752,
+          "n1024_median_ms": 15.056,
+          "n1024_iqr_ms": 0.549,
+          "throughput_imgs_per_sec": 68011.3
+        },
+        "packed": {
+          "device": "NVIDIA L4",
+          "batch_size": 128,
+          "interleaved_blocks": 3,
+          "iters_per_block": 50,
+          "end_to_end_decode": true,
+          "n1_median_ms": 1.188,
+          "n1_iqr_ms": 0.1103,
+          "n1024_median_ms": 14.455,
+          "n1024_iqr_ms": 0.385,
+          "throughput_imgs_per_sec": 70840.3
+        },
+        "W48": {
+          "device": "NVIDIA L4",
+          "batch_size": 128,
+          "interleaved_blocks": 3,
+          "iters_per_block": 50,
+          "end_to_end_decode": true,
+          "n1_median_ms": 1.2147,
+          "n1_iqr_ms": 0.0703,
+          "n1024_median_ms": 21.191,
+          "n1024_iqr_ms": 0.443,
+          "throughput_imgs_per_sec": 48321.6
+        },
+        "folded": {
+          "device": "NVIDIA L4",
+          "batch_size": 128,
+          "interleaved_blocks": 3,
+          "iters_per_block": 50,
+          "end_to_end_decode": true,
+          "n1_median_ms": 1.1898,
+          "n1_iqr_ms": 0.0566,
+          "n1024_median_ms": 19.795,
+          "n1024_iqr_ms": 0.543,
+          "throughput_imgs_per_sec": 51730.0
+        }
+      }
+    },
+    "29": {
+      "changed": {
+        "sparse": 1,
+        "packed": 0,
+        "W48": 0,
+        "folded": 0,
+        "uncompiled_sparse": 1
+      },
+      "latency": {
+        "sparse": {
+          "device": "NVIDIA L4",
+          "batch_size": 128,
+          "interleaved_blocks": 3,
+          "iters_per_block": 50,
+          "end_to_end_decode": true,
+          "n1_median_ms": 1.3054,
+          "n1_iqr_ms": 0.0888,
+          "n1024_median_ms": 15.379,
+          "n1024_iqr_ms": 0.433,
+          "throughput_imgs_per_sec": 66585.5
+        },
+        "packed": {
+          "device": "NVIDIA L4",
+          "batch_size": 128,
+          "interleaved_blocks": 3,
+          "iters_per_block": 50,
+          "end_to_end_decode": true,
+          "n1_median_ms": 1.2654,
+          "n1_iqr_ms": 0.0949,
+          "n1024_median_ms": 14.834,
+          "n1024_iqr_ms": 0.303,
+          "throughput_imgs_per_sec": 69029.5
+        },
+        "W48": {
+          "device": "NVIDIA L4",
+          "batch_size": 128,
+          "interleaved_blocks": 3,
+          "iters_per_block": 50,
+          "end_to_end_decode": true,
+          "n1_median_ms": 1.3194,
+          "n1_iqr_ms": 0.0655,
+          "n1024_median_ms": 21.487,
+          "n1024_iqr_ms": 0.355,
+          "throughput_imgs_per_sec": 47656.0
+        },
+        "folded": {
+          "device": "NVIDIA L4",
+          "batch_size": 128,
+          "interleaved_blocks": 3,
+          "iters_per_block": 50,
+          "end_to_end_decode": true,
+          "n1_median_ms": 1.2824,
+          "n1_iqr_ms": 0.0677,
+          "n1024_median_ms": 20.099,
+          "n1024_iqr_ms": 0.316,
+          "throughput_imgs_per_sec": 50948.0
+        }
+      }
+    }
+  }
+}

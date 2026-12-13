@@ -1,0 +1,24 @@
+{
+  "regional_cross": {
+    "batch_loss": 3.4400150775909424,
+    "optimizer_steps": 0,
+    "n_synthetic": 12,
+    "fresh_reload_mismatches": 0,
+    "deployed_parameters": 156169
+  },
+  "regional_profile_relations": {
+    "batch_loss": 3.4420006275177,
+    "optimizer_steps": 0,
+    "n_synthetic": 12,
+    "fresh_reload_mismatches": 0,
+    "deployed_parameters": 160265
+  },
+  "regional_profile_cross": {
+    "batch_loss": 3.4419851303100586,
+    "optimizer_steps": 0,
+    "n_synthetic": 12,
+    "fresh_reload_mismatches": 0,
+    "deployed_parameters": 160265
+  },
+  "objective_max_error": 1.4901161193847656e-07
+}

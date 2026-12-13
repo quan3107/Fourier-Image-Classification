@@ -1,0 +1,23 @@
+{
+  "warm_trainable": 26800,
+  "8": {
+    "source_correct_verified": 4308,
+    "compact_correct_all": 4467,
+    "verified_cosine": 0.938443660736084
+  },
+  "16": {
+    "source_correct_verified": 4461,
+    "compact_correct_all": 4513,
+    "verified_cosine": 0.9672393798828125
+  },
+  "32": {
+    "source_correct_verified": 4506,
+    "compact_correct_all": 4535,
+    "verified_cosine": 0.9850834608078003
+  },
+  "64": {
+    "source_correct_verified": 4519,
+    "compact_correct_all": 4541,
+    "verified_cosine": 0.9937511682510376
+  }
+}

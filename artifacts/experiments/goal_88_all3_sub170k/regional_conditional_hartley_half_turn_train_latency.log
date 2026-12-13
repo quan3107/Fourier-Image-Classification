@@ -1,0 +1,21 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796132832.605712    5792 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796132832.675074    5792 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796132834.942754    5792 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1796132837.306496    5792 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1796132837.308122    5792 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1796132840.006961    5849 service.cc:153] XLA service 0x7ee690035690 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+I0000 00:00:1796132840.007002    5849 service.cc:161]   StreamExecutor [0]: NVIDIA L4, Compute Capability 8.9 (Driver: 13.0.0; Runtime: 12.9.0; Toolkit: 12.5.0; DNN: 9.28.0)
+I0000 00:00:1796132840.028366    5849 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+I0000 00:00:1796132840.406591    5849 cuda_dnn.cc:461] Loaded cuDNN version 92800
+I0000 00:00:1796132840.458525    5849 dot_merger.cc:481] Merging Dots in computation: cond_while_hartley_recovery_1_while_body_1748_const_0__.31.clone
+I0000 00:00:1796132840.458617    5849 dot_merger.cc:481] Merging Dots in computation: cond_while_body_1376_const_0_rearrange_0__.42.clone
+I0000 00:00:1796132841.073608    5849 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1796132841.265657    5849 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1796132841.371467    5849 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1796132845.796764    5849 device_compiler.h:208] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+I0000 00:00:1796132847.568118    5850 dot_merger.cc:481] Merging Dots in computation: cond_while_hartley_recovery_1_while_body_3377_const_0__.31.clone
+I0000 00:00:1796132847.568212    5850 dot_merger.cc:481] Merging Dots in computation: cond_while_body_3005_const_0_rearrange_0__.42.clone
+I0000 00:00:1796132848.111746    5850 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.

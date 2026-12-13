@@ -1,0 +1,10 @@
+{
+  "calibration_cutoff": 0.8461889028549194,
+  "audit_cutoff": 0.85,
+  "train_archive": 18900,
+  "training_audit": 18920,
+  "val_archive": 4054,
+  "val_at_audit_cutoff": 4058,
+  "train_mask_disagreements": 20,
+  "val_mask_disagreements": 4
+}

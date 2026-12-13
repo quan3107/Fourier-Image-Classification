@@ -1,0 +1,25 @@
+{
+  "simulated_checkpoint_starts": [
+    0.0,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "simulated_final_weight": 2.0,
+  "shuffle_and_augmentation_seeds": [
+    42,
+    191,
+    340,
+    489
+  ],
+  "epochs": [
+    45,
+    35,
+    35,
+    35
+  ],
+  "optimizer_steps": 0,
+  "finite_gradient_synthetic_loss": 2.2041375637054443,
+  "fresh_reload_mismatches": 0,
+  "n_synthetic": 12
+}

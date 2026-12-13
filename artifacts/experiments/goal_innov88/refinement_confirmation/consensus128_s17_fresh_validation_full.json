@@ -1,0 +1,19 @@
+{
+  "n": 4500,
+  "batched_vs_saved": 0,
+  "direct_vs_saved": 0,
+  "singleton_vs_batched": 1,
+  "batched_vs_direct": 0,
+  "native_singleton_vs_batched": 1,
+  "native_singleton_mismatch_offsets": [
+    1367
+  ],
+  "model_asset_vs_saved": 0,
+  "model_asset_vs_batched": 0,
+  "keras_sha256": "0df0f387500cd08ad8788e8d568d6a4f815c9505903ddcf700218552f5f7e56a",
+  "notebook_sha256": "8d1fef09df0904a15bc2d49b33a13a357bce1dbae8ea0fa548f1410a7569d391",
+  "scope": "4500 locked validation rows in an isolated kernel with original and prepared data archives blocked",
+  "mismatch_validation_offsets": [
+    1367
+  ]
+}

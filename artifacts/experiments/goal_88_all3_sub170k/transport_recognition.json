@@ -1,0 +1,37 @@
+{
+  "sample_seed": 4873,
+  "models_seed": 42,
+  "inputs": "previously fitted training sources",
+  "n": 3000,
+  "optimizer_steps": 0,
+  "results": {
+    "original": {
+      "student_correct": 2966,
+      "teacher_correct": 2967,
+      "teacher_only": 17,
+      "student_only": 16,
+      "both_wrong": 17
+    },
+    "morphed": {
+      "student_correct": 2851,
+      "teacher_correct": 2911,
+      "teacher_only": 105,
+      "student_only": 45,
+      "both_wrong": 44
+    },
+    "deformed": {
+      "student_correct": 2910,
+      "teacher_correct": 2956,
+      "teacher_only": 61,
+      "student_only": 15,
+      "both_wrong": 29
+    },
+    "morphed_and_deformed": {
+      "student_correct": 2790,
+      "teacher_correct": 2907,
+      "teacher_only": 148,
+      "student_only": 31,
+      "both_wrong": 62
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "family": "consensus128",
+  "seeds": [
+    42,
+    17,
+    29
+  ],
+  "confirmation_script": "refit_sensor.py",
+  "oof_gates": {
+    "complete_oof": true,
+    "ordinary_accuracy": true,
+    "expected_whole": true,
+    "raw_ece": true,
+    "ordinary_gap": true,
+    "parameters": true,
+    "calibrated_nll": true,
+    "calibrated_ece": true,
+    "fold0_cross_path": true,
+    "latency_at_both_sizes": true,
+    "matching_replay_and_timing": true
+  },
+  "artifacts": {
+    "consensus128_oof_gate.json": "5e5f95a1e8b977c7a9837610dbebfe134efb9a81a8719d19fe4fcdf74e025808",
+    "consensus128_oof_scores.npz": "f64f006d99c5fd461892e09cef496b3e957990dd3d050c532a41bf09ccaf77c5",
+    "training_folds.npz": "a260bbac585cf085e8379daf232c4c8b7e078c4db83e0cfda185c12a24a4a1be",
+    "train_checksums.json": "55d6690bfcf1620e16469da80c902d1a2eecbd823b15640006028c23a798f373",
+    "sensor128_fold0_split_predict_blocked.ipynb": "5b9152540abc9dad785b8ec6ac3f22b92b60ea7b16a74803b11cd23de51dc069",
+    "consensus128_fold0_sha.json": "36d702611f7d61aea350d2ea647b7ea75895e11bd8a521a315d5b5f544119a7e",
+    "consensus128_fold0.keras": "3fb13e9c4426cb1e72965feb7aa07778808fbad97fe0388332fb1174b3ecde49",
+    "consensus128_fold0.npz": "572dfbf1edd454a0e9ed6dbf4fdce053b180fc540fee29027ace2418c748b3d0",
+    "consensus128_fold0.json": "77ef7e16e3c1aa8aab70737e5b73655d0aa64cc32228744f28180ad91c32755e",
+    "consensus128_fold0_split.keras": "3fb13e9c4426cb1e72965feb7aa07778808fbad97fe0388332fb1174b3ecde49",
+    "consensus128_fold0_split_predict_blocked.ipynb": "805104c048bf984e840e72c663c891e75cba42b8ddc24ada810de4cd354aa914",
+    "consensus128_fold1_sha.json": "e7317afe31607fa469360a88974a8a3c9ec5a45a32e97a1069813dfaae1a169e",
+    "consensus128_fold1.keras": "4cefee3bc7bb424543b1bf25e72024a6960492a9ca5915c934225aec90353c8a",
+    "consensus128_fold1.npz": "e86aa9f528b7b5862683d1c94ce4b40561faf69ae2e8560e8f0146e71cc7535f",
+    "consensus128_fold1.json": "8bfad0e02c3550f775dec60e1cf2aeb53e0d71755cb8afc853e510096786ab65",
+    "consensus128_fold1_split.keras": "4cefee3bc7bb424543b1bf25e72024a6960492a9ca5915c934225aec90353c8a",
+    "consensus128_fold1_split_predict_blocked.ipynb": "0d659a07273dca24335a5b1f3345d8f75d441027a5199a438d440e17d2872506",
+    "consensus128_fold2_sha.json": "894f768ca8cbda7526d8d4208dd175e4782cdb0ac6141d3fd9cb397e48ca04a4",
+    "consensus128_fold2.keras": "c1915e1411b3b2dd8f493a269a9b9d394bde1fecb1e83a7814a3957cfcfbcfae",
+    "consensus128_fold2.npz": "c9c8550bfd0e19ff17ea8d33d0be76e40a38d0f7ab680e0e44864868df8833ad",
+    "consensus128_fold2.json": "88cf38d2bc6f8d57e5123399389cde63bfaf2248b901f90edee0475ff726d38e",
+    "consensus128_fold2_split.keras": "c1915e1411b3b2dd8f493a269a9b9d394bde1fecb1e83a7814a3957cfcfbcfae",
+    "consensus128_fold2_split_predict_blocked.ipynb": "bfa76a252b10556913f64430fe76f165228a05ef9ad258a435689f2bebc822df",
+    "consensus128_fold3_sha.json": "fed1bbb646568f63c373b3a0ee324a5b03bbf2c82c8fd057d3cad957c0bdd8b7",
+    "consensus128_fold3.keras": "7534ce353af890019da058854abbff91fd78b79c06dda802be7f468ccade441e",
+    "consensus128_fold3.npz": "325fce8cc11e3229248fd02c0c3f9292696e4c09b340f822cc57dd51a6413404",
+    "consensus128_fold3.json": "4dbc7ee7a350e82b866807d94be43cf45404b1dab9f5ec0853d65d2a09b74169",
+    "consensus128_fold3_split.keras": "7534ce353af890019da058854abbff91fd78b79c06dda802be7f468ccade441e",
+    "consensus128_fold3_split_predict_blocked.ipynb": "521cdcf05cf4eb14b7a1f8479fcb0f1b30365f0976e441b5e5363c6a45cf080f",
+    "consensus128_fold0_blocked_timing.json": "f26fa2ac1a020ffda5d0812b7ace37f1465a99f3ed66757af1c4f077630af27f",
+    "consensus128_fold0_blocked_timing_sha.json": "2dc96b465db10bc41b034e2df79692ec48c868898606e94277a8b3cae4b017dc",
+    "consensus128_fold0_fresh_train_blocked_full.json": "a855aa7d1b9c23edf075cd61933c58d762819498300acbd938295fb56f91e0b0",
+    "consensus128_fold0_fresh_train_blocked_full_sha.json": "d933379dbc099b148b88ac654e9fbe3c4d72f2ccbcc0f5ed65b55ed3ee178a09"
+  },
+  "scripts": {
+    "prototype_warm.py": "89ef5d4a06440f40b92c876d88fb437b730e20d16e6e1db5791a2b650cc8f748",
+    "source_experiment.py": "182fe9ff087982779159d5696f960a28200fe51c2e93fc443e763af6995f8dc2",
+    "confirmation_context.py": "4ab829d4f03fbadfd72c0a50d564070c8b610d31882e31b3bc4403f26e79e2c9",
+    "physics.py": "b96f1df3bd3ca49b28b35c89862f6388377b5b73eba2cd90efabe522d466cf15",
+    "pnp.py": "31dfec0117ec058d25d89f0cce36fb4aa9cb0a0f54944751095c79c16cf62e94",
+    "pilot.py": "08af8d441d505415eeeaa3f49510c565f50af5dd7d1f4c1fdd789e1c5b1ec07a",
+    "phase_probe.py": "2a13f877c318a839e9eb6cbb39737d018d44eabad38a0d02498e48d31bc8aa86",
+    "fold_components.py": "bc6ad0e73521d0daf108538b1c9a85127ebe062885050a4365575e6004048c43",
+    "dual_student.py": "7e8e1ae05f13f548b95b0a2cef6dbfc0c37bed15c6b845f37461b77b9a89c4bf",
+    "joint_chart.py": "f95b4bca409d9ae227519aa51833b2ec7170be4a79d3482f54477bdf42c8042d",
+    "archived_layers.py": "390727a07f7faf9d62ac1b59d43300a8ff537ffe6385966cbe4ab985620a2cb2",
+    "stroke_teacher.py": "6c44f5345e951f9f1eb26688640e4f89cc4d11482df692ccb1ea4a1c3dd888a5",
+    "uniform_teacher.py": "d480d18f94fbf6a5d9da2d5ca41d7051d32012ea739d9b91a7881d160f55ce56",
+    "verify_notebook.py": "4541aba24bf2d38fbacfc98849b4764632054fea1a5d93f80b419ea9e9c3a076",
+    "confirmation_inputs.py": "0299225f62d5ac18d2cab9953add7e7b98daf2d761a2908c5a71ec9705177a76",
+    "notebook_timing.py": "528f208a9a11408c44e67c141f9e54d4793b39b600236caa2c4da3383c11e3ad",
+    "measure.py": "8f1430478270a02d59613f43ec06ad735f3c9e7ca9b1f0aed042c16489a21ad8",
+    "quiet_timing.py": "748ca02a34bde53d4a102bb5539e3bcfe18090bff5fac3024f5a0b9c2b7deb35",
+    "confirmation_evaluate.py": "e11af263b0c482e1de795a69a420b88e54c3759cd4a37b4db1d7fd50ae2cf8bf",
+    "rank_calibration.py": "4c4d3b4ba39d9206c7c50becb6641731283e9089ebf2c7181030dd3842995c01",
+    "ensemble_audit.py": "338742c73ec3ecddd0f6581294f28ff859ec133713c3d1bdea321f82da2c6fe4",
+    "prepare_oof.py": "7f799454b106a2f3a86b403d15754baac915eee5ac76fd0bed122fb9f6676dd7",
+    "consensus_layer.py": "15067920d6eff4be9db1dea08b088758c4f2666c35d8d6c6d51744df61532189",
+    "consensus_fold.py": "6b76e365d51cee590dcbe19b3e9d0b8c7629cf202eb9825bef9742c1c3618207",
+    "sensor_student.py": "1dab31d63851478278ac3b00b735dad3834529034e9598a921bbba43019cf768",
+    "corruption_student.py": "6bd8e249204d9e6686a8e0ae0a8b12822b044157c333e495af91846c0fab94e9",
+    "scanner_student.py": "f1bed04bc712b2aba65ee88032cc9b443edfb598425fa70f89b8117ddd91edbf",
+    "upright_targets.py": "c354e1373b89a50dca9fb64acf293dede991b8e5640e38f2ebe895b756d2251f",
+    "unit_raster.py": "b8a73c949cae5f947f1c87f39ccefaa10a2e16f6958a6b521856e87681babbb5",
+    "transform_probe.py": "180c2fb6d357d86ce2f7c3f830cc541d138b6cf6009006eba3d4e4a353cc9a4f",
+    "integer_student.py": "947fc0f72cf73512566df8492bfb45ea17dd54ead0e8b1189f91047b6c46b11b",
+    "texture_student.py": "9b3fe14864c3a65e19dc979bae25c87f19b051af4cb60353ef4f49fda9cb0166",
+    "manifold_student.py": "46b6772df03c17d30a32a00cd1ff68352ec1860bddff695b0842eba423f09c50",
+    "morph_teacher.py": "17ad86eb99de169a53cc18e2a2efba3aa8b34c9ff4bb518d40aebd2b469681a6",
+    "closure_teacher.py": "abaf7d7122c5e22691596003fc8207d9940de563b65f8ed09239cfec512ad729",
+    "ink_evidence.py": "412571be565ac45125f1c2e22132102fa992304d8e3e65889ee5376e30b05718",
+    "measured_support.py": "d6254b2b4a179a2fd42f623c893ba6952709fbfcf35e212785163e8d57ae7a71",
+    "native_render.py": "e20aee53f6c1e341c4a49b1d4155d690f08086e233cd277aeb3bf6e63d6497eb",
+    "gallery_student.py": "6512c3b4bebc7789443cc9968abd3f2ce3612ff7dee017dcf5d9f606cd14f5d8",
+    "metric_teacher.py": "fb9b211ea4b028da5c059551e0674d9bd731fcabff00537b90ab095f258ef500",
+    "committee_student.py": "c29dd91092084c959ac341517f39e1d83b5181305b8848fdb1eafaab6fb94ed8",
+    "token_teacher.py": "838c6c04b552f19c314acfcc500a06e4361cf1c8c3b6fc3b5243a2440a69247c",
+    "integer_scale.py": "6b26eaffd7d65e1c454a29ba0a16fb725527ad725687ce26b9f38ede09b13a4c",
+    "trajectory_prox.py": "24d3b7b693465e81b95f1b469f5dba22796277856e9825120f7fa6db09f41533",
+    "raster_student.py": "6e32528568abd6f075d0e0a1178ee40e3e1e4c9778add445fd08845dbb22894a",
+    "raster_phase.py": "0cb98fc43f54bf31716b3cebd827a0d05ec2054130a36d0c5ed1c65b5f6458e6",
+    "pair_evidence_audit.py": "2adb32b503386b577e6892ee58eceea823d41b998ad388d1bd213d30ff98c868",
+    "dropout_student.py": "162c690ad5b1be1ab8170fad2264afa4238c61d331cacc4a3355e70e78896e14",
+    "native_class_likelihood.py": "89663ad91b55b5d034843c72bd400d70f9f90128124a7a978006a4ea6e5c6276",
+    "beam_recovery.py": "73e23322c8543ff26a3ab2331aa62c2f9dd8836297a9ddf61d1fdaa71c7d4859",
+    "energy_certificate.py": "455239c6af65955b10c8e16f863d0a7a220d1eab6c110b9615424f54c08109ff",
+    "lattice_distillation.py": "5aa1ee9f452fa444c821b4f052ae15149b0615176f955acbe05a29fdc9672563",
+    "refit_sensor.py": "c48b463eac855cde2ce5dc63a931f041e9965a5f0d5abfe0df461e296b906442"
+  },
+  "confirmation_temperature_from_all_ordinary_oof": 1.0,
+  "confirmation_rank_profile": [
+    -0.1015565325811483,
+    -0.17842863987258067,
+    -0.004072766968115714
+  ],
+  "seed_precursors": {
+    "42": {
+      "pnp8_fold42_joint.keras": {
+        "file": "snapshot_corruption128_s42_pnp8_fold42_pnp8_fold42_joint.keras",
+        "sha256": "a834a4e7b2439f967a842273790febbfb5896e6e1257e63f06942fa0846ed44a",
+        "receipt_sha256": "54f1516e7819136f55f45a0f1036e73341ed03a65f35b42e04a74079fe793671"
+      },
+      "source_stage_fold42.keras": {
+        "file": "snapshot_corruption128_s42_source_stage_fold42_source_stage_fold42.keras",
+        "sha256": "6107a86814baa11af7ff24010c6328e90fb8d2d0b612852aa24b1c2307787c8b",
+        "receipt_sha256": "aca941ceae2068799ec0794e63b2455bcb546c896b762628ae56c97ddccfa031"
+      },
+      "prototype_warm42.keras": {
+        "file": "snapshot_corruption128_s42_prototype_warm42_prototype_warm42.keras",
+        "sha256": "1937bf435ab73e706a268ff328c3830fdb147239b7575b1ebad8fc7267171394",
+        "receipt_sha256": "188d29f20d10422addf9069d7fd74b241dea8f15a8790acc165673ed4430f1ba"
+      },
+      "measured_support_fold42.keras": {
+        "file": "snapshot_corruption128_s42_measured_support_fold42_measured_support_fold42.keras",
+        "sha256": "57c4720b542d5876d8d51467f86cc550a5a65fa463887fab12e4b2014a11190f",
+        "receipt_sha256": "03d35a4e9ec9ccaf22b4b169bad1812a6fb05ded6c7ffb95f4305a8ab8df2424"
+      },
+      "ink_evidence_fold42_weights.npz": {
+        "file": "snapshot_corruption128_s42_ink_evidence_fold42_ink_evidence_fold42_weights.npz",
+        "sha256": "87d0a1fad480d1c2661190269f685bd2243cac11bb5c9bae34fcf4727d4fb4ea",
+        "receipt_sha256": "9fdd57fe5363411d947a6a7001cc04b4f7da7e920b47bf829317dcd17743e40c"
+      },
+      "periodic_polar_fold42.keras": {
+        "file": "snapshot_corruption128_s42_periodic_polar_fold42_periodic_polar_fold42.keras",
+        "sha256": "8861e2ef2ab96641524c66051716d21e87891f91d00a9f7f6bbe0561032cf163",
+        "receipt_sha256": "a6127f7cff0c1f06ae7c0e0bf9e8a20414cab50c09dd7dbd60fa29be832f5c56"
+      },
+      "uniform_teacher_fold42.keras": {
+        "file": "snapshot_corruption128_s42_uniform_teacher_fold42_uniform_teacher_fold42.keras",
+        "sha256": "cf14883dbd16a6d6986d8733cbba2ad669f86b4508b53b0dda9f2c7e95a08fdb",
+        "receipt_sha256": "8edf240dbea0453e412e766a61bad06cb90cd63f76a9e22ee0ff4aca3ae30e79"
+      }
+    },
+    "17": {
+      "pnp8_fold17_joint.keras": {
+        "file": "snapshot_corruption128_s17_pnp8_fold17_pnp8_fold17_joint.keras",
+        "sha256": "0348a85ce67be50b468b078569cfdab5783b60c095acad0ce5659ab593bc31c1",
+        "receipt_sha256": "b3986dbd637728113a6a6d191c6a17fabca670f1b91a29894fee9ccd66db4120"
+      },
+      "source_stage_fold17.keras": {
+        "file": "snapshot_corruption128_s17_source_stage_fold17_source_stage_fold17.keras",
+        "sha256": "039cf790e84ca2140dcfbdff7b7a2b8f8f2671b568bd50b6dccba7260e9c9cab",
+        "receipt_sha256": "016f02cc0e8e9b4df212d1906390735bf56dd4f380d014111df080b3e33886ba"
+      },
+      "prototype_warm17.keras": {
+        "file": "snapshot_corruption128_s17_prototype_warm17_prototype_warm17.keras",
+        "sha256": "cb54938429556e11291e26c1240d2283f55629a15c5cc8c0e6891979037e2b25",
+        "receipt_sha256": "55563060617f823a635eb091d2f6120a72e50fc3c97f566ebdaa7710d1927a04"
+      },
+      "measured_support_fold17.keras": {
+        "file": "snapshot_corruption128_s17_measured_support_fold17_measured_support_fold17.keras",
+        "sha256": "341b8502292c11253da0add12de2588490d2473504eb9795387164bc01b725fc",
+        "receipt_sha256": "bcab128c8231c2b7b5f1f42e72033cbb93930b9a80c02b6b1f6b2d4d4a28c9d7"
+      },
+      "ink_evidence_fold17_weights.npz": {
+        "file": "snapshot_corruption128_s17_ink_evidence_fold17_ink_evidence_fold17_weights.npz",
+        "sha256": "87d0a1fad480d1c2661190269f685bd2243cac11bb5c9bae34fcf4727d4fb4ea",
+        "receipt_sha256": "212626a6a9a506a4e7649f294bfc04b5c44a65fb5de868beabc7eede7d4a60b6"
+      },
+      "periodic_polar_fold17.keras": {
+        "file": "snapshot_corruption128_s17_periodic_polar_fold17_periodic_polar_fold17.keras",
+        "sha256": "2eb84dab7209d040fd1fa2665e211a3599748b597712834225813e8c22fe6b0f",
+        "receipt_sha256": "1cb54f84506d2c73131b2fe8b6d74444c2422fd6157dc4ebdb6f61bb6b6faed3"
+      },
+      "uniform_teacher_fold17.keras": {
+        "file": "snapshot_corruption128_s17_uniform_teacher_fold17_uniform_teacher_fold17.keras",
+        "sha256": "7d4c9613d1a63beab44387a7212930bda0454e4ac259da03ab9574b0ef6c5090",
+        "receipt_sha256": "63264054ff4088168deb29b6dad6ba665fc7664d1ed89ccc183ea2a86cb6f90e"
+      }
+    },
+    "29": {
+      "pnp8_fold29_joint.keras": {
+        "file": "snapshot_corruption128_s29_pnp8_fold29_pnp8_fold29_joint.keras",
+        "sha256": "52f0bb1d1e83803ad7a93411a14371c87f4cedb5e0fbf72d897483dfedb71bdf",
+        "receipt_sha256": "eea54ca25cf302adc13357e26ebf1cd6e04343a641f6c00170c343795744d4cf"
+      },
+      "source_stage_fold29.keras": {
+        "file": "snapshot_corruption128_s29_source_stage_fold29_source_stage_fold29.keras",
+        "sha256": "ab5ad5b25dc3a68eb12b8fad78ecb08aabf6de72d8ce4e622f3ab2dfedfdb169",
+        "receipt_sha256": "b5b1afac30307c4f679fafc25e947bf4cfc797e74b9bedd3ce6053ca2cb4f15d"
+      },
+      "prototype_warm29.keras": {
+        "file": "snapshot_corruption128_s29_prototype_warm29_prototype_warm29.keras",
+        "sha256": "f6d1cd1396f13562b226cbeb2867c3baf3c39697c9fe5226fab32aa641a2d62d",
+        "receipt_sha256": "d79f1af52287161aec5287e4825b381dbd9c7110d5ee3189785a70e6961e0be3"
+      },
+      "measured_support_fold29.keras": {
+        "file": "snapshot_corruption128_s29_measured_support_fold29_measured_support_fold29.keras",
+        "sha256": "0b7f24bbe1bf6b8c4572552580176218f24b4efb614283db3b35673a4aaae3e0",
+        "receipt_sha256": "3e72c2c88b1e628fbcb10f182cf3db0ac66130c5e63ec3c0af9eaa62537af626"
+      },
+      "ink_evidence_fold29_weights.npz": {
+        "file": "snapshot_corruption128_s29_ink_evidence_fold29_ink_evidence_fold29_weights.npz",
+        "sha256": "87d0a1fad480d1c2661190269f685bd2243cac11bb5c9bae34fcf4727d4fb4ea",
+        "receipt_sha256": "f0ef727499d052334c66a18df74d025d24a887a998f9bba172c9417eb23b1d1a"
+      },
+      "periodic_polar_fold29.keras": {
+        "file": "snapshot_corruption128_s29_periodic_polar_fold29_periodic_polar_fold29.keras",
+        "sha256": "8bbd214ca6c9cab4470216655f497245a6ec98fa51794d771f259f25df345b72",
+        "receipt_sha256": "87fbf23ae9ecd69270f77fbbb6ffaa4d9fb91247ab86facdea31ec218f2448a0"
+      },
+      "uniform_teacher_fold29.keras": {
+        "file": "snapshot_corruption128_s29_uniform_teacher_fold29_uniform_teacher_fold29.keras",
+        "sha256": "a95209c56e9d6c5178c6a04bb417cb2fc9aa16735eecb9478dd7ed8fe4eee054",
+        "receipt_sha256": "a0f54ec0c99a9de8d105f294f44be8f47c6741c9d7c3b4439ebe99bd265f8a76"
+      }
+    }
+  },
+  "base_checkpoint_training": "seed-matched full train_idx only",
+  "validation_usage": "shared pre-holdout benchmark, one fixed evaluation per seed",
+  "test_membership": "sealed"
+}

@@ -1,0 +1,18 @@
+{
+  "ordinary": 18920,
+  "original_verified": 17953,
+  "verified_height_range": [
+    9,
+    20
+  ],
+  "verified_width_range": [
+    6,
+    20
+  ],
+  "support_threshold_in_8bit": 0,
+  "retried": 967,
+  "newly_verified": 849,
+  "total_verified": 18802,
+  "exact_repetitions": 0,
+  "threshold": 1e-07
+}

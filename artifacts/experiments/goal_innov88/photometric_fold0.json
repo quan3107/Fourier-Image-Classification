@@ -1,0 +1,38 @@
+{
+  "baseline64": {
+    "compact_correct": 4564,
+    "teacher_verified": 4519,
+    "verified_cosine": 0.996038556098938,
+    "median_forward_rmse": 0.0033824092242866755
+  },
+  "baseline160": {
+    "compact_correct": 4561,
+    "teacher_verified": 4523,
+    "verified_cosine": 0.9972412586212158,
+    "median_forward_rmse": 0.0026493691839277744
+  },
+  "forward64": {
+    "compact_correct": 4562,
+    "teacher_verified": 4513,
+    "verified_cosine": 0.9945052862167358,
+    "median_forward_rmse": 0.0069954064674675465
+  },
+  "forward160": {
+    "compact_correct": 4550,
+    "teacher_verified": 4506,
+    "verified_cosine": 0.9912453889846802,
+    "median_forward_rmse": 0.003170710988342762
+  },
+  "plateau64": {
+    "compact_correct": 4561,
+    "teacher_verified": 4517,
+    "verified_cosine": 0.9954472184181213,
+    "median_forward_rmse": 0.0026194299571216106
+  },
+  "plateau160": {
+    "compact_correct": 4563,
+    "teacher_verified": 4521,
+    "verified_cosine": 0.9970870018005371,
+    "median_forward_rmse": 0.0007654099026694894
+  }
+}

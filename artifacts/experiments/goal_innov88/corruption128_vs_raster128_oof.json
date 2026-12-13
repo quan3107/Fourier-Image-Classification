@@ -1,0 +1,35 @@
+{
+  "all_four": {
+    "folds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ordinary_n": 18920,
+    "gained": 0,
+    "lost": 0,
+    "delta_pp": 0.0,
+    "grouped_95pct_pp": [
+      0.0,
+      0.0
+    ],
+    "mcnemar_exact_p": 1.0
+  },
+  "outside_discovery": {
+    "folds": [
+      1,
+      2,
+      3
+    ],
+    "ordinary_n": 14190,
+    "gained": 0,
+    "lost": 0,
+    "delta_pp": 0.0,
+    "grouped_95pct_pp": [
+      0.0,
+      0.0
+    ],
+    "mcnemar_exact_p": 1.0
+  }
+}

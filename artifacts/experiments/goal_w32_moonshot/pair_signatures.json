@@ -1,0 +1,125 @@
+{
+  "fk": [
+    {
+      "descriptor": "Power near 90\u00b0",
+      "training": {
+        "first": 0.18697300420147875,
+        "second": 0.15988680924185014,
+        "difference": 0.48567710799535857
+      },
+      "validation": {
+        "first": 0.18626161396126742,
+        "second": 0.15852909737731902,
+        "difference": 0.512343496402047
+      }
+    },
+    {
+      "descriptor": "Power beyond radius 4",
+      "training": {
+        "first": 0.24530872413347343,
+        "second": 0.2711568654591963,
+        "difference": -0.3386591344967126
+      },
+      "validation": {
+        "first": 0.2503333601095338,
+        "second": 0.2771966840718882,
+        "difference": -0.34242650524303975
+      }
+    },
+    {
+      "descriptor": "Overlap at (6, 0)",
+      "training": {
+        "first": 0.4540891861601655,
+        "second": 0.5175533560271959,
+        "difference": -0.7205780340952895
+      },
+      "validation": {
+        "first": 0.4485282054155512,
+        "second": 0.5209618321810758,
+        "difference": -0.8007696931652551
+      }
+    }
+  ],
+  "fg": [
+    {
+      "descriptor": "Power near 22.5\u00b0",
+      "training": {
+        "first": 0.133324986796243,
+        "second": 0.2225058447934503,
+        "difference": -1.042512621834469
+      },
+      "validation": {
+        "first": 0.13852252564783218,
+        "second": 0.21799601554599882,
+        "difference": -0.8693184592363792
+      }
+    },
+    {
+      "descriptor": "Power beyond radius 2",
+      "training": {
+        "first": 0.43654204997405394,
+        "second": 0.5470099225180349,
+        "difference": -1.2986866743446661
+      },
+      "validation": {
+        "first": 0.44235281226468665,
+        "second": 0.54603574938746,
+        "difference": -1.1264405742415953
+      }
+    },
+    {
+      "descriptor": "Overlap at (4, 4)",
+      "training": {
+        "first": 0.40704222013248403,
+        "second": 0.25625716788633246,
+        "difference": 1.9656261150445626
+      },
+      "validation": {
+        "first": 0.403799164461302,
+        "second": 0.2598449111802604,
+        "difference": 1.6865533014908827
+      }
+    }
+  ],
+  "ce": [
+    {
+      "descriptor": "Power near 0\u00b0",
+      "training": {
+        "first": 0.3286440157413537,
+        "second": 0.26603397022397934,
+        "difference": 0.7335568946418994
+      },
+      "validation": {
+        "first": 0.3295225560006519,
+        "second": 0.27004212764116303,
+        "difference": 0.681446990226635
+      }
+    },
+    {
+      "descriptor": "Power beyond radius 2",
+      "training": {
+        "first": 0.5030650567623024,
+        "second": 0.5420570797169629,
+        "difference": -0.5052516714746145
+      },
+      "validation": {
+        "first": 0.5045368704422424,
+        "second": 0.5436264206294824,
+        "difference": -0.4865108901684155
+      }
+    },
+    {
+      "descriptor": "Overlap at (4, 4)",
+      "training": {
+        "first": 0.3803577272066124,
+        "second": 0.30243017173532544,
+        "difference": 1.1049682180651386
+      },
+      "validation": {
+        "first": 0.38230441277209254,
+        "second": 0.30609322213524703,
+        "difference": 1.085375685787719
+      }
+    }
+  ]
+}

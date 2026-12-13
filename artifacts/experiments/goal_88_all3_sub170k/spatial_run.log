@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/content/work/goal_88_all3_sub170k/spatial_run.py", line 153, in <module>
+    main()
+    ~~~~^^
+  File "/content/work/goal_88_all3_sub170k/spatial_run.py", line 118, in main
+    screen("regional_conditional",85)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/work/goal_88_all3_sub170k/schedule.py", line 21, in screen
+    subprocess.run(args,stdout=log,stderr=subprocess.STDOUT,check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '-u', 'experiment.py', 'regional_conditional', '42', '85']' returned non-zero exit status 1.

@@ -1,0 +1,51 @@
+{
+  "selected": {
+    "correct": 4596,
+    "short_correct": 304,
+    "long_correct": 431,
+    "ordinary_nll": 0.09312623739242554
+  },
+  "equal": {
+    "correct": 4585,
+    "short_correct": 298,
+    "long_correct": 426,
+    "ordinary_nll": 0.09981801360845566
+  },
+  "projection0.5": {
+    "correct": 4594,
+    "short_correct": 302,
+    "long_correct": 431,
+    "ordinary_nll": 0.09309794008731842
+  },
+  "camera0.5": {
+    "correct": 4596,
+    "short_correct": 302,
+    "long_correct": 433,
+    "ordinary_nll": 0.09416361898183823
+  },
+  "projection1.0": {
+    "correct": 4596,
+    "short_correct": 304,
+    "long_correct": 431,
+    "ordinary_nll": 0.09290191531181335
+  },
+  "camera1.0": {
+    "correct": 4595,
+    "short_correct": 302,
+    "long_correct": 432,
+    "ordinary_nll": 0.09357476979494095
+  },
+  "projection2.0": {
+    "correct": 4596,
+    "short_correct": 304,
+    "long_correct": 431,
+    "ordinary_nll": 0.09284455329179764
+  },
+  "camera2.0": {
+    "correct": 4595,
+    "short_correct": 302,
+    "long_correct": 432,
+    "ordinary_nll": 0.09327767044305801
+  },
+  "either_correct": 4600
+}

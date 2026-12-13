@@ -1,0 +1,17 @@
+{
+  "raster": {
+    "ordinary_correct": 4609,
+    "texture_correct": 910,
+    "ordinary_nll": 0.08650546533164084
+  },
+  "mixture": {
+    "ordinary_correct": 4611,
+    "texture_correct": 932,
+    "ordinary_nll": 0.0868617060596119
+  },
+  "mean": {
+    "ordinary_correct": 4613,
+    "texture_correct": 923,
+    "ordinary_nll": 0.08650814138919792
+  }
+}

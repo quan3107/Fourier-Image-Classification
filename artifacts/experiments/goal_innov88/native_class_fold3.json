@@ -1,0 +1,26 @@
+{
+  "conditional_half": {
+    "ordinary_correct": 4595,
+    "pair_correct": 991,
+    "other_correct": 3604,
+    "ordinary_nll": 0.09300850318902433
+  },
+  "conditional_unit": {
+    "ordinary_correct": 4603,
+    "pair_correct": 999,
+    "other_correct": 3604,
+    "ordinary_nll": 0.08906495798834864
+  },
+  "native_half": {
+    "ordinary_correct": 4608,
+    "pair_correct": 1000,
+    "other_correct": 3608,
+    "ordinary_nll": 0.08861202746629715
+  },
+  "native_unit": {
+    "ordinary_correct": 4606,
+    "pair_correct": 1001,
+    "other_correct": 3605,
+    "ordinary_nll": 0.09203986823558807
+  }
+}

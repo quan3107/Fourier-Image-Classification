@@ -1,0 +1,14 @@
+{
+  "ordinary": {
+    "images": 4054,
+    "distinct_images": 4054,
+    "conflicting_groups": 0,
+    "minimum_errors_for_deterministic_labeling": 0
+  },
+  "overall": {
+    "images": 4500,
+    "distinct_images": 4500,
+    "conflicting_groups": 0,
+    "minimum_errors_for_deterministic_labeling": 0
+  }
+}

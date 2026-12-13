@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-01T05:37:24.452472+00:00",
+  "lock_sha256": "3dc2c453a1ea868a2d94a8b5fc1270c6abd08c9e5bf826e4ae0df47ad8d7cc26",
+  "predictions_sha256": "1232ef09964729560adaa64ba4123b797f114c5dcfa1d5da581359298609e4f7",
+  "eval_archive_sha256": "967b68d2e922f59ed326fe50c4f4634293dd760fb50e6e99fb13929a47f38058",
+  "membership": {
+    "train_rows": 21000,
+    "validation_rows": 4500,
+    "training_streaks": 2080,
+    "training_groups": 2074,
+    "group_sizes": {
+      "1": 2070,
+      "2": 2,
+      "3": 2
+    },
+    "primary_n": 442,
+    "sensitivity_n": 446,
+    "sensitivity_cutoff": 0.8461889077814958,
+    "validation_groups": 446,
+    "links_to_all_training": 0,
+    "within_sensitivity_links": 0
+  }
+}

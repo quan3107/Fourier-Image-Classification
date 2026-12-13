@@ -1,0 +1,20 @@
+{
+  "minimum_phase": {
+    "numerical_max_error": 1.598702106253569e-07,
+    "folded_logit_max_error": 7.450580596923828e-08,
+    "optimizer_steps": 0,
+    "finite_gradient_batch_loss": 2.2072956562042236,
+    "fresh_reload_mismatches": 0,
+    "synthetic_n": 12,
+    "trainable_parameters": 160265
+  },
+  "cepstrum": {
+    "numerical_max_error": 6.011190674115596e-07,
+    "folded_logit_max_error": 1.1920928955078125e-07,
+    "optimizer_steps": 0,
+    "finite_gradient_batch_loss": 2.22670841217041,
+    "fresh_reload_mismatches": 0,
+    "synthetic_n": 12,
+    "trainable_parameters": 160265
+  }
+}

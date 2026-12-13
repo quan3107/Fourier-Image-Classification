@@ -1,0 +1,15 @@
+{
+  "n": 3072,
+  "ordinary_training_only": true,
+  "sample_seed": 6791,
+  "optimizer_updates": 0,
+  "batch": 192,
+  "same_class_affinity_quantiles": [
+    0.9444743573665619,
+    0.9749125838279724,
+    0.9853939712047577
+  ],
+  "median_cross_class_mass": 0.025087416172027588,
+  "cross_class_mass_below_01": 2928,
+  "closest_other_class_agreement": 1145
+}

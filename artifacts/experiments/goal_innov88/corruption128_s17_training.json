@@ -1,0 +1,17 @@
+{
+  "seed": 17,
+  "lock_sha256": "8a16a9cbf9c3e1840116e5cd33b3d0a66647a6d47eba1f7a4f1b3c00d8d93237",
+  "unpackaged_checkpoint_sha256": "e669ead6fbcdf55560c024bba1afb716be0af9cf123b6bf10af91084031a5041",
+  "stages": {
+    "elastic_source_fold17": "48db9dd1d7e8e5b593aebf0e3171f063c290e5774dedad0ed7f24e3a9b717cfc",
+    "stroke_teacher_fold17": "68c9ad568dc083fb8640e7d1766b863290ec0437312eadbc1c71ced0037c39b1",
+    "pnp8_fold17": "d637281845b2a3f1dfdf4b03dfa15ce559df1049a6c03c56e849ccadf925d461",
+    "source_stage_fold17": "984a58e157431b1f7b5f123db3ec67781e62bacfb2f998bde93caf7598670099",
+    "periodic_polar_fold17": "145f8abb2358b24418926f70a128f95585f3474d00574d38aed9266e0f199441",
+    "prototype_warm17": "96d8d00bb5ccc882ddc5ef2965c4781ad231766d1a5ea2e35a88e8f75d6bfa06",
+    "measured_support_fold17": "48fac93d5f367d6af64517ec5f0a95286f004d96ce0b0e4f748852424e9dd39d",
+    "ink_evidence_fold17": "50db73c23c23aa70efe97e463b8e4ab2ed2c9c97cacc6ee06867750f0c563ca9",
+    "uniform_teacher_fold17": "5e47bd083af0ffa9ffb983c3d01a80f9c55233155bf9641cae91055db4160f02",
+    "corruption128_fold17": "ade2c961c54fcfc33f4c1198e9696a1c4e3ee4ffcd844ea61594d30f0dc9bcff"
+  }
+}

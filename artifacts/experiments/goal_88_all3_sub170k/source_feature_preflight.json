@@ -1,0 +1,10 @@
+{
+  "params": 141869,
+  "trainable_teacher_weights": 0,
+  "teacher_weights_unchanged": true,
+  "gradient_to_student": true,
+  "synthetic_loss": 3.6922190189361572,
+  "synthetic_optimizer_updates": 0,
+  "reload_mismatches": 0,
+  "n_reload": 19
+}

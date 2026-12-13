@@ -1,0 +1,12 @@
+{
+  "warm_cosine": 0.6332074999809265,
+  "warm_source": 811,
+  "warm_independent": 1060,
+  "prox16_cosine": 0.9210758805274963,
+  "prox16_source": 4007,
+  "prox16_independent": 4055,
+  "exact_cosine": 0.9999998211860657,
+  "exact_source": 4535,
+  "exact_independent": 4536,
+  "n": 4705
+}

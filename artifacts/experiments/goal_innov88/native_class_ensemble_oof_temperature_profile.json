@@ -1,0 +1,37 @@
+{
+  "family": "native_class_ensemble_oof",
+  "scope": "rank-preserving fit on other-fold ordinary OOF probabilities, fixed uniform streaks",
+  "metrics": {
+    "n": 21000,
+    "ordinary_correct": 18444,
+    "ordinary_n": 18920,
+    "ordinary_acc": 0.9748414376321353,
+    "empirical_whole": 0.8896190476190476,
+    "expected_whole": 0.8892910052910052,
+    "nll": 0.288389652967453,
+    "ece15_empirical": 0.00327359181890885,
+    "ece15_uniform_expected": 0.003069950665785838
+  },
+  "log_inverse_temperature_coefficients": [
+    [
+      0.26979224054365053,
+      -0.13625797807149934,
+      -0.3
+    ],
+    [
+      0.28953884810249725,
+      -0.11656725558558076,
+      -0.3
+    ],
+    [
+      0.28868643253789333,
+      -0.12907993317880415,
+      -0.3
+    ],
+    [
+      0.29825369230196963,
+      -0.13170538642703428,
+      -0.3
+    ]
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "previous": {
+    "texture_correct": 896,
+    "ordinary_correct": 4599,
+    "ordinary_nll": 0.0920570184922409
+  },
+  "raster": {
+    "texture_correct": 910,
+    "ordinary_correct": 4609,
+    "ordinary_nll": 0.08650546533164084
+  },
+  "cross_digit": {
+    "texture_correct": 898,
+    "ordinary_correct": 4602,
+    "ordinary_nll": 0.09040007694199576
+  },
+  "added_dir": {
+    "texture_correct": 923,
+    "ordinary_correct": 4605,
+    "ordinary_nll": 0.08884525809623203
+  },
+  "combined": {
+    "texture_correct": 934,
+    "ordinary_correct": 4607,
+    "ordinary_nll": 0.08705289860856219
+  }
+}

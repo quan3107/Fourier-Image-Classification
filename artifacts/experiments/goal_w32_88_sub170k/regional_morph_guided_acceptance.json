@@ -1,0 +1,28 @@
+{
+  "recipe": "regional_morph_guided",
+  "verdict": "GOAL NOT ACHIEVED",
+  "total_correct": 11845,
+  "overall_errors": 1655,
+  "mean_gap_pp": 2.739153700179845,
+  "baseline_mean_gap_pp": 2.8736910613246756,
+  "gates": {
+    "complete_seed_matched_validation": true,
+    "W32_and_under_170000": true,
+    "11880_correct": false,
+    "beats_polar_power_on_both_error_counts_on_every_seed": false,
+    "mean_gap_at_most_2_90": true,
+    "mean_gap_at_or_below_polar_power": true,
+    "all_four_models_in_interleaved_benchmark": true,
+    "interleaved_latency_both_sizes_both_controls_all_seeds": false,
+    "fresh_notebook_both_paths": true,
+    "hardware_backend_policy": true,
+    "ordinary_raw_nll_at_or_below_polar_power": true,
+    "ordinary_raw_nll_below_archived_and_softplus_W48": true,
+    "ordinary_cal_nll_at_or_below_polar_power": true,
+    "ordinary_cal_nll_below_archived_and_softplus_W48": true,
+    "overall_raw_nll_at_or_below_polar_power": true,
+    "overall_raw_nll_below_archived_and_softplus_W48": true,
+    "overall_cal_nll_at_or_below_polar_power": true,
+    "overall_cal_nll_below_archived_and_softplus_W48": true
+  }
+}

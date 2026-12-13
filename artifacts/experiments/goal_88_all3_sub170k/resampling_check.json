@@ -1,0 +1,20 @@
+{
+  "sample_seed": 1759,
+  "n": 2048,
+  "train_only": true,
+  "optimizer_updates": 0,
+  "results": {
+    "linear": {
+      "median_translation_mean_abs_spectral_error": 0.053622014820575714,
+      "median_shift_and_undo_pixel_error": 0.021389007568359375,
+      "warped_teacher_correct": 2012,
+      "warped_student_correct": 1983
+    },
+    "cubic_8bit": {
+      "median_translation_mean_abs_spectral_error": 0.03336019814014435,
+      "median_shift_and_undo_pixel_error": 0.010451133362948895,
+      "warped_teacher_correct": 2012,
+      "warped_student_correct": 1985
+    }
+  }
+}

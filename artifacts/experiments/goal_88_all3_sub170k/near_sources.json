@@ -1,0 +1,103 @@
+{
+  "n": 17953,
+  "candidate_pairs": 48950,
+  "above_0985": 0,
+  "pairs": [
+    {
+      "rows": [
+        6422,
+        12701
+      ],
+      "labels": [
+        "e",
+        "g"
+      ],
+      "cosine": 0.9811144471168518,
+      "second_rotated": true
+    },
+    {
+      "rows": [
+        7503,
+        29880
+      ],
+      "labels": [
+        "g",
+        "f"
+      ],
+      "cosine": 0.9787476062774658,
+      "second_rotated": false
+    },
+    {
+      "rows": [
+        8169,
+        29239
+      ],
+      "labels": [
+        "f",
+        "c"
+      ],
+      "cosine": 0.9783321619033813,
+      "second_rotated": true
+    },
+    {
+      "rows": [
+        11842,
+        26703
+      ],
+      "labels": [
+        "e",
+        "h"
+      ],
+      "cosine": 0.9773910045623779,
+      "second_rotated": true
+    },
+    {
+      "rows": [
+        19297,
+        21353
+      ],
+      "labels": [
+        "d",
+        "k"
+      ],
+      "cosine": 0.9761950969696045,
+      "second_rotated": false
+    },
+    {
+      "rows": [
+        17989,
+        29894
+      ],
+      "labels": [
+        "e",
+        "f"
+      ],
+      "cosine": 0.973691999912262,
+      "second_rotated": false
+    },
+    {
+      "rows": [
+        1633,
+        15242
+      ],
+      "labels": [
+        "e",
+        "g"
+      ],
+      "cosine": 0.971734344959259,
+      "second_rotated": false
+    },
+    {
+      "rows": [
+        8386,
+        13057
+      ],
+      "labels": [
+        "a",
+        "b"
+      ],
+      "cosine": 0.9713194966316223,
+      "second_rotated": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "selection": [
+    true,
+    false,
+    false,
+    false,
+    false
+  ],
+  "synthetic_loss": 3.4858474731445312,
+  "finite_gradients": true,
+  "optimizer_steps": 0,
+  "fresh_reload_mismatches": 0,
+  "n_synthetic": 12
+}

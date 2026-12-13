@@ -1,0 +1,3 @@
+# Streak predictions after model screening
+
+The 37 forensic probes were the original hypothesis family. We separately compared them with the seed-42 classifiers and readouts for which we retained full prediction vectors. Of 83 recorded predictors, the largest streak count was 69/446 from `attention_consensus`. The one-sided, group-preserving permutation p-value was 0.0064 before adjustment and 0.1689 against the maximum over this collection. We used 20,000 permutations. The adjustment describes the recorded predictions. It does not account for all adaptive architecture decisions or establish a population accuracy ceiling.

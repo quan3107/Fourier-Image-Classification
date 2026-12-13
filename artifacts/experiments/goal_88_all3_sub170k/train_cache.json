@@ -1,0 +1,10 @@
+{
+  "chunks": {
+    "train_cache_000.bin": "036aa5099ead1fd134aaf9836a912382f0e596bf7cfbea57fb7766bedebfb4f3",
+    "train_cache_001.bin": "a1c0e43d435ec6d21ce0d4c13fb0749c0abe2069ae18f619718e75615a9f4dbc"
+  },
+  "source_sha256": "c660e04c675ebe5642b68770594a9bb4c898ac4cef924df107c6a2bcca67b0ae",
+  "manifest": "baad48c912822896d0ca2d8c4dc49c41087f2de8ed2e313ecfd5d89eb2c3f2ce",
+  "rows": 21000,
+  "uncompressed_bytes": 86352978
+}

@@ -1,0 +1,23 @@
+{
+  "warm_parameters": 19684,
+  "8": {
+    "source_verified": 4350,
+    "compact_correct": 4495,
+    "verified_cosine": 0.9437070488929749
+  },
+  "16": {
+    "source_verified": 4472,
+    "compact_correct": 4538,
+    "verified_cosine": 0.9726220965385437
+  },
+  "32": {
+    "source_verified": 4503,
+    "compact_correct": 4551,
+    "verified_cosine": 0.9886245727539062
+  },
+  "64": {
+    "source_verified": 4516,
+    "compact_correct": 4558,
+    "verified_cosine": 0.9955509901046753
+  }
+}

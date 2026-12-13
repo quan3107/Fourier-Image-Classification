@@ -1,0 +1,30 @@
+{
+  "fk": {
+    "head": 2,
+    "tv": 0.1345590502023697,
+    "largest_increase": 0.04285476356744766,
+    "increase_cell": [
+      1,
+      2
+    ],
+    "largest_decrease": -0.03263958543539047,
+    "decrease_cell": [
+      0,
+      2
+    ]
+  },
+  "ce": {
+    "head": 1,
+    "tv": 0.23579078912734985,
+    "largest_increase": 0.06017720699310303,
+    "increase_cell": [
+      1,
+      0
+    ],
+    "largest_decrease": -0.07666850835084915,
+    "decrease_cell": [
+      2,
+      1
+    ]
+  }
+}

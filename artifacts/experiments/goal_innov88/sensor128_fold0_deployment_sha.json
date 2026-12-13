@@ -1,0 +1,10 @@
+{
+  "sensor128_fold0_split.keras": "9df336ffb425bf055d0ee9f866fae7360d97b381aca2c0bc32dc8bce84a8f10e",
+  "sensor128_fold0_split_predict_blocked.ipynb": "5b9152540abc9dad785b8ec6ac3f22b92b60ea7b16a74803b11cd23de51dc069",
+  "sensor128_fold0_blocked_timing.json": "533c6f7350fd7b7273428b6c42d98b26f9063538cde786c0c5d7a70523e61bee",
+  "sensor128_fold0_blocked_timing_sha.json": "edd7479f4b0cfa118710fcb14129d7220774c2a5701cfc2403a6c9ff9663254d",
+  "sensor128_fold0_blocked_quiet.json": "8f1da36bf6154939a61391f32b0a3828c99ab8fb62c7f62bc75a7841895dec55",
+  "sensor128_fold0_blocked_quiet_sha.json": "8b185e043d3a110c3f463e2a1ee1e3db16619db969077ab5bc2b150a535f8174",
+  "sensor128_fold0_fresh_train_blocked_full.json": "362725676e281c305a828af4536c135bec9e3a9a38b5b871c4df3a0b64f17432",
+  "sensor128_fold0_fresh_train_blocked_full_sha.json": "7708d363c429d1b8753269a5e48c1f2e481fc7e3d343a818b760c068f794e827"
+}

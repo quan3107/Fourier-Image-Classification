@@ -1,0 +1,11 @@
+{
+  "trainable": 316393,
+  "fit_correct": 13982,
+  "fit_ordinary": 14190,
+  "fit_expected_whole": 0.8987513227513227,
+  "fit_nll": 0.2637684941291809,
+  "held_correct": 4485,
+  "held_ordinary": 4730,
+  "held_expected_whole": 0.8652910052910052,
+  "held_nll": 0.3503759801387787
+}

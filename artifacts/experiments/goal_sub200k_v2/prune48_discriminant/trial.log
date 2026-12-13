@@ -1,0 +1,132 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963205.043047   31893 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795963205.107746   31893 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963207.506604   31893 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1795963210.673950   31893 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1795963210.675591   31893 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1795963211.788130   31893 generator_dataset_op.cc:213] Memory patch applied: M_TRIM_THRESHOLD=128 kb was set.
+I0000 00:00:1795963215.255794   31951 cuda_dnn.cc:461] Loaded cuDNN version 92800
+E0000 00:00:1795963220.647282   31893 node_def_util.cc:682] NodeDef mentions attribute use_unbounded_threadpool which is not in the op definition: Op<name=MapDataset; signature=input_dataset:variant, other_arguments: -> handle:variant; attr=f:func; attr=Targuments:list(type),min=0; attr=output_types:list(type),min=1; attr=output_shapes:list(shape),min=1; attr=use_inter_op_parallelism:bool,default=true; attr=preserve_cardinality:bool,default=false; attr=force_synchronous:bool,default=false; attr=metadata:string,default=""> This may be expected if your graph generating binary is newer  than this binary. Unknown attributes will be ignored. NodeDef: {{node ParallelMapDatasetV2/_15}}
+epoch 10 val 0.8524444699287415
+epoch 20 val 0.8513333201408386
+epoch 30 val 0.8600000143051147
+epoch 40 val 0.8673333525657654
+epoch 50 val 0.870888888835907
+epoch 60 val 0.8733333349227905
+WARNING:tensorflow:AutoGraph could not transform <function forward at 0x780c2d7a3100> and will run it as-is.
+Cause: Unable to locate the source code of <function forward at 0x780c2d7a3100>. Note that functions defined in certain environments, like the interactive Python shell, do not expose their source code. If that is the case, you should define them in a .py source file. If you are certain the code is graph-compatible, wrap the call using @tf.autograph.experimental.do_not_convert. Original error: could not get source code
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+Accuracy: 0.874000
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963449.618415   36711 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795963449.683155   36711 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963452.098587   36711 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1795963454.171519   36711 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1795963454.173139   36711 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+WARNING:tensorflow:AutoGraph could not transform <function forward at 0x7b4ec401ad40> and will run it as-is.
+Cause: Unable to locate the source code of <function forward at 0x7b4ec401ad40>. Note that functions defined in certain environments, like the interactive Python shell, do not expose their source code. If that is the case, you should define them in a .py source file. If you are certain the code is graph-compatible, wrap the call using @tf.autograph.experimental.do_not_convert. Original error: could not get source code
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+I0000 00:00:1795963455.471571   36766 cuda_dnn.cc:461] Loaded cuDNN version 92800
+Accuracy: 0.874000
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963457.666800   36823 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795963457.729644   36823 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963460.076874   36823 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1795963463.400540   36823 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1795963463.402162   36823 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1795963464.984334   36882 cuda_dnn.cc:461] Loaded cuDNN version 92800
+RESULT 42 {'n': 4054, 'correct': 3874, 'errors': 180, 'acc': 0.9555994079921065, 'raw_nll': 0.47694053726571084, 'cal_nll': 0.17168906644007922} {'n': 4500, 'correct': 3933, 'errors': 567, 'acc': 0.874, 'raw_nll': 0.6539938820154922, 'cal_nll': 0.41052944776859224} {'W48': {'device': 'NVIDIA L4', 'batch_size': 128, 'interleaved_blocks': 3, 'iters_per_block': 50, 'end_to_end_decode': True, 'n1_median_ms': 1.7002, 'n1_iqr_ms': 0.0643, 'n1024_median_ms': 26.074, 'n1024_iqr_ms': 0.504, 'throughput_imgs_per_sec': 39272.7}, 'fused_W48': {'device': 'NVIDIA L4', 'batch_size': 128, 'interleaved_blocks': 3, 'iters_per_block': 50, 'end_to_end_decode': True, 'n1_median_ms': 1.4689, 'n1_iqr_ms': 0.0587, 'n1024_median_ms': 25.77, 'n1024_iqr_ms': 0.53, 'throughput_imgs_per_sec': 39736.5}, 'candidate': {'device': 'NVIDIA L4', 'batch_size': 128, 'interleaved_blocks': 3, 'iters_per_block': 50, 'end_to_end_decode': True, 'n1_median_ms': 1.4679, 'n1_iqr_ms': 0.0552, 'n1024_median_ms': 25.25, 'n1024_iqr_ms': 0.483, 'throughput_imgs_per_sec': 40554.2}}
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963482.960275   37015 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795963483.024843   37015 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963485.361758   37015 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1795963488.530821   37015 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1795963488.532443   37015 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1795963489.640649   37015 generator_dataset_op.cc:213] Memory patch applied: M_TRIM_THRESHOLD=128 kb was set.
+I0000 00:00:1795963494.191614   37072 cuda_dnn.cc:461] Loaded cuDNN version 92800
+E0000 00:00:1795963499.539298   37015 node_def_util.cc:682] NodeDef mentions attribute use_unbounded_threadpool which is not in the op definition: Op<name=MapDataset; signature=input_dataset:variant, other_arguments: -> handle:variant; attr=f:func; attr=Targuments:list(type),min=0; attr=output_types:list(type),min=1; attr=output_shapes:list(shape),min=1; attr=use_inter_op_parallelism:bool,default=true; attr=preserve_cardinality:bool,default=false; attr=force_synchronous:bool,default=false; attr=metadata:string,default=""> This may be expected if your graph generating binary is newer  than this binary. Unknown attributes will be ignored. NodeDef: {{node ParallelMapDatasetV2/_15}}
+epoch 10 val 0.8437777757644653
+epoch 20 val 0.840666651725769
+epoch 30 val 0.8622221946716309
+epoch 40 val 0.8666666746139526
+epoch 50 val 0.8673333525657654
+epoch 60 val 0.8668888807296753
+WARNING:tensorflow:AutoGraph could not transform <function forward at 0x7c7cf96b3100> and will run it as-is.
+Cause: Unable to locate the source code of <function forward at 0x7c7cf96b3100>. Note that functions defined in certain environments, like the interactive Python shell, do not expose their source code. If that is the case, you should define them in a .py source file. If you are certain the code is graph-compatible, wrap the call using @tf.autograph.experimental.do_not_convert. Original error: could not get source code
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+Accuracy: 0.867556
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963729.257658   41828 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795963729.323743   41828 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963731.697857   41828 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1795963733.781833   41828 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1795963733.783469   41828 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+WARNING:tensorflow:AutoGraph could not transform <function forward at 0x7dfc896f6d40> and will run it as-is.
+Cause: Unable to locate the source code of <function forward at 0x7dfc896f6d40>. Note that functions defined in certain environments, like the interactive Python shell, do not expose their source code. If that is the case, you should define them in a .py source file. If you are certain the code is graph-compatible, wrap the call using @tf.autograph.experimental.do_not_convert. Original error: could not get source code
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+I0000 00:00:1795963735.101477   41881 cuda_dnn.cc:461] Loaded cuDNN version 92800
+Accuracy: 0.867556
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963737.288007   41940 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795963737.352227   41940 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963739.680692   41940 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1795963742.975960   41940 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1795963742.977619   41940 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1795963744.539249   41997 cuda_dnn.cc:461] Loaded cuDNN version 92800
+RESULT 17 {'n': 4054, 'correct': 3852, 'errors': 202, 'acc': 0.9501726689689196, 'raw_nll': 0.48363515061088663, 'cal_nll': 0.18059683605149882} {'n': 4500, 'correct': 3904, 'errors': 596, 'acc': 0.8675555555555555, 'raw_nll': 0.6620118691886365, 'cal_nll': 0.4214238023556535} {'W48': {'device': 'NVIDIA L4', 'batch_size': 128, 'interleaved_blocks': 3, 'iters_per_block': 50, 'end_to_end_decode': True, 'n1_median_ms': 1.716, 'n1_iqr_ms': 0.0881, 'n1024_median_ms': 25.984, 'n1024_iqr_ms': 0.552, 'throughput_imgs_per_sec': 39408.4}, 'fused_W48': {'device': 'NVIDIA L4', 'batch_size': 128, 'interleaved_blocks': 3, 'iters_per_block': 50, 'end_to_end_decode': True, 'n1_median_ms': 1.4511, 'n1_iqr_ms': 0.0355, 'n1024_median_ms': 25.853, 'n1024_iqr_ms': 0.452, 'throughput_imgs_per_sec': 39608.4}, 'candidate': {'device': 'NVIDIA L4', 'batch_size': 128, 'interleaved_blocks': 3, 'iters_per_block': 50, 'end_to_end_decode': True, 'n1_median_ms': 1.4685, 'n1_iqr_ms': 0.04, 'n1024_median_ms': 25.203, 'n1024_iqr_ms': 0.312, 'throughput_imgs_per_sec': 40630.4}}
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963762.512509   42129 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795963762.573466   42129 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795963764.896286   42129 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1795963768.043355   42129 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1795963768.044974   42129 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1795963769.171851   42129 generator_dataset_op.cc:213] Memory patch applied: M_TRIM_THRESHOLD=128 kb was set.
+I0000 00:00:1795963773.887932   42187 cuda_dnn.cc:461] Loaded cuDNN version 92800
+E0000 00:00:1795963778.991680   42129 node_def_util.cc:682] NodeDef mentions attribute use_unbounded_threadpool which is not in the op definition: Op<name=MapDataset; signature=input_dataset:variant, other_arguments: -> handle:variant; attr=f:func; attr=Targuments:list(type),min=0; attr=output_types:list(type),min=1; attr=output_shapes:list(shape),min=1; attr=use_inter_op_parallelism:bool,default=true; attr=preserve_cardinality:bool,default=false; attr=force_synchronous:bool,default=false; attr=metadata:string,default=""> This may be expected if your graph generating binary is newer  than this binary. Unknown attributes will be ignored. NodeDef: {{node ParallelMapDatasetV2/_15}}
+epoch 10 val 0.8455555438995361
+epoch 20 val 0.8275555372238159
+epoch 30 val 0.867111086845398
+epoch 40 val 0.8655555844306946
+epoch 50 val 0.8697777986526489
+epoch 60 val 0.8715555667877197
+WARNING:tensorflow:AutoGraph could not transform <function forward at 0x7cd37c1ab100> and will run it as-is.
+Cause: Unable to locate the source code of <function forward at 0x7cd37c1ab100>. Note that functions defined in certain environments, like the interactive Python shell, do not expose their source code. If that is the case, you should define them in a .py source file. If you are certain the code is graph-compatible, wrap the call using @tf.autograph.experimental.do_not_convert. Original error: could not get source code
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+Accuracy: 0.871778
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795964008.053489   46941 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795964008.114958   46941 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795964010.505440   46941 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1795964012.586412   46941 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1795964012.588032   46941 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+WARNING:tensorflow:AutoGraph could not transform <function forward at 0x781471d32d40> and will run it as-is.
+Cause: Unable to locate the source code of <function forward at 0x781471d32d40>. Note that functions defined in certain environments, like the interactive Python shell, do not expose their source code. If that is the case, you should define them in a .py source file. If you are certain the code is graph-compatible, wrap the call using @tf.autograph.experimental.do_not_convert. Original error: could not get source code
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+I0000 00:00:1795964013.888851   46993 cuda_dnn.cc:461] Loaded cuDNN version 92800
+Accuracy: 0.871778
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795964016.103368   47054 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795964016.173430   47054 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795964018.495535   47054 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1795964021.784369   47054 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1795964021.785987   47054 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1795964023.345546   47113 cuda_dnn.cc:461] Loaded cuDNN version 92800
+RESULT 29 {'n': 4054, 'correct': 3877, 'errors': 177, 'acc': 0.9563394178589048, 'raw_nll': 0.4716925923983088, 'cal_nll': 0.17474575254574062} {'n': 4500, 'correct': 3923, 'errors': 577, 'acc': 0.8717777777777778, 'raw_nll': 0.6550734447477252, 'cal_nll': 0.4301475719560628} {'W48': {'device': 'NVIDIA L4', 'batch_size': 128, 'interleaved_blocks': 3, 'iters_per_block': 50, 'end_to_end_decode': True, 'n1_median_ms': 1.6769, 'n1_iqr_ms': 0.1241, 'n1024_median_ms': 26.256, 'n1024_iqr_ms': 0.576, 'throughput_imgs_per_sec': 39000.0}, 'fused_W48': {'device': 'NVIDIA L4', 'batch_size': 128, 'interleaved_blocks': 3, 'iters_per_block': 50, 'end_to_end_decode': True, 'n1_median_ms': 1.4369, 'n1_iqr_ms': 0.0578, 'n1024_median_ms': 25.944, 'n1024_iqr_ms': 0.45, 'throughput_imgs_per_sec': 39470.3}, 'candidate': {'device': 'NVIDIA L4', 'batch_size': 128, 'interleaved_blocks': 3, 'iters_per_block': 50, 'end_to_end_decode': True, 'n1_median_ms': 1.4477, 'n1_iqr_ms': 0.053, 'n1024_median_ms': 25.308, 'n1024_iqr_ms': 0.29, 'throughput_imgs_per_sec': 40461.6}}

@@ -1,0 +1,106 @@
+{
+  "selection": "all gates, then feasibility, all control gates, mean accuracy, ordinary errors",
+  "selected": "polar_power",
+  "highest_accuracy": "attention_refined",
+  "recipes": [
+    {
+      "tag": "polar_power",
+      "mean_accuracy": 87.67407407407407,
+      "mean_ordinary_errors": 165.33333333333334,
+      "comparable": true,
+      "speed": true,
+      "errors": true,
+      "nll": true,
+      "ready": true,
+      "achieved": false
+    },
+    {
+      "tag": "polar_inverse",
+      "mean_accuracy": 87.65185185185186,
+      "mean_ordinary_errors": 166.0,
+      "comparable": true,
+      "speed": true,
+      "errors": true,
+      "nll": true,
+      "ready": true,
+      "achieved": false
+    },
+    {
+      "tag": "attention_refined",
+      "mean_accuracy": 87.73333333333333,
+      "mean_ordinary_errors": 163.33333333333334,
+      "comparable": false,
+      "speed": false,
+      "errors": true,
+      "nll": true,
+      "ready": true,
+      "achieved": false
+    },
+    {
+      "tag": "attention_consensus",
+      "mean_accuracy": 87.72592592592594,
+      "mean_ordinary_errors": 162.66666666666666,
+      "comparable": false,
+      "speed": false,
+      "errors": true,
+      "nll": true,
+      "ready": true,
+      "achieved": false
+    },
+    {
+      "tag": "attention",
+      "mean_accuracy": 87.67407407407407,
+      "mean_ordinary_errors": 163.33333333333334,
+      "comparable": false,
+      "speed": false,
+      "errors": true,
+      "nll": true,
+      "ready": true,
+      "achieved": false
+    },
+    {
+      "tag": "attention_xla",
+      "mean_accuracy": 87.67407407407407,
+      "mean_ordinary_errors": 163.33333333333334,
+      "comparable": false,
+      "speed": false,
+      "errors": true,
+      "nll": true,
+      "ready": true,
+      "achieved": false
+    },
+    {
+      "tag": "polar_shallow",
+      "mean_accuracy": 87.6,
+      "mean_ordinary_errors": 171.66666666666666,
+      "comparable": false,
+      "speed": true,
+      "errors": false,
+      "nll": true,
+      "ready": true,
+      "achieved": false
+    },
+    {
+      "tag": "bottleneck_hard",
+      "mean_accuracy": 87.56296296296297,
+      "mean_ordinary_errors": 164.0,
+      "comparable": false,
+      "speed": false,
+      "errors": true,
+      "nll": true,
+      "ready": true,
+      "achieved": false
+    },
+    {
+      "tag": "fusion_polar_feature",
+      "mean_accuracy": 87.51851851851852,
+      "mean_ordinary_errors": 168.0,
+      "comparable": false,
+      "speed": false,
+      "errors": true,
+      "nll": true,
+      "ready": true,
+      "achieved": false
+    }
+  ]
+}

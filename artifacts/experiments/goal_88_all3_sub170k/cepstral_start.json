@@ -1,0 +1,99 @@
+{
+  "n": 828,
+  "training_only": true,
+  "optimizer_updates": 0,
+  "maximum_relative_magnitude_error": 1.6016007811554179e-06,
+  "results": {
+    "noise16": {
+      "mixed_correct": 476,
+      "source_correct": 487,
+      "median_similarity": 0.9645991325378418,
+      "paired_vs_noise16": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gained": 0,
+        "lost": 0,
+        "mcnemar_p": 1.0
+      }
+    },
+    "factor4": {
+      "mixed_correct": 307,
+      "source_correct": 194,
+      "median_similarity": 0.8210622668266296,
+      "paired_vs_noise16": {
+        "difference_pp": -20.41062801932367,
+        "ci95_pp": [
+          -24.27536231884058,
+          -16.545893719806763
+        ],
+        "gained": 66,
+        "lost": 235,
+        "mcnemar_p": 2.1587605094416882e-23
+      }
+    },
+    "factor8": {
+      "mixed_correct": 373,
+      "source_correct": 304,
+      "median_similarity": 0.8927396535873413,
+      "paired_vs_noise16": {
+        "difference_pp": -12.439613526570048,
+        "ci95_pp": [
+          -16.06280193236715,
+          -8.816425120772946
+        ],
+        "gained": 73,
+        "lost": 176,
+        "mcnemar_p": 5.4510159576874456e-11
+      }
+    },
+    "factor16": {
+      "mixed_correct": 468,
+      "source_correct": 471,
+      "median_similarity": 0.9614304304122925,
+      "paired_vs_noise16": {
+        "difference_pp": -0.966183574879227,
+        "ci95_pp": [
+          -4.3478260869565215,
+          2.4154589371980677
+        ],
+        "gained": 94,
+        "lost": 102,
+        "mcnemar_p": 0.6171884623458006
+      }
+    },
+    "noise40": {
+      "mixed_correct": 576,
+      "source_correct": 620,
+      "median_similarity": 0.9970297813415527,
+      "paired_vs_noise16": {
+        "difference_pp": 12.077294685990339,
+        "ci95_pp": [
+          9.541062801932368,
+          14.734299516908212
+        ],
+        "gained": 116,
+        "lost": 16,
+        "mcnemar_p": 6.691287683282994e-20
+      }
+    },
+    "factor40": {
+      "mixed_correct": 576,
+      "source_correct": 620,
+      "median_similarity": 0.9959980249404907,
+      "paired_vs_noise16": {
+        "difference_pp": 12.077294685990339,
+        "ci95_pp": [
+          9.29951690821256,
+          15.096618357487923
+        ],
+        "gained": 130,
+        "lost": 30,
+        "mcnemar_p": 4.861615355627276e-16
+      }
+    }
+  },
+  "limitation": "Spatial teacher trained on these rows; polar probabilities are out of fold."
+}

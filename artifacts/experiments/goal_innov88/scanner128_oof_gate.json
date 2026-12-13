@@ -1,0 +1,47 @@
+{
+  "folds_complete": [
+    0
+  ],
+  "folds": {
+    "0": {
+      "n": 5250,
+      "ordinary_correct": 4597,
+      "ordinary_n": 4730,
+      "ordinary_acc": 0.9718816067653276,
+      "empirical_whole": 0.8881904761904762,
+      "expected_whole": 0.8866243386243385,
+      "nll": 0.30095383524894714,
+      "ece15_empirical": 0.006383952684345699,
+      "ece15_uniform_expected": 0.004817815118208133
+    }
+  },
+  "raw": {
+    "n": 5250,
+    "ordinary_correct": 4597,
+    "ordinary_n": 4730,
+    "ordinary_acc": 0.9718816067653276,
+    "empirical_whole": 0.8881904761904762,
+    "expected_whole": 0.8866243386243385,
+    "nll": 0.30095383524894714,
+    "ece15_empirical": 0.006383952684345699,
+    "ece15_uniform_expected": 0.004817815118208133
+  },
+  "expected_whole_at_10pct": 0.8858045571999059,
+  "ordinary_fit_accuracy": 0.9797744890768146,
+  "ordinary_gap_pp": 0.7892882311486993,
+  "trainable_parameters": [
+    169693
+  ],
+  "gates": {
+    "complete_oof": false,
+    "ordinary_accuracy": true,
+    "expected_whole": true,
+    "raw_ece": false,
+    "ordinary_gap": true,
+    "parameters": true,
+    "fold0_cross_path": false,
+    "latency_at_both_sizes": false,
+    "matching_replay_and_timing": false
+  },
+  "eligible_to_lock": false
+}

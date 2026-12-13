@@ -1,0 +1,18 @@
+{
+  "spatial48": 4301,
+  "teacher48": 4152,
+  "coarse": 4483,
+  "reader_exact": 4501,
+  "spatial128": 4313,
+  "teacher128": 4162,
+  "mix_spatial48": 4525,
+  "oracle_spatial48": 4584,
+  "mix_spatial128": 4528,
+  "oracle_spatial128": 4586,
+  "mix_teacher48": 4406,
+  "oracle_teacher48": 4601,
+  "mix_teacher128": 4384,
+  "oracle_teacher128": 4599,
+  "mix_reader_exact": 4538,
+  "oracle_reader_exact": 4589
+}

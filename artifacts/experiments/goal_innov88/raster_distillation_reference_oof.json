@@ -1,0 +1,18 @@
+{
+  "n": 21000,
+  "ordinary_correct": 18390,
+  "ordinary_n": 18920,
+  "ordinary_acc": 0.9719873150105708,
+  "empirical_whole": 0.8870476190476191,
+  "expected_whole": 0.8867195767195767,
+  "nll": 0.2972174882888794,
+  "ece15_empirical": 0.005866550470391909,
+  "ece15_uniform_expected": 0.005538508306341197,
+  "ordinary_correct_by_fold": [
+    4605,
+    4588,
+    4608,
+    4589
+  ],
+  "expected_at_10pct": 0.8858996946206248
+}

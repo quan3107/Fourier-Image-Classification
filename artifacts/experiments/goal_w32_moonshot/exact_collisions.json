@@ -1,0 +1,34 @@
+{
+  "training": {
+    "images": 21000,
+    "unique": 21000,
+    "repeated_groups": 0,
+    "conflicting_groups": 0,
+    "unavoidable_errors": 0,
+    "empirical_upper_percent": 100.0
+  },
+  "validation": {
+    "images": 4500,
+    "unique": 4500,
+    "repeated_groups": 0,
+    "conflicting_groups": 0,
+    "unavoidable_errors": 0,
+    "empirical_upper_percent": 100.0
+  },
+  "validation_ordinary": {
+    "images": 4054,
+    "unique": 4054,
+    "repeated_groups": 0,
+    "conflicting_groups": 0,
+    "unavoidable_errors": 0,
+    "empirical_upper_percent": 100.0
+  },
+  "validation_streak": {
+    "images": 446,
+    "unique": 446,
+    "repeated_groups": 0,
+    "conflicting_groups": 0,
+    "unavoidable_errors": 0,
+    "empirical_upper_percent": 100.0
+  }
+}

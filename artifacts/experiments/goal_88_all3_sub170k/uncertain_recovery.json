@@ -1,0 +1,205 @@
+{
+  "oof_rows": 18920,
+  "route_by_polar_margin": {
+    "0.1": {
+      "routed": 284,
+      "source_only": 64,
+      "polar_only": 21,
+      "fold_gains": [
+        9,
+        16,
+        11,
+        7
+      ]
+    },
+    "0.2": {
+      "routed": 442,
+      "source_only": 109,
+      "polar_only": 41,
+      "fold_gains": [
+        16,
+        20,
+        16,
+        16
+      ]
+    },
+    "0.3": {
+      "routed": 580,
+      "source_only": 140,
+      "polar_only": 52,
+      "fold_gains": [
+        21,
+        28,
+        24,
+        15
+      ]
+    },
+    "0.4": {
+      "routed": 730,
+      "source_only": 170,
+      "polar_only": 63,
+      "fold_gains": [
+        26,
+        32,
+        30,
+        19
+      ]
+    },
+    "0.5": {
+      "routed": 881,
+      "source_only": 201,
+      "polar_only": 74,
+      "fold_gains": [
+        30,
+        37,
+        33,
+        27
+      ]
+    },
+    "0.6": {
+      "routed": 1034,
+      "source_only": 218,
+      "polar_only": 86,
+      "fold_gains": [
+        31,
+        37,
+        35,
+        29
+      ]
+    },
+    "0.7": {
+      "routed": 1268,
+      "source_only": 250,
+      "polar_only": 95,
+      "fold_gains": [
+        34,
+        43,
+        39,
+        39
+      ]
+    },
+    "0.8": {
+      "routed": 1574,
+      "source_only": 277,
+      "polar_only": 112,
+      "fold_gains": [
+        36,
+        43,
+        38,
+        48
+      ]
+    }
+  },
+  "n_query": 512,
+  "margin_limit": 0.5,
+  "out_of_fold_polar_correct": 211,
+  "out_of_fold_source_correct": 280,
+  "full_teacher_on_true_source": {
+    "correct": 408,
+    "source_only": 207,
+    "polar_only": 10
+  },
+  "small_library_size": 72,
+  "group_overlap": 0,
+  "partial_source_recognition": {
+    "estimated": {
+      "2": {
+        "correct": 125,
+        "source_only": 57,
+        "polar_only": 143
+      },
+      "4": {
+        "correct": 150,
+        "source_only": 67,
+        "polar_only": 128
+      },
+      "8": {
+        "correct": 231,
+        "source_only": 114,
+        "polar_only": 94
+      },
+      "16": {
+        "correct": 314,
+        "source_only": 164,
+        "polar_only": 61
+      },
+      "32": {
+        "correct": 356,
+        "source_only": 185,
+        "polar_only": 40
+      },
+      "64": {
+        "correct": 369,
+        "source_only": 188,
+        "polar_only": 30
+      }
+    },
+    "known": {
+      "2": {
+        "correct": 133,
+        "source_only": 62,
+        "polar_only": 140
+      },
+      "4": {
+        "correct": 153,
+        "source_only": 72,
+        "polar_only": 130
+      },
+      "8": {
+        "correct": 238,
+        "source_only": 117,
+        "polar_only": 90
+      },
+      "16": {
+        "correct": 338,
+        "source_only": 177,
+        "polar_only": 50
+      },
+      "32": {
+        "correct": 366,
+        "source_only": 188,
+        "polar_only": 33
+      },
+      "64": {
+        "correct": 386,
+        "source_only": 197,
+        "polar_only": 22
+      }
+    },
+    "estimated_fixed_initial": {
+      "2": {
+        "correct": 59,
+        "source_only": 40,
+        "polar_only": 192
+      },
+      "4": {
+        "correct": 78,
+        "source_only": 41,
+        "polar_only": 174
+      },
+      "8": {
+        "correct": 162,
+        "source_only": 80,
+        "polar_only": 129
+      },
+      "16": {
+        "correct": 281,
+        "source_only": 147,
+        "polar_only": 77
+      },
+      "32": {
+        "correct": 329,
+        "source_only": 171,
+        "polar_only": 53
+      },
+      "64": {
+        "correct": 355,
+        "source_only": 184,
+        "polar_only": 40
+      }
+    }
+  },
+  "training_only": true,
+  "optimizer_updates": 0,
+  "limitation": "The frozen source classifier for partial reconstructions trained on these queries. Only the stored paired OOF scores are held out."
+}

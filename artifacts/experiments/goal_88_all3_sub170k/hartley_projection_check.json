@@ -1,0 +1,6 @@
+{
+  "inputs": 11,
+  "maximum_pixel_error": 1.7075799405574799e-06,
+  "maximum_magnitude_error": 1.9481691069245244e-05,
+  "optimizer_steps": 0
+}

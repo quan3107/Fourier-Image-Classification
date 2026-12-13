@@ -1,0 +1,11 @@
+{
+  "numerical_max_delta": 4.172325134277344e-07,
+  "gradient_norm": 0.15792854130268097,
+  "all_streak_and_one_ordinary_loss": 0,
+  "streak_gradient": 0,
+  "synthetic_batch_loss": 3.4401133060455322,
+  "optimizer_updates": 0,
+  "fresh_reload_mismatches": 0,
+  "synthetic_n": 19,
+  "deployed_params": 156169
+}

@@ -1,0 +1,151 @@
+{
+  "n": 828,
+  "membership": "training rows with out-of-fold polar margin below 0.5 and verified sources",
+  "seed": 42,
+  "optimizer_updates": 0,
+  "polar_correct": 348,
+  "tightened": 633,
+  "clipped": 17,
+  "exact_boxes": 319,
+  "results": {
+    "fixed": {
+      "4": {
+        "source_correct": 133,
+        "mixed_correct": 284,
+        "gains": 91,
+        "losses": 155,
+        "median_similarity": 0.7872045040130615,
+        "mixed_nll": 1.7299314737319946
+      },
+      "8": {
+        "source_correct": 273,
+        "mixed_correct": 363,
+        "gains": 126,
+        "losses": 111,
+        "median_similarity": 0.8764236569404602,
+        "mixed_nll": 1.4685838222503662
+      },
+      "16": {
+        "source_correct": 441,
+        "mixed_correct": 448,
+        "gains": 174,
+        "losses": 74,
+        "median_similarity": 0.9517602920532227,
+        "mixed_nll": 1.1885250806808472
+      }
+    },
+    "estimated": {
+      "4": {
+        "source_correct": 159,
+        "mixed_correct": 295,
+        "gains": 90,
+        "losses": 143,
+        "median_similarity": 0.810065507888794,
+        "mixed_nll": 1.640770673751831,
+        "paired_vs_fixed": {
+          "difference_pp": 1.328502415458937,
+          "ci95_pp": [
+            -1.8115942028985508,
+            4.3478260869565215
+          ],
+          "gained": 94,
+          "lost": 83,
+          "mcnemar_p": 0.4523583023636841
+        }
+      },
+      "8": {
+        "source_correct": 308,
+        "mixed_correct": 371,
+        "gains": 144,
+        "losses": 121,
+        "median_similarity": 0.8942480087280273,
+        "mixed_nll": 1.4033706188201904,
+        "paired_vs_fixed": {
+          "difference_pp": 0.966183574879227,
+          "ci95_pp": [
+            -2.1739130434782608,
+            3.9855072463768115
+          ],
+          "gained": 88,
+          "lost": 80,
+          "mcnemar_p": 0.5892869358592503
+        }
+      },
+      "16": {
+        "source_correct": 488,
+        "mixed_correct": 476,
+        "gains": 207,
+        "losses": 79,
+        "median_similarity": 0.9645187854766846,
+        "mixed_nll": 1.084585428237915,
+        "paired_vs_fixed": {
+          "difference_pp": 3.3816425120772946,
+          "ci95_pp": [
+            0.6038647342995169,
+            6.280193236714976
+          ],
+          "gained": 89,
+          "lost": 61,
+          "mcnemar_p": 0.027152590737646025
+        }
+      }
+    },
+    "oracle": {
+      "4": {
+        "source_correct": 172,
+        "mixed_correct": 291,
+        "gains": 94,
+        "losses": 151,
+        "median_similarity": 0.8158526420593262,
+        "mixed_nll": 1.641144871711731,
+        "paired_vs_fixed": {
+          "difference_pp": 0.8454106280193237,
+          "ci95_pp": [
+            -2.657004830917874,
+            4.3478260869565215
+          ],
+          "gained": 109,
+          "lost": 102,
+          "mcnemar_p": 0.679664780215053
+        }
+      },
+      "8": {
+        "source_correct": 330,
+        "mixed_correct": 391,
+        "gains": 162,
+        "losses": 119,
+        "median_similarity": 0.8958992958068848,
+        "mixed_nll": 1.3575310707092285,
+        "paired_vs_fixed": {
+          "difference_pp": 3.3816425120772946,
+          "ci95_pp": [
+            0.0,
+            6.642512077294686
+          ],
+          "gained": 114,
+          "lost": 86,
+          "mcnemar_p": 0.05596574049426471
+        }
+      },
+      "16": {
+        "source_correct": 497,
+        "mixed_correct": 486,
+        "gains": 207,
+        "losses": 69,
+        "median_similarity": 0.9659676551818848,
+        "mixed_nll": 1.0636951923370361,
+        "paired_vs_fixed": {
+          "difference_pp": 4.5893719806763285,
+          "ci95_pp": [
+            1.6908212560386473,
+            7.608695652173913
+          ],
+          "gained": 102,
+          "lost": 64,
+          "mcnemar_p": 0.003946689209713882
+        }
+      }
+    }
+  },
+  "limitation": "The spatial teacher trained on these rows. Oracle boxes use the training source."
+}

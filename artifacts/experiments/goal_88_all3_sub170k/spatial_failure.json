@@ -1,0 +1,1 @@
+{"error": "CalledProcessError", "message": "Command '['/usr/bin/python3', '-u', 'experiment.py', 'regional_conditional', '42', '85']' returned non-zero exit status 1."}

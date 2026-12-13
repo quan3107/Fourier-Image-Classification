@@ -1,0 +1,17 @@
+{
+  "n": 5250,
+  "batched_vs_saved": 0,
+  "direct_vs_saved": 0,
+  "singleton_vs_batched": 1,
+  "batched_vs_direct": 0,
+  "mismatch_training_offsets": [
+    5249
+  ],
+  "native_singleton_vs_batched": 1,
+  "native_singleton_mismatch_offsets": [
+    5249
+  ],
+  "keras_sha256": "9df336ffb425bf055d0ee9f866fae7360d97b381aca2c0bc32dc8bce84a8f10e",
+  "notebook_sha256": "5b9152540abc9dad785b8ec6ac3f22b92b60ea7b16a74803b11cd23de51dc069",
+  "scope": "5250 grouped train Fold 0 rows, isolated Jupyter kernel, assignment dataset and split manifest denied"
+}

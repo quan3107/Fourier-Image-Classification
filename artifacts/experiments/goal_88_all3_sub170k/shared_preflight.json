@@ -1,0 +1,22 @@
+{
+  "regional_shared": {
+    "training_params": 179969,
+    "loss": 2.1991260051727295,
+    "logits_per_training_input": 18,
+    "exported_trainable_params": 156169,
+    "exported_inputs": 1,
+    "fresh_reload_mismatches": 0,
+    "n_synthetic": 12,
+    "optimizer_updates": 0
+  },
+  "regional_shared_mix": {
+    "training_params": 179969,
+    "loss": 2.199871063232422,
+    "logits_per_training_input": 27,
+    "exported_trainable_params": 156169,
+    "exported_inputs": 1,
+    "fresh_reload_mismatches": 0,
+    "n_synthetic": 12,
+    "optimizer_updates": 0
+  }
+}

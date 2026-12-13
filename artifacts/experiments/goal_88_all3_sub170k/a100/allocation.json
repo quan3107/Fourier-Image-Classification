@@ -1,0 +1,136 @@
+[
+  {
+    "utc": "2026-11-30T14:37:20.625994+00:00",
+    "accelerator": "A100",
+    "backoff": 30,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T14:38:37.833663+00:00",
+    "accelerator": "A100",
+    "backoff": 45,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T14:40:07.042172+00:00",
+    "accelerator": "A100",
+    "high_ram": true,
+    "backoff": 30,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T14:41:23.993273+00:00",
+    "accelerator": "A100",
+    "high_ram": false,
+    "backoff": 45,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T14:42:56.324844+00:00",
+    "accelerator": "A100",
+    "high_ram": true,
+    "backoff": 60,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T14:44:43.251818+00:00",
+    "accelerator": "A100",
+    "high_ram": false,
+    "backoff": 75,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T14:46:45.555014+00:00",
+    "accelerator": "A100",
+    "high_ram": true,
+    "backoff": 90,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T14:49:02.486890+00:00",
+    "accelerator": "A100",
+    "high_ram": false,
+    "backoff": 105,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T14:51:34.717526+00:00",
+    "accelerator": "A100",
+    "high_ram": true,
+    "backoff": 120,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T14:54:06.645002+00:00",
+    "accelerator": "A100",
+    "high_ram": false,
+    "backoff": 120,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T14:56:38.903353+00:00",
+    "accelerator": "A100",
+    "high_ram": true,
+    "backoff": 120,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T14:59:10.845551+00:00",
+    "accelerator": "A100",
+    "high_ram": false,
+    "backoff": 120,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T15:01:42.831364+00:00",
+    "accelerator": "A100",
+    "high_ram": true,
+    "backoff": 120,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T15:04:14.798287+00:00",
+    "accelerator": "A100",
+    "high_ram": false,
+    "backoff": 120,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T15:06:47.408238+00:00",
+    "accelerator": "A100",
+    "high_ram": true,
+    "backoff": 120,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T15:09:19.476004+00:00",
+    "accelerator": "A100",
+    "high_ram": false,
+    "backoff": 120,
+    "outcome": "capacity",
+    "exit": 1
+  },
+  {
+    "utc": "2026-11-30T15:11:51.424152+00:00",
+    "accelerator": "A100",
+    "high_ram": true,
+    "backoff": 120,
+    "outcome": "capacity",
+    "exit": 1
+  }
+]

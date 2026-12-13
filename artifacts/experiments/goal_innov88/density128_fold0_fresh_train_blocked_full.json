@@ -1,0 +1,8 @@
+{
+  "n": 0,
+  "status": "skipped_after_failed_latency",
+  "scope": "Grouped training Fold 0",
+  "keras_sha256": "abe43e7c4fe2e18d20199278f9c98b806cd3fe97c3c16a58816feeeda84895c9",
+  "notebook_sha256": "935f972c93742d49e349803ba06e02c900aa08ee117223487fe8b9ae7977e1f0",
+  "timing_sha256": "43d52790bbd886ebbf3c137b80f3a64cc92da7fdb60ca2e94084d93ca7e9fcd8"
+}

@@ -1,0 +1,22 @@
+{
+  "geometric": {
+    "correct": 4590,
+    "ordinary_nll": 0.09799140913702135
+  },
+  "arithmetic": {
+    "correct": 4589,
+    "ordinary_nll": 0.09744523041400875
+  },
+  "balanced": {
+    "correct": 4590,
+    "ordinary_nll": 0.09760681572999838
+  },
+  "native_direction": {
+    "correct": 4593,
+    "ordinary_nll": 0.0962282137860391
+  },
+  "native_consensus": {
+    "correct": 4593,
+    "ordinary_nll": 0.09314597958679278
+  }
+}

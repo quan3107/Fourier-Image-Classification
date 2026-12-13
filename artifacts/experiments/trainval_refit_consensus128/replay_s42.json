@@ -1,0 +1,30 @@
+{
+  "rows": 4500,
+  "mismatch_counts": {
+    "notebook_batch": 0,
+    "notebook_single": 1,
+    "asset_batch": 0,
+    "asset_single": 1,
+    "notebook_single_vs_batch": 1,
+    "asset_single_vs_batch": 1
+  },
+  "mismatch_offsets": {
+    "notebook_batch": [],
+    "notebook_single": [
+      870
+    ],
+    "asset_batch": [],
+    "asset_single": [
+      870
+    ],
+    "notebook_single_vs_batch": [
+      870
+    ],
+    "asset_single_vs_batch": [
+      870
+    ]
+  },
+  "model_sha256": "d36b2b870220580c1a44f8a26fcde766d92d2d57c207bab520d767ab3fa75838",
+  "notebook_sha256": "d56fb33916c1672cc15404dcbc2dfe2648092ff7c09528db4c842b4c8b79d1e9",
+  "request_sha256": "7c0d8a81958bf3e00d509359f6040d66d40ac08ef10a0e18f396ef483e199ec3"
+}

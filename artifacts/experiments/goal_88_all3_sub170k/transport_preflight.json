@@ -1,0 +1,81 @@
+{
+  "geometry": {
+    "translated_halfway_centroid_shift": [
+      1.9999977629577312,
+      -1.500000501771238
+    ],
+    "mass_error": 0.0
+  },
+  "recognition": {
+    "sample_seed": 4873,
+    "training_only": true,
+    "count": 3000,
+    "teacher_seed": 42,
+    "original_correct": 2967,
+    "morphed_correct": 2911,
+    "changed_predictions": 106,
+    "per_class": {
+      "a": [
+        324,
+        318,
+        320
+      ],
+      "b": [
+        349,
+        341,
+        335
+      ],
+      "c": [
+        325,
+        322,
+        323
+      ],
+      "d": [
+        340,
+        340,
+        336
+      ],
+      "e": [
+        333,
+        330,
+        323
+      ],
+      "f": [
+        306,
+        301,
+        296
+      ],
+      "g": [
+        370,
+        370,
+        364
+      ],
+      "h": [
+        313,
+        308,
+        295
+      ],
+      "k": [
+        340,
+        337,
+        319
+      ]
+    }
+  },
+  "pipeline": {
+    "regional_transport": {
+      "loss": 2.1682803630828857,
+      "finite_gradients": true,
+      "synthetic_reload_mismatches": 0,
+      "synthetic_n": 19,
+      "optimizer_steps": 0
+    },
+    "regional_transport_strong": {
+      "loss": 2.166862726211548,
+      "finite_gradients": true,
+      "synthetic_reload_mismatches": 0,
+      "synthetic_n": 19,
+      "optimizer_steps": 0
+    }
+  }
+}

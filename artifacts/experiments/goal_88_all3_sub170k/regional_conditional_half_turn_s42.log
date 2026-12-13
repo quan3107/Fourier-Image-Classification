@@ -1,0 +1,31 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796132856.095301    6093 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796132856.163130    6093 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796132858.541566    6093 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+NVIDIA L4
+W0000 00:00:1796132861.397198    6093 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1796132861.398808    6093 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 20833 MB memory:  -> device: 0, name: NVIDIA L4, pci bus id: 0000:00:03.0, compute capability: 8.9
+I0000 00:00:1796132873.112532    6143 cuda_dnn.cc:461] Loaded cuDNN version 92800
+regional_exact 10 0.5296472907066345
+regional_exact 20 0.49138301610946655
+regional_exact 30 0.45279592275619507
+regional_exact 40 0.43973904848098755
+regional_exact 50 0.4194210469722748
+regional_exact 60 0.4040415585041046
+regional_exact 70 0.400188684463501
+regional_exact 80 0.39360445737838745
+I0000 00:00:1796133138.938245    6151 service.cc:153] XLA service 0x42a3cd70 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+I0000 00:00:1796133138.938292    6151 service.cc:161]   StreamExecutor [0]: NVIDIA L4, Compute Capability 8.9 (Driver: 13.0.0; Runtime: 12.9.0; Toolkit: 12.5.0; DNN: 9.28.0)
+I0000 00:00:1796133138.960317    6151 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+I0000 00:00:1796133139.365070    6151 dot_merger.cc:481] Merging Dots in computation: cond_while_body_124178_const_0_rearrange_0__.42.clone
+I0000 00:00:1796133140.005584    6151 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1796133144.880186    6151 device_compiler.h:208] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+I0000 00:00:1796133146.714288    6140 dot_merger.cc:481] Merging Dots in computation: cond_while_body_125878_const_0_rearrange_0__.42.clone
+I0000 00:00:1796133146.853322    6140 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1796133147.039170    6140 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1796133147.209471    6140 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1796133153.157895    6140 dot_merger.cc:481] Merging Dots in computation: cond_while_body_125878_const_0_rearrange_0__.42.clone
+I0000 00:00:1796133153.985230    6140 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+regional_conditional_half_turn_s42 3963 151

@@ -1,0 +1,338 @@
+{
+  "family": "consensus128",
+  "seeds": [
+    42,
+    17,
+    29
+  ],
+  "metrics": [
+    {
+      "seed": 42,
+      "raw": {
+        "n": 4500,
+        "ordinary_correct": 3950,
+        "ordinary_n": 4058,
+        "ordinary_acc": 0.9733859043863973,
+        "empirical_whole": 0.8884444444444445,
+        "expected_whole": 0.8886913580246915,
+        "nll": 0.29015809297561646,
+        "ece15_empirical": 0.005054507518808047,
+        "ece15_uniform_expected": 0.004807593938561133
+      },
+      "calibrated": {
+        "n": 4500,
+        "ordinary_correct": 3950,
+        "ordinary_n": 4058,
+        "ordinary_acc": 0.9733859043863973,
+        "empirical_whole": 0.8884444444444445,
+        "expected_whole": 0.8886913580246915,
+        "nll": 0.2895863652229309,
+        "ece15_empirical": 0.004908646817008654,
+        "ece15_uniform_expected": 0.004661733236761741
+      },
+      "temperature": 1.0,
+      "rank_profile": [
+        -0.1015565325811483,
+        -0.17842863987258067,
+        -0.004072766968115714
+      ],
+      "trainable_parameters": 169846,
+      "fit_ordinary_n": 18920,
+      "fit_ordinary_correct": 18551,
+      "ordinary_gap_pp": 0.7110924366245386,
+      "paired": {
+        "W48": {
+          "all": {
+            "n": 4500,
+            "groups": 4500,
+            "gained": 144,
+            "lost": 75,
+            "mcnemar_exact_p": 3.6307473827520983e-06,
+            "paired_change_pp": 1.5333333333333334,
+            "group_95pct_pp": [
+              0.8888888888888888,
+              2.1777777777777776
+            ]
+          },
+          "ordinary": {
+            "n": 4058,
+            "groups": 4058,
+            "gained": 99,
+            "lost": 20,
+            "mcnemar_exact_p": 9.20254356955225e-14,
+            "paired_change_pp": 1.9467718087727945,
+            "group_95pct_pp": [
+              1.429275505174963,
+              2.488910793494332
+            ]
+          },
+          "model_sha256": "af0bf1f8e8b55731409f9ac5a0c883c62cc62c1f445f07ecb25aeeeb27196b17"
+        },
+        "Cropped_Hartley": {
+          "all": {
+            "n": 4500,
+            "groups": 4500,
+            "gained": 110,
+            "lost": 72,
+            "mcnemar_exact_p": 0.005942580538128379,
+            "paired_change_pp": 0.8444444444444444,
+            "group_95pct_pp": [
+              0.26666666666666666,
+              1.4222222222222223
+            ]
+          },
+          "ordinary": {
+            "n": 4058,
+            "groups": 4058,
+            "gained": 66,
+            "lost": 16,
+            "mcnemar_exact_p": 2.251979591393417e-08,
+            "paired_change_pp": 1.232134056185313,
+            "group_95pct_pp": [
+              0.8132084770823066,
+              1.6757023164120257
+            ]
+          },
+          "model_sha256": "a118af28c9f3c3753b79ade2c5df520c2572c0ad419d7376004a2f8b0aaab183"
+        }
+      },
+      "gates": {
+        "ordinary_accuracy": true,
+        "whole_accuracy": true,
+        "expected_whole": true,
+        "ordinary_gap": true,
+        "parameters": true,
+        "calibrated_nll": true,
+        "direct_notebook_consistency": true,
+        "raw_ece": true,
+        "calibrated_ece": true,
+        "latency_at_both_sizes": true,
+        "matching_model_and_notebook": true,
+        "isolated_cross_path": true
+      },
+      "direct_notebook_disagreements": 0,
+      "lock_sha256": "c4f383307ac2186d817c31f2f444aeab4d0fc2301f69a956bf26121698fabc47",
+      "all_seed_gates_pass": true
+    },
+    {
+      "seed": 17,
+      "raw": {
+        "n": 4500,
+        "ordinary_correct": 3958,
+        "ordinary_n": 4058,
+        "ordinary_acc": 0.9753573188762937,
+        "empirical_whole": 0.8902222222222222,
+        "expected_whole": 0.8904691358024692,
+        "nll": 0.28618425130844116,
+        "ece15_empirical": 0.0030324849867158464,
+        "ece15_uniform_expected": 0.002934369507579156
+      },
+      "calibrated": {
+        "n": 4500,
+        "ordinary_correct": 3958,
+        "ordinary_n": 4058,
+        "ordinary_acc": 0.9753573188762937,
+        "empirical_whole": 0.8902222222222222,
+        "expected_whole": 0.8904691358024692,
+        "nll": 0.28615832328796387,
+        "ece15_empirical": 0.004707062795758247,
+        "ece15_uniform_expected": 0.004460149215511334
+      },
+      "temperature": 1.0,
+      "rank_profile": [
+        -0.1015565325811483,
+        -0.17842863987258067,
+        -0.004072766968115714
+      ],
+      "trainable_parameters": 169846,
+      "fit_ordinary_n": 18920,
+      "fit_ordinary_correct": 18550,
+      "ordinary_gap_pp": 0.5086655753727354,
+      "paired": {
+        "W48": {
+          "all": {
+            "n": 4500,
+            "groups": 4500,
+            "gained": 164,
+            "lost": 57,
+            "mcnemar_exact_p": 3.4137876815260985e-13,
+            "paired_change_pp": 2.3777777777777778,
+            "group_95pct_pp": [
+              1.7333333333333334,
+              3.022222222222222
+            ]
+          },
+          "ordinary": {
+            "n": 4058,
+            "groups": 4058,
+            "gained": 128,
+            "lost": 20,
+            "mcnemar_exact_p": 1.8041385810152942e-20,
+            "paired_change_pp": 2.661409561360276,
+            "group_95pct_pp": [
+              2.094627895515032,
+              3.2528339083292264
+            ]
+          },
+          "model_sha256": "5b8aa680f6ea3eb6907b8a447471f00d6cd7ae9b560918c6163a22e9c615765a"
+        },
+        "Cropped_Hartley": {
+          "all": {
+            "n": 4500,
+            "groups": 4500,
+            "gained": 107,
+            "lost": 74,
+            "mcnemar_exact_p": 0.01713979517838484,
+            "paired_change_pp": 0.7333333333333333,
+            "group_95pct_pp": [
+              0.15555555555555556,
+              1.3111111111111111
+            ]
+          },
+          "ordinary": {
+            "n": 4058,
+            "groups": 4058,
+            "gained": 59,
+            "lost": 20,
+            "mcnemar_exact_p": 1.2967077325175125e-05,
+            "paired_change_pp": 0.9610645638245441,
+            "group_95pct_pp": [
+              0.5421389847215377,
+              1.3799901429275505
+            ]
+          },
+          "model_sha256": "c50496957dfcbb5578d091842ae2d6a7a1f4d52bd4eeaaef0154d9c5468eedf0"
+        }
+      },
+      "gates": {
+        "ordinary_accuracy": true,
+        "whole_accuracy": true,
+        "expected_whole": true,
+        "ordinary_gap": true,
+        "parameters": true,
+        "calibrated_nll": true,
+        "direct_notebook_consistency": true,
+        "raw_ece": true,
+        "calibrated_ece": true,
+        "latency_at_both_sizes": true,
+        "matching_model_and_notebook": true,
+        "isolated_cross_path": false
+      },
+      "direct_notebook_disagreements": 0,
+      "lock_sha256": "c4f383307ac2186d817c31f2f444aeab4d0fc2301f69a956bf26121698fabc47",
+      "all_seed_gates_pass": false
+    },
+    {
+      "seed": 29,
+      "raw": {
+        "n": 4500,
+        "ordinary_correct": 3959,
+        "ordinary_n": 4058,
+        "ordinary_acc": 0.9756037456875308,
+        "empirical_whole": 0.8904444444444445,
+        "expected_whole": 0.8906913580246913,
+        "nll": 0.2873077392578125,
+        "ece15_empirical": 0.003930507323808141,
+        "ece15_uniform_expected": 0.0037396609715105575
+      },
+      "calibrated": {
+        "n": 4500,
+        "ordinary_correct": 3959,
+        "ordinary_n": 4058,
+        "ordinary_acc": 0.9756037456875308,
+        "empirical_whole": 0.8904444444444445,
+        "expected_whole": 0.8906913580246913,
+        "nll": 0.2871580719947815,
+        "ece15_empirical": 0.003895078463686837,
+        "ece15_uniform_expected": 0.003834088336906315
+      },
+      "temperature": 1.0,
+      "rank_profile": [
+        -0.1015565325811483,
+        -0.17842863987258067,
+        -0.004072766968115714
+      ],
+      "trainable_parameters": 169846,
+      "fit_ordinary_n": 18920,
+      "fit_ordinary_correct": 18537,
+      "ordinary_gap_pp": 0.41531253484099473,
+      "paired": {
+        "W48": {
+          "all": {
+            "n": 4500,
+            "groups": 4500,
+            "gained": 147,
+            "lost": 64,
+            "mcnemar_exact_p": 1.0778279744408457e-08,
+            "paired_change_pp": 1.8444444444444446,
+            "group_95pct_pp": [
+              1.2222222222222223,
+              2.466666666666667
+            ]
+          },
+          "ordinary": {
+            "n": 4058,
+            "groups": 4058,
+            "gained": 103,
+            "lost": 18,
+            "mcnemar_exact_p": 1.1583151673693543e-15,
+            "paired_change_pp": 2.094627895515032,
+            "group_95pct_pp": [
+              1.5771315919172006,
+              2.6367668802365696
+            ]
+          },
+          "model_sha256": "4c86481f14cc0e310681e0654e7cc6e60ded753ceaa56b27fa832789ded7fd74"
+        },
+        "Cropped_Hartley": {
+          "all": {
+            "n": 4500,
+            "groups": 4500,
+            "gained": 111,
+            "lost": 74,
+            "mcnemar_exact_p": 0.007953726816147708,
+            "paired_change_pp": 0.8222222222222222,
+            "group_95pct_pp": [
+              0.24444444444444444,
+              1.4222222222222223
+            ]
+          },
+          "ordinary": {
+            "n": 4058,
+            "groups": 4058,
+            "gained": 66,
+            "lost": 19,
+            "mcnemar_exact_p": 3.040683333139466e-07,
+            "paired_change_pp": 1.1582060128141942,
+            "group_95pct_pp": [
+              0.7146377525874815,
+              1.6017742730409068
+            ]
+          },
+          "model_sha256": "f609ee9a82e48594af61349d7cb0ac5a06197a84aa46e37b81ff786d27013530"
+        }
+      },
+      "gates": {
+        "ordinary_accuracy": true,
+        "whole_accuracy": true,
+        "expected_whole": true,
+        "ordinary_gap": true,
+        "parameters": true,
+        "calibrated_nll": true,
+        "direct_notebook_consistency": true,
+        "raw_ece": true,
+        "calibrated_ece": true,
+        "latency_at_both_sizes": true,
+        "matching_model_and_notebook": true,
+        "isolated_cross_path": true
+      },
+      "direct_notebook_disagreements": 0,
+      "lock_sha256": "c4f383307ac2186d817c31f2f444aeab4d0fc2301f69a956bf26121698fabc47",
+      "all_seed_gates_pass": true
+    }
+  ],
+  "status": "LOCKED_VALIDATION_GATE_FAILED",
+  "test_membership": "sealed",
+  "validation": "shared pre-holdout benchmark",
+  "runtime": "p1-l4-neon-beast"
+}

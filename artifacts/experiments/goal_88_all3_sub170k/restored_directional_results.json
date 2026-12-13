@@ -1,0 +1,9 @@
+{
+  "oof.npz": "09440a431513e037ecb3328c637526f6a9b41b21894645768d12c1e86f3233c5",
+  "source_teacher_s42.json": "2854d6348ff115accd2da08036e0bd0d9875637a1a5ec353230fa30621324104",
+  "source_teacher_s42.keras": "7b59f6049a0e24725007359e6caa3e4dba05404a3294a4c874fd0cd0913413c4",
+  "source_teacher_s42_scores.npz": "4e6c664176b23bff0f997f1ab35fafe1ca427773486ee01e191d5a1c2dc1817a",
+  "train_cache.json": "7f1f15388d3163ff0e7907847de6aefcd53e8d125236cb81e6b8c6dd4366d23d",
+  "train_cache_000.bin": "036aa5099ead1fd134aaf9836a912382f0e596bf7cfbea57fb7766bedebfb4f3",
+  "train_cache_001.bin": "a1c0e43d435ec6d21ce0d4c13fb0749c0abe2069ae18f619718e75615a9f4dbc"
+}

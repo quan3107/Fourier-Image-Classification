@@ -1,0 +1,22 @@
+{
+  "regional_specialist_axes_guided": {
+    "trainable_params": 169562,
+    "n_synthetic": 12,
+    "optimizer_updates": 0,
+    "reload_label_mismatches": 0,
+    "folding_max_error": 2.4437904357910156e-06,
+    "feature_batches": [
+      192,
+      5
+    ],
+    "specialist_loss": [
+      3.847877025604248
+    ],
+    "selected_training_views": 2561,
+    "available_training_views": 2561,
+    "base_correct_selected": 429,
+    "mixed_target_correct_selected": 429,
+    "target_gains_selected": 0,
+    "target_losses_selected": 0
+  }
+}

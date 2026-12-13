@@ -1,0 +1,16 @@
+{
+  "sample_seed": 4207,
+  "n": 4096,
+  "triangles": 129,
+  "max_change_shift_and_half_turn": 1.3113021850585938e-06,
+  "between_class_fraction": 0.12683959181720053,
+  "shuffled_fraction": 0.0017513034990422382,
+  "pair_fractions": {
+    "fk": 0.03405531513360332,
+    "fg": 0.08654469458417463,
+    "ce": 0.026740497365126643
+  },
+  "synthetic_loss": 2.2054946422576904,
+  "finite_gradients": true,
+  "optimizer_steps": 0
+}

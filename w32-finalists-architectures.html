@@ -1,0 +1,1102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>W32 Finalists: regional_morph_guided (156.2k) vs polar_power (165.7k)</title>
+<script>
+(function initHostMode() {
+  const root = document.documentElement;
+  const hasHost = () => getComputedStyle(root).getPropertyValue("--background").trim() !== "";
+  const read = () => { try { const v = localStorage.getItem("vx-theme"); return v === "light" || v === "dark" ? v : "dark"; } catch { return "dark"; } };
+  const write = (t) => { try { localStorage.setItem("vx-theme", t); } catch {} };
+  const apply = () => {
+    if (hasHost()) { delete root.dataset.standalone; delete root.dataset.theme; return false; }
+    root.dataset.standalone = "true";
+    if (!root.dataset.theme) root.dataset.theme = read();
+    return true;
+  };
+  apply();
+  const bind = () => {
+    if (!apply()) return;
+    const btn = document.getElementById("vx-theme-toggle");
+    if (btn) {
+      const sync = () => {
+        const d = root.dataset.theme === "dark";
+        btn.textContent = d ? "Light mode" : "Dark mode";
+        btn.setAttribute("aria-pressed", String(!d));
+      };
+      sync();
+      btn.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        write(root.dataset.theme);
+        sync();
+      });
+    }
+    const bar = document.getElementById("vx-progress");
+    if (bar) {
+      const onScroll = () => {
+        const h = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
+        bar.style.width = pct.toFixed(1) + "%";
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+    }
+  };
+  document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", bind, { once: true }) : bind();
+})();
+</script>
+<style>
+:root {
+  --vx-page: var(--background, #0b0e13);
+  --vx-fg: var(--foreground, #e8ecf2);
+  --vx-muted: var(--muted-foreground, #8f9aa8);
+  --vx-surface: var(--card, #121720);
+  --vx-surface-2: var(--secondary, #19202c);
+  --vx-code-bg: var(--code-background, #0e131b);
+  --vx-border: var(--border, rgba(255, 255, 255, 0.1));
+  --vx-border-strong: rgba(148, 163, 184, 0.32);
+  --vx-ring: var(--ring, #38bdf8);
+  --vx-accent: #38bdf8;
+  --vx-accent-soft: rgba(56, 189, 248, 0.14);
+  --vx-teal: #2dd4bf;
+  --vx-teal-ink: color-mix(in srgb, #2dd4bf 76%, var(--vx-fg) 24%);
+  --vx-teal-soft: rgba(45, 212, 191, 0.14);
+  --vx-green: var(--success, #34d399);
+  --vx-green-ink: color-mix(in srgb, var(--vx-green) 76%, var(--vx-fg) 24%);
+  --vx-green-soft: rgba(52, 211, 153, 0.14);
+  --vx-amber: var(--warning, #f5b942);
+  --vx-amber-ink: color-mix(in srgb, var(--vx-amber) 72%, var(--vx-fg) 28%);
+  --vx-amber-soft: rgba(245, 185, 66, 0.14);
+  --vx-coral: var(--destructive, #f87171);
+  --vx-coral-soft: rgba(248, 113, 113, 0.14);
+  --vx-radius: var(--radius, 8px);
+  --vx-font: var(--font-sans, ui-sans-serif, system-ui, -apple-system, sans-serif);
+  --vx-mono: var(--font-mono, ui-monospace, "SFMono-Regular", Menlo, monospace);
+
+  --slab-top: color-mix(in srgb, var(--vx-surface) 74%, var(--vx-fg) 26%);
+  --slab-front: color-mix(in srgb, var(--vx-surface) 88%, var(--vx-fg) 12%);
+  --slab-side: color-mix(in srgb, var(--vx-surface) 95%, var(--vx-fg) 5%);
+  --slab-stroke: color-mix(in srgb, var(--vx-fg) 24%, transparent);
+
+  --slab-sky-top: color-mix(in srgb, var(--vx-surface) 64%, var(--vx-accent) 36%);
+  --slab-sky-front: color-mix(in srgb, var(--vx-surface) 78%, var(--vx-accent) 22%);
+  --slab-sky-side: color-mix(in srgb, var(--vx-surface) 88%, var(--vx-accent) 12%);
+
+  --slab-green-top: color-mix(in srgb, var(--vx-surface) 64%, var(--vx-green) 36%);
+  --slab-green-front: color-mix(in srgb, var(--vx-surface) 78%, var(--vx-green) 22%);
+  --slab-green-side: color-mix(in srgb, var(--vx-surface) 88%, var(--vx-green) 12%);
+
+  --slab-amber-top: color-mix(in srgb, var(--vx-surface) 62%, var(--vx-amber) 38%);
+  --slab-amber-front: color-mix(in srgb, var(--vx-surface) 76%, var(--vx-amber) 24%);
+  --slab-amber-side: color-mix(in srgb, var(--vx-surface) 88%, var(--vx-amber) 12%);
+
+  --slab-teal-top: color-mix(in srgb, var(--vx-surface) 62%, var(--vx-teal) 38%);
+  --slab-teal-front: color-mix(in srgb, var(--vx-surface) 76%, var(--vx-teal) 24%);
+  --slab-teal-side: color-mix(in srgb, var(--vx-surface) 88%, var(--vx-teal) 12%);
+}
+
+html[data-standalone="true"][data-theme="light"] {
+  --vx-page: #f7f8fa;
+  --vx-fg: #131820;
+  --vx-muted: #556070;
+  --vx-surface: #ffffff;
+  --vx-surface-2: #eef1f6;
+  --vx-code-bg: #f1f4f8;
+  --vx-border: rgba(15, 23, 42, 0.12);
+  --vx-border-strong: rgba(15, 23, 42, 0.28);
+  --vx-ring: #0284c7;
+  --vx-accent: #0284c7;
+  --vx-accent-soft: rgba(2, 132, 199, 0.1);
+  --vx-teal: #0d9488;
+  --vx-teal-soft: rgba(13, 148, 136, 0.11);
+  --vx-green: #059669;
+  --vx-green-soft: rgba(5, 150, 105, 0.11);
+  --vx-amber: #b45309;
+  --vx-amber-soft: rgba(180, 83, 9, 0.1);
+  --vx-coral: #dc2626;
+  --vx-coral-soft: rgba(220, 38, 38, 0.1);
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--vx-font);
+  color: var(--vx-fg);
+  font-size: 13px;
+  line-height: 1.48;
+  font-variant-numeric: tabular-nums;
+}
+html[data-standalone="true"] body { background: var(--vx-page); }
+:focus-visible { outline: 2px solid var(--vx-ring); outline-offset: 2px; }
+
+.vx-topnav, .vx-hero { display: none; }
+html[data-standalone="true"] .vx-topnav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: color-mix(in srgb, var(--vx-page) 90%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--vx-border);
+  padding: 10px 24px;
+}
+.vx-nav-brand { font-size: 12.5px; font-weight: 600; }
+.vx-nav-links { display: flex; gap: 16px; flex-wrap: wrap; }
+.vx-nav-links a { color: var(--vx-muted); text-decoration: none; font-size: 12px; }
+.vx-nav-links a:hover { color: var(--vx-fg); }
+.vx-progress-wrap { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; }
+.vx-progress-bar { height: 100%; width: 0; background: var(--vx-accent); }
+
+html[data-standalone="true"] .vx-site {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 28px 24px 72px;
+}
+html[data-standalone="true"] .vx-hero {
+  display: block;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--vx-border);
+  margin-bottom: 20px;
+}
+.vx-kicker {
+  font-family: var(--vx-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--vx-accent);
+  margin-bottom: 6px;
+}
+.vx-hero h1 { margin: 0 0 8px; font-size: 23px; line-height: 1.2; letter-spacing: -0.02em; }
+.vx-hero p { margin: 0; color: var(--vx-muted); max-width: 74ch; }
+
+.vx-section {
+  padding: 14px 0;
+  border-top: 1px solid var(--vx-border);
+}
+.vx-section:first-child { padding-top: 2px; border-top: none; }
+.vx-sec-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 5px;
+}
+.vx-sec-title {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.vx-sec-num { font-family: var(--vx-mono); font-size: 11px; color: var(--vx-accent); font-weight: 600; }
+.vx-lead { margin: 0 0 9px; color: var(--vx-muted); font-size: 12.2px; }
+
+.vx-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.vx-btn-group { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.vx-seg {
+  display: inline-flex;
+  background: var(--vx-surface-2);
+  border: 1px solid var(--vx-border);
+  border-radius: 6px;
+  padding: 2px;
+  gap: 2px;
+}
+.vx-btn {
+  appearance: none;
+  border: 1px solid var(--vx-border);
+  background: var(--vx-surface-2);
+  color: var(--vx-fg);
+  font-family: var(--vx-font);
+  font-size: 11.2px;
+  font-weight: 500;
+  padding: 4px 9px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 120ms ease, background 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+.vx-btn:hover { transform: translateY(-1px); border-color: var(--vx-border-strong); }
+.vx-btn:active { transform: translateY(0); }
+.vx-seg .vx-btn { border-color: transparent; background: transparent; color: var(--vx-muted); padding: 3.5px 8px; }
+.vx-seg .vx-btn:hover { color: var(--vx-fg); transform: none; }
+.vx-seg .vx-btn[aria-pressed="true"] {
+  background: var(--vx-surface);
+  color: var(--vx-fg);
+  border-color: var(--vx-border-strong);
+}
+.vx-btn.primary {
+  background: var(--vx-accent-soft);
+  border-color: color-mix(in srgb, var(--vx-accent) 45%, transparent);
+}
+.vx-pill {
+  font-family: var(--vx-mono);
+  font-size: 10.8px;
+  padding: 2.5px 8px;
+  border-radius: 99px;
+  background: var(--vx-surface-2);
+  border: 1px solid var(--vx-border);
+  color: var(--vx-fg);
+}
+.vx-pill.green { color: var(--vx-green-ink); border-color: color-mix(in srgb, var(--vx-green) 42%, transparent); background: var(--vx-green-soft); }
+.vx-pill.sky { color: var(--vx-accent); border-color: color-mix(in srgb, var(--vx-accent) 42%, transparent); background: var(--vx-accent-soft); }
+
+.vx-figure {
+  margin: 0;
+  background: var(--vx-surface);
+  border: 1px solid var(--vx-border);
+  border-radius: var(--vx-radius);
+  padding: 11px 13px;
+}
+.vx-svg-scroll { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.vx-svg { display: block; width: 100%; height: auto; user-select: none; }
+.vx-svg-wide { min-width: 600px; }
+.vx-figcaption {
+  margin-top: 7px;
+  font-size: 11.2px;
+  color: var(--vx-muted);
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.vx-inspector {
+  margin-top: 8px;
+  padding: 8px 11px;
+  background: var(--vx-surface-2);
+  border: 1px solid var(--vx-border);
+  border-left: 3px solid var(--vx-green);
+  border-radius: 6px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 3px 10px;
+  align-items: center;
+}
+.vx-insp-title { font-size: 12px; font-weight: 600; color: var(--vx-fg); }
+.vx-insp-badge { font-family: var(--vx-mono); font-size: 10.8px; color: var(--vx-green-ink); }
+.vx-insp-body { grid-column: 1 / -1; font-size: 11.3px; color: var(--vx-muted); }
+.vx-insp-math {
+  grid-column: 1 / -1;
+  font-family: var(--vx-mono);
+  font-size: 10.6px;
+  color: var(--vx-fg);
+  background: var(--vx-code-bg);
+  border: 1px solid var(--vx-border);
+  border-radius: 4px;
+  padding: 4px 8px;
+  margin-top: 2px;
+  overflow-x: auto;
+}
+
+.vx-node { cursor: pointer; transition: opacity 150ms ease; }
+.vx-dim { opacity: 0.24; }
+.vx-bracket { cursor: pointer; }
+.vx-bracket:hover path { stroke: var(--vx-accent); }
+.vx-bracket:hover text { fill: var(--vx-fg); }
+
+.vx-aside {
+  margin-top: 9px;
+  padding: 9px 11px;
+  background: var(--vx-surface-2);
+  border: 1px solid var(--vx-border);
+  border-left: 3px solid var(--vx-amber);
+  border-radius: 6px;
+  font-size: 11.8px;
+}
+.vx-aside-title {
+  font-weight: 600;
+  color: var(--vx-amber-ink);
+  margin-bottom: 3px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.vx-aside p { margin: 0; color: var(--vx-fg); }
+
+.vx-footer { padding: 13px 0 4px; border-top: 1px solid var(--vx-border); }
+.vx-quiz-opts { display: flex; flex-wrap: wrap; gap: 6px; margin: 7px 0; }
+.vx-quiz-feedback { font-size: 11.8px; color: var(--vx-muted); min-height: 17px; }
+.vx-quiz-feedback.ok { color: var(--vx-green-ink); }
+.vx-quiz-feedback.no { color: var(--vx-coral); }
+.vx-takeaways { margin: 8px 0 0; padding-left: 17px; font-size: 11.8px; color: var(--vx-muted); }
+.vx-takeaways li { margin-bottom: 3px; }
+.vx-takeaways strong { color: var(--vx-fg); font-weight: 600; }
+
+@media (max-width: 560px) {
+  .vx-figure { padding: 9px; }
+  .vx-inspector { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+<nav class="vx-topnav" aria-label="Chapters">
+  <span class="vx-nav-brand">W32 Finalist Architectures</span>
+  <div class="vx-nav-links">
+    <a href="#both-arch">01 Both Architectures</a>
+    <a href="#microscope">02 Readout Microscope</a>
+    <a href="#train-export">03 Training vs Export</a>
+    <a href="#takeaways">04 Check</a>
+  </div>
+  <button id="vx-theme-toggle" class="vx-btn" type="button" aria-pressed="false">Light mode</button>
+  <div class="vx-progress-wrap"><div class="vx-progress-bar" id="vx-progress"></div></div>
+</nav>
+
+<main class="vx-site">
+  <header class="vx-hero">
+    <div class="vx-kicker">COSC3007 Fourier Spectrum Classification · Two Sub-170k Finalists</div>
+    <h1><code>regional_morph_guided</code> (156,169) and <code>polar_power</code> (165,673)</h1>
+    <p>Both models share the exact 121,536-parameter folded W32 circular log-polar trunk. Replacing the 43,120-parameter quadrant head with 8 learned polar regions plus a 9×9 raw-center bypass cuts 9,504 parameters while lifting 3-seed ordinary accuracy past 96.0%.</p>
+  </header>
+
+  <article class="vx-article">
+    <!-- CHAPTER 01: BOTH ARCHITECTURES SIMULTANEOUSLY -->
+    <section class="vx-section" id="both-arch">
+      <div class="vx-sec-head">
+        <h2 class="vx-sec-title"><span class="vx-sec-num">01</span> Both Folded W32 Architectures Side by Side</h2>
+        <div class="vx-btn-group">
+          <div class="vx-seg" role="group" aria-label="Graph phase">
+            <button id="phase-export" class="vx-btn" type="button" aria-pressed="true">Exported Inference</button>
+            <button id="phase-train" class="vx-btn" type="button" aria-pressed="false">Training Graph</button>
+          </div>
+          <span id="phase-pill" class="vx-pill green">156,169 vs 165,673</span>
+        </div>
+      </div>
+      <p class="vx-lead">Top: <code>regional_morph_guided</code> (156,169 params, 96.01% ord / 87.74% all). Bottom: <code>polar_power</code> (165,673 params, 95.92% ord / 87.67% all). Both share the left five stages identically and diverge after <code>cropping2d</code> (5×8×96).</p>
+
+      <div class="vx-bar">
+        <div class="vx-btn-group">
+          <button id="flow-play" class="vx-btn primary" type="button" aria-pressed="true">Pause flow</button>
+          <button id="flow-prev" class="vx-btn" type="button">Prev</button>
+          <button id="flow-next" class="vx-btn" type="button">Next</button>
+        </div>
+        <span id="step-pill" class="vx-pill sky">Stage 6 / 8 · Readout Split</span>
+      </div>
+
+      <figure class="vx-figure" id="arch-container">
+        <div class="vx-svg-scroll">
+          <svg id="svg-dual" class="vx-svg vx-svg-wide" viewBox="0 0 700 402" role="img" aria-label="Stacked 3D volumetric comparison showing regional_morph_guided (156,169 params) on top and polar_power (165,673 params) below">
+            <title>Dual 3D volumetric architecture of regional_morph_guided and polar_power</title>
+          </svg>
+        </div>
+        <div class="vx-inspector" aria-live="polite">
+          <div class="vx-insp-title" id="insp-title">Readout Divergence after cropping2d (5×8×96)</div>
+          <div class="vx-insp-badge" id="insp-badge">-9,504 params in regional_morph_guided</div>
+          <div class="vx-insp-body" id="insp-body">regional_morph_guided projects 96->32 channels, applies 8 learned spatial summaries over all 40 polar cells, and concatenates 32 central 9×9 raw-pixel features.</div>
+          <div class="vx-insp-math" id="insp-math">Top head: 3,072 + 320 + 2,624 + 27,744 + 873 = 34,633  |  Bottom head: 0 + 43,120 + 1,017 = 44,137</div>
+        </div>
+        <figcaption class="vx-figcaption">
+          <span>Click any 3D slab or bottom bracket (or press ← / →) to inspect exact parameter arithmetic.</span>
+          <span style="font-family:var(--vx-mono)">Shared folded W32 trunk = 121,536 params</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- CHAPTER 02: READOUT MICROSCOPE -->
+    <section class="vx-section" id="microscope">
+      <div class="vx-sec-head">
+        <h2 class="vx-sec-title"><span class="vx-sec-num">02</span> Inside the Readout: 9×9 Center Bypass + 8 Regions vs AvgPool(2,4)</h2>
+        <div class="vx-btn-group" id="region-picker" role="group" aria-label="Select learned polar region"></div>
+      </div>
+      <p class="vx-lead"><code>regional_morph_guided</code> preserves exact central pixels around DC (16, 16) that bilinear log-polar resampling smooths, and replaces rigid 2×4 pooling (which drops outer ring <code>r4</code>) with 8 trainable spatial weight maps initialized at 2 radii × 4 angles.</p>
+
+      <figure class="vx-figure" id="micro-container">
+        <div class="vx-svg-scroll">
+          <svg id="svg-micro" class="vx-svg vx-svg-wide" viewBox="0 0 700 220" role="img" aria-label="Microscope view of the 9x9 central crop bypass, 8 trainable polar region weight maps on 5x8, and polar_power 2x4 fixed pooling">
+            <title>Central 9x9 bypass and 8 learned spatial regions vs AvgPool(2,4)</title>
+          </svg>
+        </div>
+        <figcaption class="vx-figcaption">
+          <span id="micro-cap">Region R1 initializes with exp(-0.55 d²) centered at (r=1.0, θ=11°) over all 40 cells (r0..r4).</span>
+          <span style="font-family:var(--vx-mono)">256 region dims + 32 central dims = 288 -> Dense(96)</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- CHAPTER 03: TRAINING VS EXPORT & TRADEOFFS -->
+    <section class="vx-section" id="train-export">
+      <div class="vx-sec-head">
+        <h2 class="vx-sec-title"><span class="vx-sec-num">03</span> Training-Only Scaffolding &amp; Finalist Tradeoffs</h2>
+      </div>
+      <p class="vx-lead">Every extra training signal in <code>regional_morph_guided</code> disappears before export, so inference runs a single folded 156,169-parameter network.</p>
+
+      <figure class="vx-figure">
+        <div class="vx-svg-scroll">
+          <svg id="svg-train" class="vx-svg vx-svg-wide" viewBox="0 0 700 132" role="img" aria-label="Training-only scaffolding stripped at export: two Fienup source banks, wedge masking, Cartesian teacher guidance, and auxiliary 16-to-64 inverse source decoder">
+            <title>Training-only components stripped before inference export</title>
+          </svg>
+        </div>
+        <figcaption class="vx-figcaption">
+          <span>Export folds 5 BatchNorm layers into Conv2D biases, swaps AngularPadding for the ±12 input halo, and drops Dropout, decoder, and teacher.</span>
+          <span style="font-family:var(--vx-mono)">Train: 159,097 + teacher -> Export: 156,169</span>
+        </figcaption>
+      </figure>
+
+      <aside class="vx-aside">
+        <div class="vx-aside-title">Choosing Between the Two Finalists (3-Seed L4 Verified)</div>
+        <p><strong><code>regional_morph_guided</code> (156,169 params):</strong> Highest 3-seed accuracy (<strong>96.01% ord / 87.74% all</strong>), smallest footprint (-51.0% vs W48), tightest seed spread (0.20 pp), lowest overfit gap (<strong>2.74 pp</strong>), and best calibrated NLL (0.1272 / 0.3324); 7.4 min train on 21k, 1.53 / 18.42 ms L4. <strong><code>polar_power</code> (165,673 params):</strong> Simplest single-stage recipe (no teacher, <strong>3.6 min</strong> on 21k / ~5.1 min on 30k), fastest single-image speed (<strong>1.41 / 17.75 ms</strong>), and nearly tied accuracy (95.92% ord / 87.67% all, 2.87 pp gap).</p>
+      </aside>
+    </section>
+  </article>
+
+  <footer class="vx-footer" id="takeaways">
+    <div class="vx-sec-head">
+      <h2 class="vx-sec-title"><span class="vx-sec-num">04</span> Quick Check</h2>
+    </div>
+    <p class="vx-lead" style="margin-bottom:4px">How does <code>regional_morph_guided</code> add both a <strong>9×9 central bypass</strong> and <strong>8 learned polar regions</strong> while still using <strong>9,504 fewer parameters</strong> than <code>polar_power</code>?</p>
+    <div class="vx-quiz-opts" role="group" aria-label="Quick check choices">
+      <button class="vx-btn quiz-opt" type="button" data-ok="0">It shrinks the convolutional backbone from W32 down to W24</button>
+      <button class="vx-btn quiz-opt" type="button" data-ok="1">Projecting 96->32 channels before pooling shrinks the dense input from 384->112 (43.1k) to 288->96 (27.7k), saving 15.4k in the head</button>
+      <button class="vx-btn quiz-opt" type="button" data-ok="0">It freezes all BatchNorm and Dense layers during training</button>
+    </div>
+    <div class="vx-quiz-feedback" id="quiz-fb" aria-live="polite"></div>
+    <ul class="vx-takeaways">
+      <li><strong>Exact parameter accounting:</strong> Both share <code>121,536</code> folded trunk params; <code>regional_morph_guided</code> adds <code>34,633</code> (<code>156,169</code> total) vs <code>44,137</code> (<code>165,673</code> total) for <code>polar_power</code>.</li>
+      <li><strong>Why the 9×9 bypass + 8 regions help:</strong> Exact central bins preserve sharp low-frequency ratios (<code>c/e</code>, <code>f/k</code>), while 8 trainable Gaussian regions cover all 5 radial rows instead of dropping <code>r4</code>.</li>
+      <li><strong>Zero inference bloat from training physics:</strong> Two-init Fienup warps, angular wedges, the <code>16->64</code> source decoder, and <code>0.26</code> Cartesian teacher guidance run only during training.</li>
+    </ul>
+  </footer>
+</main>
+
+<script>
+const SVG_NS = "http://www.w3.org/2000/svg";
+const svgEl = (tag, attrs = {}, parent = null) => {
+  const el = document.createElementNS(SVG_NS, tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, String(v));
+  if (parent) parent.appendChild(el);
+  return el;
+};
+const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const STAGES = [
+  {
+    idx: 0, id: "input", scope: "chart",
+    title: "Input & SpectralViews (20×56×5)",
+    badge: "0 trainable params (shared)",
+    body: "Both models take a 32×32×1 Fourier magnitude spectrum and resample 20 log-spaced radii × 32 half-turn angles with ±12 wrapped halo columns. regional_morph_guided also taps the raw central 9×9 crop directly from Input.",
+    math: "Polar chart: (32,32,1) -> (20,56,5) [x, expm1(5x)/expm1(5), r/16, cos2θ, sin2θ]  |  Bypass crop: rows 12..20, cols 12..20 -> (9,9,1)"
+  },
+  {
+    idx: 1, id: "stem", scope: "trunk",
+    title: "Stage 1: stem_conv + detail_conv + MaxPool(2,2)",
+    badge: "+10,720 params · cum 10,720 (shared)",
+    body: "Two 32-filter 3×3 folded convolutions extract fine radial edges and angular slopes, then MaxPool(2,2) halves the chart to 10×28×32.",
+    math: "stem: 3×3×5×32 + 32 = 1,472  |  detail: 3×3×32×32 + 32 = 9,248  |  Subtotal = 10,720"
+  },
+  {
+    idx: 2, id: "mid", scope: "trunk",
+    title: "Stage 2: local_conv + context_conv + MaxPool(2,2)",
+    badge: "+55,424 params · cum 66,144 (shared)",
+    body: "Two 64-filter 3×3 folded convolutions capture harmonic lobe spacing across radius and angle, then MaxPool(2,2) halves to 5×14×64.",
+    math: "local: 3×3×32×64 + 64 = 18,496  |  context: 3×3×64×64 + 64 = 36,928  |  Subtotal = 55,424"
+  },
+  {
+    idx: 3, id: "global", scope: "trunk",
+    title: "Stage 3: global_conv (96 filters)",
+    badge: "+55,392 params · cum 121,536 (shared)",
+    body: "Final 96-filter 3×3 folded convolution integrates multi-lobe polar context across the 5×14 wrapped cylinder.",
+    math: "global: 3×3×64×96 + 96 = 55,392  |  Shared folded W32 trunk total = 121,536"
+  },
+  {
+    idx: 4, id: "crop", scope: "trunk",
+    title: "Cropping2D ((0,0), (3,3)) -> Exact 5×8×96 Cylinder",
+    badge: "0 trainable params · cum 121,536 (shared)",
+    body: "Strips the 3 leftover halo columns on each side (12 ÷ 4 = 3), leaving an exact 40-cell circular polar feature map where both finalists diverge.",
+    math: "Export: (5, 14, 96) -> (5, 8, 96) = 40 spatial cells × 96 channels"
+  },
+  {
+    idx: 5, id: "pool", scope: "head",
+    title: "Spatial Summary Split: Regions + 9×9 Bypass vs AvgPool(2,4)",
+    badge: "Top +6,016 (288 dims)  |  Bottom 0 (384 dims)",
+    body: "Top (regional_morph_guided): 96->32 projection (3,072) + 8 learned spatial weight maps over all 40 cells (320) -> 256, concatenated with 9×9 raw center -> Dense(32) (2,624) = 288 dims. Bottom (polar_power): fixed AvgPool(2,4) drops row r4 -> 2×2×96 = 384 dims.",
+    math: "Top: (96×32) + (40×8) + (81×32+32) = 3,072 + 320 + 2,624 = 6,016  |  Bottom: AvgPool(2,4) = 0 params"
+  },
+  {
+    idx: 6, id: "hidden", scope: "head",
+    title: "position_head: Dense(96) vs Dense(112)",
+    badge: "Top +27,744  |  Bottom +43,120 (saves 15,376!)",
+    body: "Because the regional + central summary is tighter (288 vs 384 dims) and uses 96 hidden units instead of 112, regional_morph_guided saves 15,376 parameters here, more than paying for both its region layer and central bypass.",
+    math: "Top: 288 × 96 + 96 = 27,744 (plus training-only 16->64 decoder: +2,640 stripped)  |  Bottom: 384 × 112 + 112 = 43,120"
+  },
+  {
+    idx: 7, id: "logits", scope: "head",
+    title: "Linear 9-Class Readout (a..h, k)",
+    badge: "Top 156,169 total  |  Bottom 165,673 total",
+    body: "Both models output raw linear logits with strong calibration (0.3324 vs 0.3358 overall calibrated NLL). regional_morph_guided finishes 9,504 parameters smaller and +0.09 pp higher on 3-seed ordinary accuracy.",
+    math: "Top: 96×9 + 9 = 873 -> Total 156,169 (-51.0% vs W48)  |  Bottom: 112×9 + 9 = 1,017 -> Total 165,673 (-48.1% vs W48)"
+  }
+];
+
+const REGIONS = [
+  { id: 0, label: "R1", r: 1.0, th: 0.5, deg: "11°" },
+  { id: 1, label: "R2", r: 1.0, th: 2.5, deg: "56°" },
+  { id: 2, label: "R3", r: 1.0, th: 4.5, deg: "101°" },
+  { id: 3, label: "R4", r: 1.0, th: 6.5, deg: "146°" },
+  { id: 4, label: "R5", r: 3.5, th: 0.5, deg: "11°" },
+  { id: 5, label: "R6", r: 3.5, th: 2.5, deg: "56°" },
+  { id: 6, label: "R7", r: 3.5, th: 4.5, deg: "101°" },
+  { id: 7, label: "R8", r: 3.5, th: 6.5, deg: "146°" }
+];
+
+const STATE = {
+  phase: "export", // "export" | "train"
+  step: 5,
+  pinnedScope: null,
+  playing: !reducedMotion,
+  regionIdx: 0
+};
+
+function toneVars(tone) {
+  const map = {
+    sky: ["var(--slab-sky-front)", "var(--slab-sky-top)", "var(--slab-sky-side)", "var(--vx-accent)"],
+    green: ["var(--slab-green-front)", "var(--slab-green-top)", "var(--slab-green-side)", "var(--vx-green)"],
+    amber: ["var(--slab-amber-front)", "var(--slab-amber-top)", "var(--slab-amber-side)", "var(--vx-amber)"],
+    teal: ["var(--slab-teal-front)", "var(--slab-teal-top)", "var(--slab-teal-side)", "var(--vx-teal)"],
+    neutral: ["var(--slab-front)", "var(--slab-top)", "var(--slab-side)", "var(--slab-stroke)"]
+  };
+  return map[tone] || map.neutral;
+}
+
+function drawSlab(parent, opts) {
+  const { x, y, faceW, faceH, skewY, thick, tone, active, idx, label, dim } = opts;
+  const [front, top, side, stroke] = toneVars(tone);
+  const g = svgEl("g", {
+    class: "vx-node" + (dim ? " vx-dim" : ""),
+    "data-idx": String(idx),
+    tabindex: "0",
+    role: "button",
+    "aria-label": label
+  }, parent);
+  const p0 = [x, y], p1 = [x + faceW, y + skewY], p2 = [x + faceW, y + skewY + faceH], p3 = [x, y + faceH];
+  const q0 = [x + thick, y], q1 = [p1[0] + thick, p1[1]], q2 = [p2[0] + thick, p2[1]], q3 = [p3[0] + thick, p3[1]];
+  const sw = active ? 2.0 : 0.9;
+  const sc = active ? "var(--vx-accent)" : stroke;
+  const poly = (pts, fill) => svgEl("polygon", {
+    points: pts.map(p => p.join(",")).join(" "),
+    fill, stroke: sc, "stroke-width": sw, "stroke-linejoin": "round"
+  }, g);
+  poly([p0, p1, q1, q0], top);
+  poly([p0, q0, q3, p3], side);
+  poly([q0, q1, q2, q3], front);
+  g.cR = [q0[0] + faceW * 0.5, q0[1] + skewY * 0.5 + faceH * 0.5];
+  g.cL = [p0[0], p0[1] + faceH * 0.5];
+  g.topMid = [x + (faceW + thick) * 0.5, y + skewY - 6];
+  g.botMid = [x + (faceW + thick) * 0.5, y + faceH + 12];
+  return g;
+}
+
+function drawBracket(parent, { x1, x2, y, d = 5, label, scope }) {
+  const g = svgEl("g", {
+    class: "vx-bracket", "data-scope": scope,
+    tabindex: "0", role: "button", "aria-label": label
+  }, parent);
+  svgEl("path", {
+    d: `M${x1},${y} L${x1},${y + d} L${x2},${y + d} L${x2},${y}`,
+    fill: "none",
+    stroke: STATE.pinnedScope === scope ? "var(--vx-accent)" : "var(--vx-border-strong)",
+    "stroke-width": STATE.pinnedScope === scope ? 1.8 : 1.1
+  }, g);
+  const t = svgEl("text", {
+    x: (x1 + x2) / 2, y: y + d + 13, "text-anchor": "middle",
+    fill: STATE.pinnedScope === scope ? "var(--vx-fg)" : "var(--vx-muted)",
+    "font-size": "10.5", "font-family": "var(--vx-font)"
+  }, g);
+  t.textContent = label;
+  return g;
+}
+
+/* =========================================================
+   CHAPTER 01: DUAL STACKED 3D VOLUMETRIC ARCHITECTURES
+   ========================================================= */
+let topPaths = [], botPaths = [];
+let pulseTop = null, pulseBot = null;
+let pulseT = 0;
+
+function renderDualSVG() {
+  const svg = document.getElementById("svg-dual");
+  svg.innerHTML = "";
+  topPaths = [];
+  botPaths = [];
+
+  const defs = svgEl("defs", {}, svg);
+  const mk = (id, col) => {
+    const m = svgEl("marker", { id, viewBox: "0 0 8 8", refX: 7, refY: 4, markerWidth: 5.5, markerHeight: 5.5, orient: "auto" }, defs);
+    svgEl("path", { d: "M0,1 L7,4 L0,7 Z", fill: col }, m);
+  };
+  mk("arr-m", "var(--vx-muted)");
+  mk("arr-a", "var(--vx-accent)");
+  mk("arr-g", "var(--vx-green)");
+  mk("arr-amb", "var(--vx-amber)");
+
+  const isTrain = STATE.phase === "train";
+  const chartW = isTrain ? "20×32×5" : "20×56×5";
+  const midW = isTrain ? "10×16×64" : "10×28×64";
+  const gW = isTrain ? "5×8×96" : "5×14×96";
+
+  // Lane headers & divider
+  const h1 = svgEl("text", { x: 14, y: 16, fill: "var(--vx-green-ink)", "font-size": "11.5", "font-weight": "700" }, svg);
+  h1.textContent = isTrain
+    ? "A · regional_morph_guided (Training: 159,097 + Cartesian teacher)"
+    : "A · regional_morph_guided (Exported: 156,169 params · 96.01% ord / 87.74% all)";
+  svgEl("line", { x1: 12, y1: 222, x2: 688, y2: 222, stroke: "var(--vx-border)", "stroke-dasharray": "4 3" }, svg);
+  const h2 = svgEl("text", { x: 14, y: 239, fill: "var(--vx-accent)", "font-size": "11.5", "font-weight": "700" }, svg);
+  h2.textContent = isTrain
+    ? "B · polar_power (Training: 166,153 w/ BN + Dropout)"
+    : "B · polar_power (Exported: 165,673 params · 95.92% ord / 87.67% all)";
+
+  function drawLane(yBase, isTop) {
+    const laneRefs = {};
+    const yOff = isTop ? 16 : 0;
+    const commonSpecs = [
+      { idx: 0, id: "input", x: 18, y: yBase + 46 + yOff, faceW: 36, faceH: 50, skewY: -13, thick: 7, tone: "sky", top: chartW, bot: "Polar Chart", p: "0p", scope: "chart" },
+      { idx: 1, id: "stem", x: 88, y: yBase + 44 + yOff, faceW: 36, faceH: 50, skewY: -13, thick: 12, tone: "neutral", top: isTrain ? "20×32×32" : "20×56×32", bot: "W32×2+Pool", p: "10.7k", scope: "trunk" },
+      { idx: 2, id: "mid", x: 162, y: yBase + 54 + yOff, faceW: 30, faceH: 38, skewY: -11, thick: 18, tone: "neutral", top: midW, bot: "64×2+Pool", p: "55.4k", scope: "trunk" },
+      { idx: 3, id: "global", x: 238, y: yBase + 62 + yOff, faceW: 24, faceH: 30, skewY: -9, thick: 24, tone: "neutral", top: gW, bot: "Conv 96", p: "55.4k", scope: "trunk" },
+      { idx: 4, id: "crop", x: 314, y: yBase + 62 + yOff, faceW: 18, faceH: 30, skewY: -8, thick: 24, tone: "amber", top: "5×8×96", bot: isTrain ? "AngularPad" : "Crop ±3", p: "0p", scope: "trunk" }
+    ];
+
+    const tailSpecs = isTop
+      ? [
+          { idx: 5, id: "pool", x: 392, y: yBase + 60 + yOff, faceW: 20, faceH: 34, skewY: -8, thick: 16, tone: "teal", top: "32×8=256", bot: "Proj+8 Reg", p: "3.4k", scope: "head" },
+          { idx: 5, id: "bypass", x: 392, y: yBase + 8, faceW: 16, faceH: 18, skewY: -5, thick: 10, tone: "amber", top: "9×9 -> 32", bot: "Center 2.6k", p: "", scope: "head" },
+          { idx: 6, id: "hidden", x: 498, y: yBase + 52 + yOff, faceW: 12, faceH: 44, skewY: -6, thick: 11, tone: "green", top: "288 -> 96", bot: "Dense 96", p: "27.7k", scope: "head" },
+          { idx: 7, id: "logits", x: 588, y: yBase + 58 + yOff, faceW: 10, faceH: 34, skewY: -5, thick: 10, tone: "green", top: "9 classes", bot: "Logits 9", p: "0.9k", scope: "head" }
+        ]
+      : [
+          { idx: 5, id: "pool", x: 392, y: yBase + 64, faceW: 16, faceH: 26, skewY: -7, thick: 20, tone: "sky", top: "2×2×96", bot: "AvgPool 2×4", p: "0p", scope: "head" },
+          { idx: 6, id: "hidden", x: 498, y: yBase + 50, faceW: 12, faceH: 46, skewY: -6, thick: 11, tone: "sky", top: "384 -> 112", bot: "Dense 112", p: "43.1k", scope: "head" },
+          { idx: 7, id: "logits", x: 588, y: yBase + 58, faceW: 10, faceH: 34, skewY: -5, thick: 10, tone: "sky", top: "9 classes", bot: "Logits 9", p: "1.0k", scope: "head" }
+        ];
+
+    [...commonSpecs, ...tailSpecs].forEach(sp => {
+      const active = sp.idx === STATE.step;
+      const dim = STATE.pinnedScope && STATE.pinnedScope !== sp.scope;
+      const g = drawSlab(svg, { ...sp, active, dim, label: `${sp.bot} (${sp.top}, ${sp.p})` });
+      laneRefs[sp.id] = g;
+
+      const t1 = svgEl("text", {
+        x: g.topMid[0], y: g.topMid[1], "text-anchor": "middle",
+        fill: active ? "var(--vx-fg)" : "var(--vx-muted)",
+        "font-size": "9.6", "font-weight": active ? "700" : "500", "font-family": "var(--vx-mono)",
+        class: dim ? "vx-dim" : ""
+      }, svg);
+      t1.textContent = sp.top;
+
+      const t2 = svgEl("text", {
+        x: g.botMid[0], y: g.botMid[1], "text-anchor": "middle",
+        fill: active ? "var(--vx-accent)" : "var(--vx-fg)",
+        "font-size": "9.5", "font-weight": active ? "600" : "400",
+        class: dim ? "vx-dim" : ""
+      }, svg);
+      t2.textContent = sp.bot;
+
+      const t3 = svgEl("text", {
+        x: g.botMid[0], y: g.botMid[1] + 11, "text-anchor": "middle",
+        fill: "var(--vx-muted)", "font-size": "9", "font-family": "var(--vx-mono)",
+        class: dim ? "vx-dim" : ""
+      }, svg);
+      t3.textContent = sp.p;
+    });
+
+    // Optional training-only auxiliary decoder badge on top lane
+    if (isTop && isTrain) {
+      svgEl("rect", { x: 564, y: yBase + 6, width: 118, height: 24, rx: 5, fill: "var(--vx-amber-soft)", stroke: "var(--vx-amber)", "stroke-dasharray": "3 2", "stroke-width": 1 }, svg);
+      const dt = svgEl("text", { x: 623, y: yBase + 21, "text-anchor": "middle", fill: "var(--vx-amber-ink)", "font-size": "9.3", "font-family": "var(--vx-mono)" }, svg);
+      dt.textContent = "Aux Dec 16->64 (+2.6k)";
+      const hR = laneRefs.hidden;
+      svgEl("path", {
+        d: `M${(hR.cR[0] + 4).toFixed(1)},${(hR.cR[1] - 12).toFixed(1)} C536,${yBase + 18} 546,${yBase + 18} 562,${yBase + 18}`,
+        fill: "none", stroke: "var(--vx-amber)", "stroke-width": 1.1, "stroke-dasharray": "3 2", "marker-end": "url(#arr-amb)"
+      }, svg);
+    }
+
+    // Main chain arrows
+    const chain = [["input", "stem"], ["stem", "mid"], ["mid", "global"], ["global", "crop"], ["crop", "pool"], ["pool", "hidden"], ["hidden", "logits"]];
+    const targetArr = isTop ? topPaths : botPaths;
+    chain.forEach(([a, b], i) => {
+      const sA = laneRefs[a], sB = laneRefs[b];
+      const x1 = sA.cR[0] + 5, y1 = sA.cR[1];
+      const x2 = sB.cL[0] - 4, y2 = sB.cL[1];
+      const d = `M${x1.toFixed(1)},${y1.toFixed(1)} L${x2.toFixed(1)},${y2.toFixed(1)}`;
+      const hi = i === STATE.step || i + 1 === STATE.step;
+      const path = svgEl("path", {
+        d, fill: "none",
+        stroke: hi ? "var(--vx-accent)" : "var(--vx-muted)",
+        "stroke-width": hi ? 1.7 : 1.15,
+        "marker-end": hi ? "url(#arr-a)" : "url(#arr-m)",
+        opacity: STATE.pinnedScope ? 0.35 : 0.9
+      }, svg);
+      targetArr.push(path);
+    });
+
+    // Top lane direct 9x9 bypass arc from Input -> Center Crop -> Concat(288) -> Dense 96
+    if (isTop) {
+      const inG = laneRefs.input, byG = laneRefs.bypass, hidG = laneRefs.hidden;
+      svgEl("path", {
+        d: `M${(inG.cL[0] + 18).toFixed(1)},${(yBase + 40).toFixed(1)} C80,${yBase + 16} 260,${yBase + 16} ${(byG.cL[0] - 4).toFixed(1)},${byG.cL[1].toFixed(1)}`,
+        fill: "none", stroke: "var(--vx-amber)", "stroke-width": 1.35, "stroke-dasharray": "4 3", "marker-end": "url(#arr-amb)"
+      }, svg);
+      const bLbl = svgEl("text", { x: 205, y: yBase + 10, "text-anchor": "middle", fill: "var(--vx-amber-ink)", "font-size": "9.3", "font-family": "var(--vx-mono)" }, svg);
+      bLbl.textContent = "raw 9×9 bypass around DC(16,16)";
+
+      svgEl("path", {
+        d: `M${(byG.cR[0] + 5).toFixed(1)},${byG.cR[1].toFixed(1)} C462,${byG.cR[1].toFixed(1)} 470,${(hidG.cL[1] - 12).toFixed(1)} ${(hidG.cL[0] - 4).toFixed(1)},${(hidG.cL[1] - 10).toFixed(1)}`,
+        fill: "none", stroke: "var(--vx-amber)", "stroke-width": 1.3, "stroke-dasharray": "3 2", "marker-end": "url(#arr-amb)"
+      }, svg);
+
+      // Concat 288 pill
+      svgEl("rect", { x: 434, y: yBase + 46, width: 52, height: 15, rx: 7, fill: "var(--vx-surface-2)", stroke: "var(--vx-green)", "stroke-width": 0.9 }, svg);
+      const ct = svgEl("text", { x: 460, y: yBase + 56.5, "text-anchor": "middle", fill: "var(--vx-green-ink)", "font-size": "8.8", "font-family": "var(--vx-mono)" }, svg);
+      ct.textContent = "Cat 288";
+    }
+
+    // Right-hand summary pill per lane
+    const sx = 636, sy = yBase + 54 + yOff;
+    const col = isTop ? "var(--vx-green)" : "var(--vx-accent)";
+    svgEl("rect", { x: sx, y: sy, width: 56, height: 42, rx: 5, fill: "var(--vx-surface-2)", stroke: col, "stroke-width": 1 }, svg);
+    const l1 = svgEl("text", { x: sx + 28, y: sy + 16, "text-anchor": "middle", fill: isTop ? "var(--vx-green-ink)" : "var(--vx-accent)", "font-size": "10", "font-weight": "700", "font-family": "var(--vx-mono)" }, svg);
+    l1.textContent = isTop ? "156.2k" : "165.7k";
+    const l2 = svgEl("text", { x: sx + 28, y: sy + 31, "text-anchor": "middle", fill: "var(--vx-muted)", "font-size": "9.2", "font-family": "var(--vx-mono)" }, svg);
+    l2.textContent = isTop ? "87.74%" : "87.67%";
+  }
+
+  drawLane(36, true);
+  drawLane(246, false);
+
+  // Traveling pulses on both lanes simultaneously
+  pulseTop = svgEl("circle", { r: 3.4, fill: "var(--vx-green)", opacity: STATE.playing ? 0.95 : 0 }, svg);
+  pulseBot = svgEl("circle", { r: 3.4, fill: "var(--vx-accent)", opacity: STATE.playing ? 0.95 : 0 }, svg);
+
+  // Shared taxonomy brackets at bottom
+  const by = 368;
+  drawBracket(svg, { x1: 18, x2: 64, y: by, label: "Chart (0p)", scope: "chart" });
+  drawBracket(svg, { x1: 86, x2: 360, y: by, label: "Identical Folded W32 Trunk (121,536 params)", scope: "trunk" });
+  drawBracket(svg, { x1: 388, x2: 626, y: by, label: "Readout Split: +34,633 (Top) vs +44,137 (Bottom)", scope: "head" });
+
+  // Sync inspector
+  const st = STAGES[STATE.step];
+  document.getElementById("step-pill").textContent = `Stage ${STATE.step + 1} / ${STAGES.length} · ${st.id}`;
+  document.getElementById("insp-title").textContent = st.title;
+  document.getElementById("insp-badge").textContent = st.badge;
+  document.getElementById("insp-body").textContent = st.body;
+  document.getElementById("insp-math").textContent = st.math;
+
+  document.getElementById("phase-export").setAttribute("aria-pressed", String(!isTrain));
+  document.getElementById("phase-train").setAttribute("aria-pressed", String(isTrain));
+  document.getElementById("phase-pill").textContent = isTrain ? "159.1k + teacher vs 166.2k" : "156,169 vs 165,673";
+}
+
+/* =========================================================
+   CHAPTER 02: READOUT MICROSCOPE (9x9 + 8 REGIONS vs AVGPOOL)
+   ========================================================= */
+function computeRegionWeights(reg) {
+  const raw = [];
+  let sum = 0;
+  for (let y = 0; y < 5; y++) {
+    for (let x = 0; x < 8; x++) {
+      let dx = ((x - reg.th + 4) % 8 + 8) % 8 - 4;
+      const w = Math.exp(-0.55 * (dx * dx + (y - reg.r) ** 2));
+      raw.push(w);
+      sum += w;
+    }
+  }
+  return raw.map(w => w / sum);
+}
+
+function buildRegionButtons() {
+  const wrap = document.getElementById("region-picker");
+  wrap.innerHTML = "";
+  REGIONS.forEach((r, idx) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "vx-btn" + (idx === STATE.regionIdx ? " primary" : "");
+    b.textContent = r.label;
+    b.dataset.reg = String(idx);
+    b.setAttribute("aria-pressed", String(idx === STATE.regionIdx));
+    wrap.appendChild(b);
+  });
+}
+
+function renderMicroSVG() {
+  const svg = document.getElementById("svg-micro");
+  svg.innerHTML = "";
+
+  // LEFT: 9x9 Central Bypass around DC(16,16)
+  const bx = 26, by = 46, bs = 14;
+  const lt = svgEl("text", { x: bx + 4.5 * bs, y: 20, "text-anchor": "middle", fill: "var(--vx-fg)", "font-size": "11", "font-weight": "600" }, svg);
+  lt.textContent = "Raw 9×9 Center Bypass";
+
+  for (let r = 0; r < 9; r++) {
+    for (let c = 0; c < 9; c++) {
+      const dist = Math.hypot(r - 4, c - 4);
+      const isDC = r === 4 && c === 4;
+      svgEl("rect", {
+        x: bx + c * bs, y: by + r * bs, width: bs - 1.5, height: bs - 1.5, rx: 2,
+        fill: isDC ? "var(--vx-amber)" : "var(--vx-accent)",
+        opacity: isDC ? 0.95 : Math.max(0.10, 0.72 - dist * 0.13).toFixed(2),
+        stroke: isDC ? "#0b0e13" : "var(--vx-border)",
+        "stroke-width": isDC ? 1.1 : 0.6
+      }, svg);
+    }
+  }
+  const lf1 = svgEl("text", { x: bx + 4.5 * bs, y: 190, "text-anchor": "middle", fill: "var(--vx-amber-ink)", "font-size": "9.6", "font-family": "var(--vx-mono)" }, svg);
+  lf1.textContent = "81 exact pixels -> Dense(32)";
+  const lf2 = svgEl("text", { x: bx + 4.5 * bs, y: 205, "text-anchor": "middle", fill: "var(--vx-muted)", "font-size": "9.5" }, svg);
+  lf2.textContent = "2,624 params · unblurred DC";
+
+  // Divider 1
+  svgEl("line", { x1: 176, y1: 18, x2: 176, y2: 208, stroke: "var(--vx-border)", "stroke-dasharray": "3 3" }, svg);
+
+  // MIDDLE: regional_morph_guided 8 learned spatial weight maps on 5x8
+  const mx = 212, my = 46, cw = 26, ch = 24;
+  const reg = REGIONS[STATE.regionIdx];
+  const weights = computeRegionWeights(reg);
+  const maxW = Math.max(...weights);
+
+  const mt = svgEl("text", { x: mx + 4 * cw, y: 20, "text-anchor": "middle", fill: "var(--vx-fg)", "font-size": "11", "font-weight": "600" }, svg);
+  mt.textContent = `regional_morph_guided: ${reg.label} (r=${reg.r}, θ=${reg.deg})`;
+
+  for (let r = 0; r < 5; r++) {
+    for (let c = 0; c < 8; c++) {
+      const w = weights[r * 8 + c];
+      const norm = w / maxW;
+      svgEl("rect", {
+        x: mx + c * cw, y: my + r * ch, width: cw - 2, height: ch - 2, rx: 3,
+        fill: "var(--vx-teal)",
+        opacity: (0.08 + 0.84 * norm).toFixed(2),
+        stroke: norm > 0.7 ? "var(--vx-fg)" : "var(--vx-border)",
+        "stroke-width": norm > 0.7 ? 1.2 : 0.7
+      }, svg);
+      if (norm > 0.30) {
+        const vt = svgEl("text", {
+          x: mx + c * cw + cw / 2 - 1, y: my + r * ch + 15, "text-anchor": "middle",
+          fill: norm > 0.55 ? "#081216" : "var(--vx-fg)", "font-size": "8.3", "font-weight": "600", "font-family": "var(--vx-mono)"
+        }, svg);
+        vt.textContent = (w * 100).toFixed(0) + "%";
+      }
+    }
+    const rl = svgEl("text", { x: mx - 6, y: my + r * ch + 15, "text-anchor": "end", fill: "var(--vx-muted)", "font-size": "9.2", "font-family": "var(--vx-mono)" }, svg);
+    rl.textContent = "r" + r;
+  }
+
+  // Clickable anchor dots
+  REGIONS.forEach((a, idx) => {
+    const ax = mx + (a.th + 0.5) * cw - 1;
+    const ay = my + (a.r + 0.5) * ch - 1;
+    const sel = idx === STATE.regionIdx;
+    const g = svgEl("g", { class: "vx-node", "data-reg-dot": String(idx), tabindex: "0", role: "button", "aria-label": `Select region ${a.label}` }, svg);
+    svgEl("circle", {
+      cx: ax, cy: ay, r: sel ? 5.2 : 3.0,
+      fill: sel ? "var(--vx-amber)" : "var(--vx-surface)",
+      stroke: sel ? "#0b0e13" : "var(--vx-amber)", "stroke-width": 1.3
+    }, g);
+  });
+
+  const mf1 = svgEl("text", { x: mx + 4 * cw, y: 190, "text-anchor": "middle", fill: "var(--vx-teal-ink)", "font-size": "9.6", "font-family": "var(--vx-mono)" }, svg);
+  mf1.textContent = "32 ch × 8 regions = 256 dims (all r0..r4)";
+  const mf2 = svgEl("text", { x: mx + 4 * cw, y: 205, "text-anchor": "middle", fill: "var(--vx-muted)", "font-size": "9.5" }, svg);
+  mf2.textContent = "3,072 proj + 320 weights · click amber dots";
+
+  // Divider 2
+  svgEl("line", { x1: 446, y1: 18, x2: 446, y2: 208, stroke: "var(--vx-border)", "stroke-dasharray": "3 3" }, svg);
+
+  // RIGHT: polar_power AvgPool(2,4) on 5x8
+  const rx = 478, ry = 46;
+  const rt = svgEl("text", { x: rx + 4 * cw, y: 20, "text-anchor": "middle", fill: "var(--vx-fg)", "font-size": "11", "font-weight": "600" }, svg);
+  rt.textContent = "polar_power: AvgPool(2, 4)";
+
+  for (let r = 0; r < 5; r++) {
+    for (let c = 0; c < 8; c++) {
+      const dropped = r === 4;
+      const quad = (r < 2 ? 0 : 2) + (c < 4 ? 0 : 1);
+      const fills = ["var(--vx-green-soft)", "var(--vx-accent-soft)", "var(--vx-teal-soft)", "var(--vx-amber-soft)"];
+      svgEl("rect", {
+        x: rx + c * cw, y: ry + r * ch, width: cw - 2, height: ch - 2, rx: 3,
+        fill: dropped ? "var(--vx-surface-2)" : fills[quad],
+        stroke: dropped ? "var(--vx-border)" : "var(--vx-border-strong)",
+        "stroke-dasharray": dropped ? "2 2" : "none",
+        opacity: dropped ? 0.5 : 1
+      }, svg);
+    }
+    const rl = svgEl("text", { x: rx - 6, y: ry + r * ch + 15, "text-anchor": "end", fill: "var(--vx-muted)", "font-size": "9.2", "font-family": "var(--vx-mono)" }, svg);
+    rl.textContent = "r" + r;
+  }
+  [[0, 0, "Q1"], [4, 0, "Q2"], [0, 2, "Q3"], [4, 2, "Q4"]].forEach(([c0, r0, tag]) => {
+    svgEl("rect", { x: rx + c0 * cw - 1, y: ry + r0 * ch - 1, width: 4 * cw, height: 2 * ch, rx: 4, fill: "none", stroke: "var(--vx-accent)", "stroke-width": 1.5 }, svg);
+    const t = svgEl("text", { x: rx + (c0 + 2) * cw, y: ry + (r0 + 1) * ch + 3, "text-anchor": "middle", fill: "var(--vx-fg)", "font-size": "10.5", "font-weight": "700", "font-family": "var(--vx-mono)" }, svg);
+    t.textContent = tag;
+  });
+  const dt = svgEl("text", { x: rx + 4 * cw, y: ry + 4 * ch + 15, "text-anchor": "middle", fill: "var(--vx-muted)", "font-size": "9", "font-family": "var(--vx-mono)" }, svg);
+  dt.textContent = "r4 dropped (floor 5/2 = 2)";
+
+  const rf1 = svgEl("text", { x: rx + 4 * cw, y: 190, "text-anchor": "middle", fill: "var(--vx-accent)", "font-size": "9.6", "font-family": "var(--vx-mono)" }, svg);
+  rf1.textContent = "4 rigid boxes × 96 = 384 dims";
+  const rf2 = svgEl("text", { x: rx + 4 * cw, y: 205, "text-anchor": "middle", fill: "var(--vx-muted)", "font-size": "9.5" }, svg);
+  rf2.textContent = "0 pool params -> 43,120 in Dense(112)";
+
+  document.getElementById("micro-cap").textContent =
+    `Region ${reg.label} initializes with exp(-0.55 d²) peaked at (r=${reg.r}, θ=${reg.deg}, max ${(maxW * 100).toFixed(1)}%) with circular angular wrap.`;
+}
+
+/* =========================================================
+   CHAPTER 03: TRAINING-ONLY SCAFFOLDING DIAGRAM
+   ========================================================= */
+function buildTrainStripSVG() {
+  const svg = document.getElementById("svg-train");
+  svg.innerHTML = "";
+  const boxes = [
+    { x: 14, w: 152, title: "2-Init Source Warps", l1: "2 Fienup banks + ink", l2: "Power Mixup + wedges", col: "var(--vx-amber)", ink: "var(--vx-amber-ink)", tag: "Train only" },
+    { x: 184, w: 152, title: "Cartesian Teacher", l1: "Native 24×24 crop CNN", l2: "KD weight 0.26, T=1.35", col: "var(--vx-amber)", ink: "var(--vx-amber-ink)", tag: "Train only" },
+    { x: 354, w: 152, title: "Aux Source Decoder", l1: "position_head -> 16 -> 64", l2: "0.25× density KL loss", col: "var(--vx-amber)", ink: "var(--vx-amber-ink)", tag: "Train only" },
+    { x: 528, w: 158, title: "Exported .keras Model", l1: "Folded W32 + 9×9 + 8 Reg", l2: "156,169 params · 18.4 ms", col: "var(--vx-green)", ink: "var(--vx-green-ink)", tag: "Deployed" }
+  ];
+
+  boxes.forEach((b, i) => {
+    const dashed = i < 3;
+    svgEl("rect", {
+      x: b.x, y: 24, width: b.w, height: 86, rx: 6,
+      fill: dashed ? "var(--vx-surface-2)" : "var(--vx-green-soft)",
+      stroke: b.col, "stroke-width": dashed ? 1.1 : 1.5,
+      "stroke-dasharray": dashed ? "4 3" : "none"
+    }, svg);
+    svgEl("rect", { x: b.x + 8, y: 14, width: 64, height: 16, rx: 8, fill: "var(--vx-surface)", stroke: b.col, "stroke-width": 0.9 }, svg);
+    const tg = svgEl("text", { x: b.x + 40, y: 25, "text-anchor": "middle", fill: b.ink, "font-size": "8.8", "font-weight": "600", "font-family": "var(--vx-mono)" }, svg);
+    tg.textContent = b.tag;
+
+    const tt = svgEl("text", { x: b.x + b.w / 2, y: 50, "text-anchor": "middle", fill: "var(--vx-fg)", "font-size": "11", "font-weight": "650" }, svg);
+    tt.textContent = b.title;
+    const t1 = svgEl("text", { x: b.x + b.w / 2, y: 71, "text-anchor": "middle", fill: "var(--vx-muted)", "font-size": "9.6", "font-family": "var(--vx-mono)" }, svg);
+    t1.textContent = b.l1;
+    const t2 = svgEl("text", { x: b.x + b.w / 2, y: 89, "text-anchor": "middle", fill: b.ink, "font-size": "9.6", "font-family": "var(--vx-mono)" }, svg);
+    t2.textContent = b.l2;
+
+    if (i < 3) {
+      const x1 = b.x + b.w + 2, x2 = boxes[i + 1].x - 3;
+      svgEl("line", { x1, y1: 67, x2, y2: 67, stroke: i === 2 ? "var(--vx-green)" : "var(--vx-muted)", "stroke-width": 1.3 }, svg);
+      svgEl("polygon", { points: `${x2},67 ${x2 - 5},63.5 ${x2 - 5},70.5`, fill: i === 2 ? "var(--vx-green)" : "var(--vx-muted)" }, svg);
+    }
+  });
+}
+
+/* =========================================================
+   EVENTS & ANIMATION LOOP
+   ========================================================= */
+function bindEvents() {
+  document.getElementById("phase-export").addEventListener("click", () => { STATE.phase = "export"; renderDualSVG(); });
+  document.getElementById("phase-train").addEventListener("click", () => { STATE.phase = "train"; renderDualSVG(); });
+
+  document.getElementById("flow-play").addEventListener("click", (e) => {
+    STATE.playing = !STATE.playing;
+    e.currentTarget.textContent = STATE.playing ? "Pause flow" : "Play flow";
+    e.currentTarget.setAttribute("aria-pressed", String(STATE.playing));
+    if (pulseTop) pulseTop.setAttribute("opacity", STATE.playing ? "0.95" : "0");
+    if (pulseBot) pulseBot.setAttribute("opacity", STATE.playing ? "0.95" : "0");
+  });
+
+  const stepBy = (d) => {
+    STATE.step = (STATE.step + d + STAGES.length) % STAGES.length;
+    STATE.pinnedScope = null;
+    renderDualSVG();
+  };
+  document.getElementById("flow-prev").addEventListener("click", () => stepBy(-1));
+  document.getElementById("flow-next").addEventListener("click", () => stepBy(1));
+
+  const archBox = document.getElementById("arch-container");
+  const selectArch = (target) => {
+    const node = target.closest("[data-idx]");
+    if (node) { STATE.step = Number(node.dataset.idx); STATE.pinnedScope = null; renderDualSVG(); return; }
+    const br = target.closest("[data-scope]");
+    if (br) { const sc = br.dataset.scope; STATE.pinnedScope = STATE.pinnedScope === sc ? null : sc; renderDualSVG(); }
+  };
+  archBox.addEventListener("click", (e) => selectArch(e.target));
+  archBox.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectArch(e.target); }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    const tag = document.activeElement && document.activeElement.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+    if (e.key === "ArrowRight") stepBy(1);
+    else if (e.key === "ArrowLeft") stepBy(-1);
+  });
+
+  const pickRegion = (idx) => { STATE.regionIdx = idx; buildRegionButtons(); renderMicroSVG(); };
+  document.getElementById("region-picker").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-reg]");
+    if (btn) pickRegion(Number(btn.dataset.reg));
+  });
+  const microBox = document.getElementById("micro-container");
+  microBox.addEventListener("click", (e) => {
+    const dot = e.target.closest("[data-reg-dot]");
+    if (dot) pickRegion(Number(dot.dataset.regDot));
+  });
+  microBox.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      const dot = e.target.closest("[data-reg-dot]");
+      if (dot) { e.preventDefault(); pickRegion(Number(dot.dataset.regDot)); }
+    }
+  });
+
+  document.querySelectorAll(".quiz-opt").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const ok = btn.dataset.ok === "1";
+      const fb = document.getElementById("quiz-fb");
+      fb.className = "vx-quiz-feedback " + (ok ? "ok" : "no");
+      fb.textContent = ok
+        ? "Correct. Cutting Dense(384->112) down to Dense(288->96) saves 15,376 params, more than paying for channel_projection (3,072), 8 regions (320), and the 9×9 bypass (2,624)."
+        : "Not quite. Both models share the exact 121,536-param W32 trunk; the 9,504-param savings comes from compressing the dense head from 384->112 (43.1k) to 288->96 (27.7k).";
+    });
+  });
+}
+
+let lastStepTs = 0;
+function animate(ts) {
+  if (STATE.playing && topPaths.length && botPaths.length && pulseTop && pulseBot) {
+    pulseT = (pulseT + 0.014) % topPaths.length;
+    const i = Math.floor(pulseT);
+    const f = pulseT - i;
+    const ptT = topPaths[i].getPointAtLength(f * topPaths[i].getTotalLength());
+    const ptB = botPaths[i].getPointAtLength(f * botPaths[i].getTotalLength());
+    pulseTop.setAttribute("cx", ptT.x.toFixed(1));
+    pulseTop.setAttribute("cy", ptT.y.toFixed(1));
+    pulseBot.setAttribute("cx", ptB.x.toFixed(1));
+    pulseBot.setAttribute("cy", ptB.y.toFixed(1));
+    if (ts - lastStepTs > 2300 && !STATE.pinnedScope) {
+      lastStepTs = ts;
+      STATE.step = (STATE.step + 1) % STAGES.length;
+      renderDualSVG();
+    }
+  }
+  requestAnimationFrame(animate);
+}
+
+renderDualSVG();
+buildRegionButtons();
+renderMicroSVG();
+buildTrainStripSVG();
+bindEvents();
+if (!reducedMotion) requestAnimationFrame(animate);
+else {
+  document.getElementById("flow-play").textContent = "Play flow";
+  document.getElementById("flow-play").setAttribute("aria-pressed", "false");
+}
+</script>
+</body>
+</html>

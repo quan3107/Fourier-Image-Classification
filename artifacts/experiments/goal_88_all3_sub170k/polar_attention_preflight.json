@@ -1,0 +1,11 @@
+{
+  "params": 135441,
+  "tokens": 72,
+  "heads": 2,
+  "numpy_max_error": 1.4908185064221868e-07,
+  "rotation_max_error": 1.1920928955078125e-07,
+  "trainable_tensors": 23,
+  "optimizer_steps": 0,
+  "synthetic_rows": 19,
+  "reload_mismatches": 0
+}

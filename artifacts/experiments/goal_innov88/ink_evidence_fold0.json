@@ -1,0 +1,12 @@
+{
+  "exact": {
+    "cross_digit": 860,
+    "within_pair": 896,
+    "pair_n": 1047
+  },
+  "recovered": {
+    "cross_digit": 640,
+    "within_pair": 757,
+    "pair_n": 1047
+  }
+}

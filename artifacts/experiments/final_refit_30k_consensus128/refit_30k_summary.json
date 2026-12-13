@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "python": "3.13.16",
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "hardware": [
+    "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+  ],
+  "data": {
+    "rows": 30000,
+    "ordinary": 27030,
+    "verified": 26878,
+    "streak": 2970,
+    "bundle_sha256": "3435a3f30550e3ce21e0e8223a63b17f95e4f20d0d728ea247c32f49f0f6a5f3"
+  },
+  "stage_seconds": {
+    "source_recovery": 100.49843014200007,
+    "elastic_source": 52.05859419199999,
+    "stroke_teacher": 101.31211400799998,
+    "pnp8": 64.78805901500004,
+    "source_stage": 248.710161771,
+    "periodic_polar": 167.67150643600007,
+    "prototype_warm": 22.75970994299996,
+    "measured_support": 10.45887803100004,
+    "ink_evidence": 3.3845115980000173,
+    "uniform_teacher": 75.88492590500005,
+    "sensor_student": 38.69042991399988,
+    "consensus_packaging": 1.0304691020000973
+  },
+  "trainable": 169846,
+  "total_seconds": 887.284327007
+}
